@@ -1,0 +1,10 @@
+{
+ "note": "TOPIK II 모의고사 — 영상 설명·고정 댓글·문제지 QR의 고정 주소. 영상이 올라가면 video에 ID만 넣고 python3 make_go.py",
+ "soon": {"ko": "영상을 곧 공개합니다.", "en": "The video is coming soon."},
+ "links": {
+  "1-listen": {"title": "TOPIK II 실전 모의고사 1회 1교시 듣기·쓰기", "video": null},
+  "1-explain-L": {"title": "TOPIK II 실전 모의고사 1회 듣기 해설", "video": null},
+  "1-explain-W": {"title": "TOPIK II 실전 모의고사 1회 쓰기 해설", "video": null},
+  "1-explain-R": {"title": "TOPIK II 실전 모의고사 1회 읽기 해설", "video": null}
+ }
+}
