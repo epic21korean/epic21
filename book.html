@@ -49,15 +49,17 @@ h1{font-size:clamp(24px,4.6vw,34px);line-height:1.25;font-weight:900;letter-spac
 .video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .video .play{position:relative;width:78px;height:54px;border-radius:14px;background:var(--yt);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.4)}
 .video .play::after{content:"";border-style:solid;border-width:11px 0 11px 19px;border-color:transparent transparent transparent #fff;margin-left:4px}
-.flow{list-style:none;padding:0;margin:18px 0 6px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;counter-reset:f}
-.flow li{counter-increment:f}
+.fcta{display:flex;align-items:center;gap:12px;margin:18px 0 0;padding:16px;border-radius:14px;text-decoration:none;color:#fff;background:linear-gradient(135deg,#5B21B6,#2563EB);box-shadow:0 10px 24px -12px rgba(37,99,235,.8)}
+.fcta .mi{font-size:32px;flex:none}.fcta .mt2{flex:1;min-width:0}.fcta b{display:block;font-size:18px;line-height:1.3}.fcta small{display:block;font-size:13px;opacity:.85;margin-top:2px}.fcta .mgo{font-size:32px;font-weight:300}
+.flow{list-style:none;padding:0;margin:12px 0 6px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (min-width:700px){.flow{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .flow a{display:block;text-decoration:none;color:var(--ink);border:1.5px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card,transparent)}
 .flow .th{position:relative;aspect-ratio:16/9;background:#111;display:grid;place-items:center;font-size:40px}
 .flow .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .flow .th .pl{position:relative;width:44px;height:31px;border-radius:9px;background:var(--yt);display:grid;place-items:center}
 .flow .th .pl::after{content:"";border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent #fff;margin-left:3px}
 .flow .th.site{background:linear-gradient(135deg,#5B21B6,#2563EB)}
-.flow .th::before{content:counter(f);position:absolute;left:8px;top:8px;z-index:1;width:26px;height:26px;border-radius:50%;background:#fff;color:#111;font-weight:800;display:grid;place-items:center;font-size:14px}
+.flow .th::before{content:attr(data-no);position:absolute;left:8px;top:8px;z-index:1;width:26px;height:26px;border-radius:50%;background:#fff;color:#111;font-weight:800;display:grid;place-items:center;font-size:14px}
 .flow .lb{padding:8px 10px 10px;line-height:1.3}.flow .lb b{display:block;font-size:15px}.flow .lb span{font-size:13px;color:var(--soft)}
 .flow .ic{position:absolute;right:8px;top:6px;z-index:1;font-size:20px}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 8px}
@@ -114,12 +116,17 @@ footer{margin-top:36px;font-size:13px;color:var(--muted)}
   </div>
 
   {%- if b.flow %}
+  {%- for f in b.flow if f.kind == 'site' %}
+  <a class="fcta" href="{{ f.ref }}" rel="noopener" data-goatcounter-click="flow/{{ b.slug }}/site">
+    <span class="mi" aria-hidden="true">{{ f.icon }}</span>
+    <span class="mt2"><b{% if lang.code != 'ko' and f.label_tr %} lang="{{ lang.code }}">{{ f.label_tr }}{% else %} lang="ko">{{ f.label }}{% endif %}</b>{% if lang.code != 'ko' and f.label_tr %}<small lang="ko">{{ f.label }}</small>{% endif %}</span>
+    <span class="mgo" aria-hidden="true">›</span></a>
+  {%- endfor %}
   <ol class="flow">
-    {%- for f in b.flow %}
-    <li><a href="{% if f.kind == 'video' %}https://www.youtube.com/watch?v={{ f.ref }}{% if b.video_list %}&list={{ b.video_list }}{% endif %}{% else %}{{ f.ref }}{% endif %}" rel="noopener" data-goatcounter-click="flow/{{ b.slug }}/{{ loop.index }}">
-      {%- if f.kind == 'video' %}<span class="th"><img src="https://i.ytimg.com/vi/{{ f.ref }}/mqdefault.jpg" alt="" loading="lazy"><span class="ic" aria-hidden="true">{{ f.icon }}</span><span class="pl" aria-hidden="true"></span></span>
-      {%- else %}<span class="th site" aria-hidden="true">{{ f.icon }}</span>{% endif %}
-      <span class="lb"><b lang="ko">{{ f.label }}</b>{% if f.label_tr %}<span lang="{{ lang.code if lang.code != '_root' else 'en' }}">{{ f.label_tr }}</span>{% endif %}</span></a></li>
+    {%- for f in b.flow if f.kind == 'video' %}
+    <li><a href="https://www.youtube.com/watch?v={{ f.ref }}{% if b.video_list %}&list={{ b.video_list }}{% endif %}" rel="noopener" data-goatcounter-click="flow/{{ b.slug }}/{{ f.no }}">
+      <span class="th" data-no="{{ f.no }}"><img src="https://i.ytimg.com/vi/{{ f.ref }}/mqdefault.jpg" alt="" loading="lazy"><span class="pl" aria-hidden="true"></span></span>
+      <span class="lb"><b lang="ko">{{ f.label }}</b>{% if f.label_tr %}<span lang="{{ lang.code }}">{{ f.label_tr }}</span>{% endif %}</span></a></li>
     {%- endfor %}
   </ol>
   {%- endif %}

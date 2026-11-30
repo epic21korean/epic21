@@ -4357,7 +4357,7 @@
   {
    "id": "epic21-topik2-mock01",
    "group": "topik2",
-   "level": "중고급",
+   "level": "중급",
    "slug": "topik2-mock1",
    "ko": "TOPIK II 실전 모의고사 · 1회",
    "en": "TOPIK II Mock Test 1",
@@ -4527,6 +4527,9 @@
       "fr": "Corrigé de la lecture"
      }
     }
+   ],
+   "level_also": [
+    "고급"
    ]
   },
   {

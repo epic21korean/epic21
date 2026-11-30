@@ -224,6 +224,10 @@ def build_page(site, env, lang, is_root, collect=None, preview=False):
                 name = b['ko']
                 vol_label = ''
             lv = level_info(b.get('level'), 'en' if code == '_root' else code)
+            if lv and b.get('level_also'):   # 여러 수준에 걸친 교재(예: TOPIK II 모의고사 3~6급): 수준 고르기에서 두 수준 모두에 보이게
+                extra = [level_info(x, 'en' if code == '_root' else code) for x in b['level_also']]
+                lv = dict(lv, lvkeys=' '.join([lv['key']] + [e['key'] for e in extra]), ko=lv['ko'] + '·' + '·'.join(e['ko'] for e in extra),
+                          word=lv['word'] + ' · ' + ' · '.join(e['word'] for e in extra))
             single = sum(1 for x in site['books'] if x['group'] == gk) == 1
             short = b['ko'].split('·')[-1].strip() if '·' in b['ko'] else b['ko']
             # 부제: 그 언어 번역(tr) → 없으면 영어 (한 권짜리 시리즈는 en, 여러 권은 en_sub)

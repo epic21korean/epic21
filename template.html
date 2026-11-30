@@ -683,7 +683,7 @@ details.ax>*:not(summary){margin-inline:14px}
       </summary>
       <div class="books{% if g.books|length == 1 %} solo{% endif %}">
       {%- for b in g.books %}
-    <article class="book" data-full="{{ b.ko }}" data-added="{{ b.added }}" data-slug="{{ b.slug }}" data-lv="{{ b.lv.key if b.lv else '' }}" data-q="{{ b.search }}">
+    <article class="book" data-full="{{ b.ko }}" data-added="{{ b.added }}" data-slug="{{ b.slug }}" data-lv="{{ (b.lv.lvkeys or b.lv.key) if b.lv else '' }}" data-q="{{ b.search }}">
       <div class="cover">
         <span class="ph" aria-hidden="true">{{ b.vol or '' }}</span>
         <img src="{{ b.cover }}" data-fb="{{ b.cover_fallback }}" alt="" loading="lazy" width="180" height="254"
@@ -868,7 +868,7 @@ details.ax>*:not(summary){margin-inline:14px}
     var q=state.q.trim().toLowerCase(), n=0;
     books.forEach(function(b){
       var g=b.closest('.grp').dataset.g;
-      var ok=(!state.lv||b.dataset.lv===state.lv||(b.dataset.lv==='all'&&state.lv!=='start'))
+      var ok=(!state.lv||(' '+b.dataset.lv+' ').indexOf(' '+state.lv+' ')>=0||(b.dataset.lv==='all'&&state.lv!=='start'))
         &&(!state.g||(state.g==='__fav'?favs.indexOf(b.dataset.slug)>-1:g===state.g))
         &&(!q||b.dataset.q.indexOf(q)>-1||b.textContent.toLowerCase().indexOf(q)>-1);
       b.hidden=!ok; if(ok)n++;

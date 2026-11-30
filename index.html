@@ -891,12 +891,13 @@ details.ax>*:not(summary){margin-inline:14px}
         <span class="chev" aria-hidden="true"></span>
       </summary>
       <div class="books solo">
-    <article class="book" data-full="TOPIK II 실전 모의고사 · 1회" data-added="2026-11-30" data-slug="topik2-mock1" data-lv="" data-q="topik ii 실전 모의고사 · 1회 topik ii mock test 1 1회 · 듣기 50·쓰기 4·읽기 50 · 300점 · 연습 사이트 바로 채점 · ▶ 해설 영상 3편(20개 언어 자막) test 1 · listening 50, writing 4, reading 50 · practice site + explanation videos topik ii mock tests topik2-mock1">
+    <article class="book" data-full="TOPIK II 실전 모의고사 · 1회" data-added="2026-11-30" data-slug="topik2-mock1" data-lv="int adv" data-q="topik ii 실전 모의고사 · 1회 topik ii mock test 1 1회 · 듣기 50·쓰기 4·읽기 50 · 300점 · 연습 사이트 바로 채점 · ▶ 해설 영상 3편(20개 언어 자막) test 1 · listening 50, writing 4, reading 50 · practice site + explanation videos topik ii mock tests topik2-mock1">
       <div class="cover">
         <span class="ph" aria-hidden="true">1</span>
         <img src="covers/epic21-topik2-mock01/English.jpg" data-fb="https://archive.org/services/img/epic21-topik2-mock01" alt="" loading="lazy" width="180" height="254"
              onload="this.setAttribute('data-ok','1')"
              onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://archive.org/services/img/epic21-topik2-mock01'}else{this.remove()}">
+        <span class="lv lv-int"><span class="gm gm-xs gm-int" aria-hidden="true"><i class="on c0"></i><i class="on c1"></i><i class="on c2"></i><i class=" c3"></i></span><b lang="ko">중급·고급</b><span lang="en">Intermediate · Advanced</span></span>
         <button class="done" type="button" aria-pressed="false" aria-label="Studied" title="Studied" data-done>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
         </button>
@@ -2634,7 +2635,7 @@ details.ax>*:not(summary){margin-inline:14px}
     var q=state.q.trim().toLowerCase(), n=0;
     books.forEach(function(b){
       var g=b.closest('.grp').dataset.g;
-      var ok=(!state.lv||b.dataset.lv===state.lv||(b.dataset.lv==='all'&&state.lv!=='start'))
+      var ok=(!state.lv||(' '+b.dataset.lv+' ').indexOf(' '+state.lv+' ')>=0||(b.dataset.lv==='all'&&state.lv!=='start'))
         &&(!state.g||(state.g==='__fav'?favs.indexOf(b.dataset.slug)>-1:g===state.g))
         &&(!q||b.dataset.q.indexOf(q)>-1||b.textContent.toLowerCase().indexOf(q)>-1);
       b.hidden=!ok; if(ok)n++;
