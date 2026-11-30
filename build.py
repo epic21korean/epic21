@@ -72,7 +72,7 @@ UI_NEW = {
 LEVEL_ORDER = ['입문', '초급', '중급', '고급']
 # 허브 v4 (2026-11-25): 수준별 층 대신 학습 목적별 '축'으로 묶고, 축·시리즈를 접어 둔다.
 AXES = [('eps', '🧑‍🏭', ['eps']),
-        ('topik', '📝', ['mv1', 'dlg', 'cls', 'core', 'mv2', 'mag', 'wrt']),
+        ('topik', '📝', ['topik2', 'mv1', 'dlg', 'cls', 'core', 'mv2', 'mag', 'wrt']),
         ('kiip', '🏛️', ['kiip']),
         ('start', '🔤', ['hangul', 's100']),
         ('more', '➕', ['easy', 'poem', 'ttg'])]
