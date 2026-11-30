@@ -177,7 +177,7 @@ function result(){
  h+=`<div class="group" style="margin-top:12px">객관식 문제별 결과</div><div class="qgrid">${s.items.map(q=>`<span class="${st.a[q.n]===q.answer?'o':'x'}">${q.n}</span>`).join('')}</div>`;
  if(g.wrong.length){h+=`<div class="group" style="margin-top:12px">틀린 문제 ${g.wrong.length}개 — 해설 영상에서 다시 보세요</div>`;
    g.wrong.forEach(q=>{const L=q.lesson&&D.lessons&&D.lessons[q.lesson];
-     h+=`<div class="wrong"><span class="n">${q.n}</span><span class="t">${esc(q.stem||q.group||'')}</span>${L?`<a class="lsn" href="https://www.youtube.com/watch?v=${L[0]}&t=${L[1]}s" rel="noopener">📘 ${q.lesson}과</a>`:''}<a href="https://www.youtube.com/watch?v=${D.mock[S.set][0]}&t=${D.mock[S.set][1]}s" rel="noopener">▶ 해설</a></div>`})}
+     h+=`<div class="wrong"><span class="n">${q.n}</span><span class="t">${esc(q.stem||(q.dialog&&q.dialog[0])||q.passage||q.group||'')}</span>${L?`<a class="lsn" href="https://www.youtube.com/watch?v=${L[0]}&t=${L[1]}s" rel="noopener">📘 ${q.lesson}과</a>`:''}<a href="https://www.youtube.com/watch?v=${D.mock[S.set][0]}&t=${D.mock[S.set][1]}s" rel="noopener">▶ 해설</a></div>`})}
  h+=`<button class="big" id="again">↺ ${S.set+1}회 다시 풀기${TU('again')}</button><button class="big" id="home" style="background:var(--navy)">처음 화면</button></div>`;
  app.innerHTML=h; scrollTo(0,0);
  if($('ws')) $('ws').onchange=e=>{st.wself=Math.max(0,Math.min(wmax,+e.target.value||0));save();result()};
