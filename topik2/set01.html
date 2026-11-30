@@ -20,8 +20,9 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .tbar .time.warn{color:#ffb4a0}
 .tbar .pace{font-size:14px;font-weight:800;padding:4px 10px;border-radius:99px}.tbar .pace:empty{display:none}
 .tbar .pace.ok{background:#1f7a3a;color:#fff}.tbar .pace.slow{background:#c2410c;color:#fff}
-.aclk{position:fixed;right:14px;bottom:84px;z-index:20;background:#111827;color:#fff;border-radius:99px;padding:10px 18px;font-weight:800;font-size:17px;box-shadow:0 8px 24px rgba(0,0,0,.35);display:flex;gap:10px;align-items:center}
-.aclk b{font-size:22px;color:#FFD34D;min-width:2ch;text-align:right}.aclk.end b{color:#ff8a65}.aclk.pz{opacity:.75}
+.aclk{display:inline-flex;gap:6px;align-items:center;background:#FFD34D;color:#111;border-radius:99px;padding:4px 12px;font-weight:800;font-size:16px}
+.aclk[hidden]{display:none}
+.aclk b{font-size:22px;min-width:2ch;text-align:right}.aclk.end{background:#ff8a65}.aclk.pz{opacity:.75}
 main{max-width:760px;margin:0 auto;padding:16px 14px 120px}
 .card{background:#fff;border-radius:16px;box-shadow:0 2px 10px rgba(14,23,48,.08);padding:18px;margin-bottom:12px}
 .start h1{font-size:24px;line-height:1.35;margin-bottom:6px}
@@ -115,8 +116,7 @@ textarea:focus,.wbox input:focus{outline:none;border-color:var(--navy)}
 .sub-cta{display:block;text-align:center;background:#ff0033;color:#fff;font-weight:800;border-radius:14px;padding:15px;text-decoration:none;margin-top:12px}
 </style></head><body>
 <header class="top"><span class="brand">EPIC<b>21</b></span><span class="sec" id="sec">TOPIK II</span></header>
-<div class="tbar" id="tbar"><span class="time" id="time"></span><span class="pace" id="pace"></span></div>
-<div class="aclk" id="aclk" hidden></div>
+<div class="tbar" id="tbar"><span class="time" id="time"></span><span class="pace" id="pace"></span><span class="aclk" id="aclk" hidden></span></div>
 <main id="app"></main>
 <nav class="nav" id="nav" style="display:none">
  <button id="prev">◀ 이전</button><button class="grid-btn" id="gridb">▦</button><button class="next" id="next">다음 ▶</button>
@@ -145,7 +145,7 @@ function pace(){const el=$('pace'),p=S.phase; if(p!=='R'&&p!=='W'){el.textConten
  el.className='pace '+(late?'slow':'ok'); el.textContent=late?'⚠ 늦어요':'✔ 좋은 속도'; el.title=p==='W'?'권장: 51·52번 각 5분, 53번 15분, 54번 25분':'지문 길이에 맞춘 권장 속도'}
 function tick(){S.left--;$('time').textContent=fmt(S.left);$('time').classList.toggle('warn',S.left<300);pace();
  if(S.left<=0){clearInterval(S.timer); endPhase(true)}}
-function startPhase(p){S.phase=p;S.left=PH[p].min*60;S.cur=PH[p].first;clearInterval(S.timer);S.timer=setInterval(tick,1000);
+function startPhase(p){S.paused=0;S.phase=p;S.left=PH[p].min*60;S.cur=PH[p].first;clearInterval(S.timer);S.timer=setInterval(tick,1000);
  $('time').textContent=fmt(S.left);$('sec').textContent=(p==='R'?'2교시 ':'1교시 ')+PH[p].name;$('nav').style.display='flex';
  if(p==='L')S.ans.L={}; if(p==='W')S.ans.W={}; if(p==='R')S.ans.R={};
  /* 다시 풀기: 끝까지 마쳐야 「풀었음」·결과가 새 것으로 바뀜(중간에 그만두면 그 부분은 결과에 안 들어감). 1교시를 다시 풀면 쓰기 자기 점수도 지움 */
@@ -202,7 +202,7 @@ function render(){
  app.innerHTML=h+`</div>`; scrollTo(0,0);
  app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{S.ans[p][q.n]=+b.dataset.i;save();render();
    /* 2026-11-30: 보기를 누르면 0.9초 뒤 다음 문제로 자동으로 넘어감(듣기는 다음 문제 소리도 자동 재생 — 같은 대화를 쓰는 다음 문제는 소리를 다시 틀지 않음) */
-   clearTimeout(S.adv); if(S.cur>=PH[p].last) return; const n0=S.cur;
+   if(S.paused) resumeAll(); clearTimeout(S.adv); if(S.cur>=PH[p].last) return; const n0=S.cur;
    S.adv=setTimeout(()=>{ if(S.phase!==p||S.cur!==n0) return; S.cur++; render();
      if(p==='L'&&!sameSeg(n0,S.cur)){stopClock();play(by.L[S.cur])}},900)});
  app.querySelectorAll('.wbox input').forEach(i=>i.oninput=()=>{(S.ans.W[q.n]=S.ans.W[q.n]||{})[i.dataset.k]=i.value;save()});
@@ -231,11 +231,12 @@ function stopClock(){clearInterval(S.lt);S.lt=null;$('aclk').hidden=true}
 function showClock(){const c=$('aclk');c.hidden=false;c.className='aclk'+(S.lleft<=3?' end':'')+(S.paused?' pz':'');c.innerHTML=`${S.paused?'⏸':'⏱'} <b>${S.lleft}</b> → ${nextNew(S.lfor)>50?'✍️':'▶ '+nextNew(S.lfor)}`}
 function runClock(){clearInterval(S.lt);S.lt=setInterval(()=>{S.lleft--;if(S.lleft>0){showClock();return}stopClock();if(S.phase!=='L')return;const m=nextNew(S.lfor);
    if(m>50){S.done.L=1;save();endPhase(false);return} S.cur=m;render();play(by.L[m])},1000)}
-function startClock(n){stopClock();if(S.phase!=='L')return;S.lfor=n;S.lleft=gapAfter(n);showClock();runClock();ctl()}
+function startClock(n){stopClock();unpause();if(S.phase!=='L')return;S.lfor=n;S.lleft=gapAfter(n);showClock();runClock();ctl()}
 /* 소리가 끝날 때(구간 끝)를 예약 → 끝나면 답할 시간 시작 */
 function arm(sec){clearTimeout(stopT);S.aud=1;stopT=setTimeout(()=>{if(YTP&&ytReady)YTP.pauseVideo();S.aud=0;startClock(S.pn)},Math.max(0,sec)*1000)}
+function unpause(){ if(!S.paused) return; S.paused=0; clearInterval(S.timer); S.timer=setInterval(tick,1000)}
 function play(q){
- stopAudio(); stopClock(); S.pn=q.n; S.paused=0; const seg=segOf(q.n);
+ stopAudio(); stopClock(); S.pn=q.n; unpause(); const seg=segOf(q.n);
  if(T.listen_video&&seg){ if(!ytReady){S.wantPlay=q.n;ctl();return} const [a,b]=seg;YTP.seekTo(a,true);YTP.playVideo();arm(b-a);ctl();return}
  const sc=q.script||by.L[q.script_ref].script, times=q.n>20?2:1; S.aud=1;
  for(let r=0;r<times;r++) sc.forEach(([who,t],i)=>{const u=new SpeechSynthesisUtterance(t);u.lang='ko-KR';u.rate=.95;u.pitch=who==='남'?.8:1.15;if(r===times-1&&i===sc.length-1)u.onend=()=>{S.aud=0;startClock(q.n)};speechSynthesis.speak(u)});ctl()}
@@ -243,13 +244,13 @@ function play(q){
 function pauseAll(){ if(S.paused) return; S.paused=1; clearInterval(S.timer);
  if(S.aud){clearTimeout(stopT); if(YTP&&ytReady)YTP.pauseVideo(); try{speechSynthesis.pause()}catch(e){}}
  else if(S.lt){clearInterval(S.lt); showClock()} ctl()}
-function resumeAll(){ if(!S.paused) return; S.paused=0; S.timer=setInterval(tick,1000);
+function resumeAll(){ if(!S.paused) return; S.paused=0; clearInterval(S.timer); S.timer=setInterval(tick,1000);
  if(S.aud){const seg=segOf(S.pn); if(YTP&&ytReady&&seg){YTP.playVideo(); arm(seg[1]-YTP.getCurrentTime())} else {try{speechSynthesis.resume()}catch(e){}}}
  else if(S.lt){runClock(); showClock()} ctl()}
 function back5(){const seg=segOf(S.pn); if(!(YTP&&ytReady&&seg)) return; if(S.paused) resumeAll(); stopClock();
  const t=Math.max(seg[0],(S.aud?YTP.getCurrentTime():seg[1])-5); YTP.seekTo(t,true); YTP.playVideo(); arm(seg[1]-t); ctl()}
 function ctl(){const b=$('cPause'); if(b){b.textContent=S.paused?'▶':'⏸'; b.setAttribute('aria-label',S.paused?'다시 재생':'멈춤')}}
-function next(){const p=S.phase;
+function next(){const p=S.phase; if(S.paused) resumeAll();
  if(S.cur<PH[p].last){const n0=S.cur;S.cur++;render();if(p==='L'&&!sameSeg(n0,S.cur)){stopClock();play(by.L[S.cur])}return}
  if(p==='L'){const left=D.L.filter(q=>!S.ans.L[q.n]).length; if(confirm((left?`안 푼 문제가 ${left}개 있습니다. `:'')+'듣기를 끝내고 쓰기를 시작할까요? 듣기로 돌아올 수 없습니다.'))endPhase(false)}
  else{let left=p==='R'?D.R.filter(q=>!S.ans.R[q.n]).length:D.W.filter(q=>{const a=S.ans.W[q.n]||{};return q.n<=52?!(a['㉠']&&a['㉡']):!len(a.text)}).length;
@@ -258,7 +259,7 @@ function sheet(){const p=S.phase, isW=p==='W';
  let h=`<div class="lbl">${PH[p].name} 문제 번호 (색칠 = 답함)</div><div class="nums">`;
  PH[p].items.forEach(q=>{const a=S.ans[p][q.n];const on=isW?(a&&(a.text||a['㉠']||a['㉡'])):a;h+=`<button class="${on?'done':''} ${q.n===S.cur?'cur':''}" data-n="${q.n}">${q.n}</button>`});
  $('sheetIn').innerHTML=h+'</div>'; $('sheet').classList.add('on');
- $('sheetIn').querySelectorAll('button[data-n]').forEach(b=>b.onclick=()=>{S.cur=+b.dataset.n;$('sheet').classList.remove('on');render()})}
+ $('sheetIn').querySelectorAll('button[data-n]').forEach(b=>b.onclick=()=>{if(S.paused)resumeAll();S.cur=+b.dataset.n;$('sheet').classList.remove('on');render()})}
 const vlink=(k,n)=>{const v=T['explain_'+k+'_video'];return v?`https://www.youtube.com/watch?v=${v}&t=${Math.floor((T['explain_'+k]||{})[n]||0)}s`:''};
 function result(){
  S.phase='done';stopClock();$('nav').style.display='none';$('time').textContent='';$('sec').textContent='결과';
@@ -288,7 +289,7 @@ function result(){
  app.innerHTML=h; scrollTo(0,0);
  if($('ws')) $('ws').onchange=()=>{try{localStorage.setItem(KEY+'-w',$('ws').value)}catch(e){} result()};
  $('home').onclick=startScreen}
-$('prev').onclick=()=>{clearTimeout(S.adv);S.cur--;render()}; $('next').onclick=()=>{clearTimeout(S.adv);next()}; $('gridb').onclick=sheet; $('closeS').onclick=()=>$('sheet').classList.remove('on');
+$('prev').onclick=()=>{clearTimeout(S.adv);if(S.paused)resumeAll();S.cur--;render()}; $('next').onclick=()=>{clearTimeout(S.adv);next()}; $('gridb').onclick=sheet; $('closeS').onclick=()=>$('sheet').classList.remove('on');
 addEventListener('beforeunload',e=>{if(S.phase==='L'||S.phase==='W'||S.phase==='R'){e.preventDefault();e.returnValue=''}});
 load(); loadYT(); startScreen();
 </script></body></html>
