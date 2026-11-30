@@ -273,6 +273,7 @@ dialog.ldlg::backdrop{background:rgba(10,16,34,.55)}
 .mcta .mt2{flex:1;min-width:0}.mcta b{display:block;font-size:17px;line-height:1.3}.mcta small{display:block;font-size:13px;opacity:.85;margin-top:2px}
 .mcta .mgo{font-size:30px;font-weight:300;flex:none}
 .solo .mcta{grid-area:cta}
+@container (max-width:300px){.mcta{flex-direction:column;gap:4px;text-align:center;padding:10px 8px;margin-top:10px}.mcta .mi{font-size:24px}.mcta b{font-size:13.5px}.mcta small,.mcta .mgo{display:none}.mflow{grid-template-columns:1fr 1fr;gap:6px}.mflow .ml{font-size:11.5px}}
 .mflow{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 @media (max-width:640px){.mflow{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 .mflow li{min-width:0}
