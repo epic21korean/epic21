@@ -274,7 +274,7 @@ dialog.ldlg::backdrop{background:rgba(10,16,34,.55)}
 .mcta .mgo{font-size:30px;font-weight:300;flex:none}
 .solo .mcta{grid-area:cta}
 .mflow{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-@media (max-width:640px){.mflow{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.mflow li{flex:0 0 46%;scroll-snap-align:start}}
+@media (max-width:640px){.mflow{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 .mflow li{min-width:0}
 .mflow a{display:block;text-decoration:none;color:inherit}
 .mflow .mt{position:relative;display:grid;place-items:center;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:linear-gradient(135deg,#5B21B6,#2563EB);font-size:26px;border:1.5px solid var(--line)}
