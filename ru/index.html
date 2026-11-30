@@ -254,7 +254,7 @@ dialog.ldlg::backdrop{background:rgba(10,16,34,.55)}
 .book{container-type:inline-size}
 @container (max-width:210px){.acts{flex-wrap:wrap}.acts .get{flex:1 1 100%}.acts .sq{flex:1 1 0;width:auto}}
 .books.solo{grid-template-columns:1fr}
-.solo .book{display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:1fr auto;grid-template-areas:"cover meta" "cover acts" "flow flow";gap:0 18px}
+.solo .book{display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:1fr auto;grid-template-areas:"cover meta" "cover acts" "cta cta" "flow flow";gap:0 18px}
 .solo .cover{grid-area:cover}.solo .bmeta{grid-area:meta;align-self:end}.solo .acts{grid-area:acts;max-width:380px}.solo .mflow{grid-area:flow}
 .book.flash{background:var(--hl);box-shadow:0 0 0 8px var(--hl)}
 .cover{position:relative;aspect-ratio:1/1.414;border-radius:3px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow)}
@@ -284,15 +284,21 @@ dialog.ldlg::backdrop{background:rgba(10,16,34,.55)}
 .bname{font-size:16px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
 .bsub{font-size:13px;color:var(--muted);margin-top:2px;overflow-wrap:anywhere}
 .get span{white-space:nowrap}
-.mflow{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;counter-reset:mf}
-.mflow li{counter-increment:mf;min-width:0}
+.mcta{display:flex;align-items:center;gap:12px;margin:14px 0 0;padding:14px 16px;border-radius:12px;text-decoration:none;color:#fff;background:linear-gradient(135deg,#5B21B6,#2563EB);box-shadow:0 8px 20px -10px rgba(37,99,235,.8)}
+.mcta .mi{font-size:30px;line-height:1;flex:none}
+.mcta .mt2{flex:1;min-width:0}.mcta b{display:block;font-size:17px;line-height:1.3}.mcta small{display:block;font-size:13px;opacity:.85;margin-top:2px}
+.mcta .mgo{font-size:30px;font-weight:300;flex:none}
+.solo .mcta{grid-area:cta}
+.mflow{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+@media (max-width:640px){.mflow{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.mflow li{flex:0 0 46%;scroll-snap-align:start}}
+.mflow li{min-width:0}
 .mflow a{display:block;text-decoration:none;color:inherit}
 .mflow .mt{position:relative;display:grid;place-items:center;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:linear-gradient(135deg,#5B21B6,#2563EB);font-size:26px;border:1.5px solid var(--line)}
 .mflow .mt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.mflow .mt::before{content:counter(mf);position:absolute;left:3px;top:3px;z-index:1;width:18px;height:18px;border-radius:50%;background:#fff;color:#111;font:800 11px/18px sans-serif;text-align:center}
+.mflow .mt::before{content:attr(data-no);position:absolute;left:3px;top:3px;z-index:1;width:18px;height:18px;border-radius:50%;background:#fff;color:#111;font:800 11px/18px sans-serif;text-align:center}
 .mflow .mt i{position:relative;width:24px;height:17px;border-radius:5px;background:#FF0000}
 .mflow .mt i::after{content:"";position:absolute;left:9px;top:4px;border-style:solid;border-width:4.5px 0 4.5px 8px;border-color:transparent transparent transparent #fff}
-.mflow .ml{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:11px;line-height:1.25;margin-top:4px;opacity:.85}
+.mflow .ml{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;font-weight:600;line-height:1.25;margin-top:4px;opacity:.85}
 .acts{display:flex;gap:6px;margin-top:12px;align-items:center;min-width:0}
 .get{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 12px;
   background:var(--band);color:var(--band-ink);font-weight:700;font-size:15px;border-radius:6px;text-decoration:none}
@@ -918,21 +924,22 @@ details.ax>*:not(summary){margin-inline:14px}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg>
         </button>
       </div>
+      <a class="mcta" href="https://epic21korean.github.io/epic21/topik2/set01.html?lang=ru" rel="noopener" data-goatcounter-click="flow/topik2-mock1/site">
+        <span class="mi" aria-hidden="true">📱✅</span>
+        <span class="mt2"><b lang="ru">Решить на телефоне · сразу балл</b><small lang="ko">휴대폰으로 풀기 · 바로 점수</small></span>
+        <span class="mgo" aria-hidden="true">›</span></a>
       <ol class="mflow">
         <li><a href="https://www.youtube.com/watch?v=Q3aBfGMETys&list=PLQWgz39Qf9i0" rel="noopener" title="1교시 시험 영상 · Видео: 1-я часть">
-          <span class="mt"><img src="https://i.ytimg.com/vi/Q3aBfGMETys/mqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"></i></span>
+          <span class="mt" data-no="1"><img src="https://i.ytimg.com/vi/Q3aBfGMETys/mqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"></i></span>
           <span class="ml" lang="ru">Видео: 1-я часть</span></a></li>
-        <li><a href="https://epic21korean.github.io/epic21/topik2/set01.html" rel="noopener" title="휴대폰으로 풀기 · 바로 점수 · Решить на телефоне · сразу балл">
-          <span class="mt"><span aria-hidden="true">📱✅</span></span>
-          <span class="ml" lang="ru">Решить на телефоне · сразу балл</span></a></li>
         <li><a href="https://www.youtube.com/watch?v=APWzqq9hcdY&list=PLQWgz39Qf9i0" rel="noopener" title="듣기 해설 · Разбор аудирования">
-          <span class="mt"><img src="https://i.ytimg.com/vi/APWzqq9hcdY/mqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"></i></span>
+          <span class="mt" data-no="3"><img src="https://i.ytimg.com/vi/APWzqq9hcdY/mqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"></i></span>
           <span class="ml" lang="ru">Разбор аудирования</span></a></li>
         <li><a href="https://www.youtube.com/watch?v=1K_dVScioO8&list=PLQWgz39Qf9i0" rel="noopener" title="쓰기 모범 답안 · Образцы письма">
-          <span class="mt"><img src="https://i.ytimg.com/vi/1K_dVScioO8/mqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"></i></span>
+          <span class="mt" data-no="4"><img src="https://i.ytimg.com/vi/1K_dVScioO8/mqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"></i></span>
           <span class="ml" lang="ru">Образцы письма</span></a></li>
         <li><a href="https://www.youtube.com/watch?v=v1gK-yi7sZ0&list=PLQWgz39Qf9i0" rel="noopener" title="읽기 해설 · Разбор чтения">
-          <span class="mt"><img src="https://i.ytimg.com/vi/v1gK-yi7sZ0/mqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"></i></span>
+          <span class="mt" data-no="5"><img src="https://i.ytimg.com/vi/v1gK-yi7sZ0/mqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"></i></span>
           <span class="ml" lang="ru">Разбор чтения</span></a></li>
       </ol>
     </article>
