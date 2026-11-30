@@ -120,6 +120,37 @@ APP_KEYS = ['app_title', 'app_lede', 'app_btn', 'ios1', 'ios2', 'ios3', 'menu', 
 PC_KEYS = ['pc_title', 'pc_lede', 'pc_btn', 'pc_menu', 'pc_mac', 'pc_other', 'pc_done']
 
 
+# 전체 보기(사이트 맵) 페이지 문구 — 2026-11-30. [제목, 첫 화면 버튼, 연습 시험, 자세히]
+MAP_UI = {
+    'ko': ['한눈에 보기', '전체 보기', '연습 시험', '자세히'],
+    'en': ['Everything at a glance', 'See everything', 'Practice test', 'Details'],
+    'es': ['Todo de un vistazo', 'Ver todo', 'Examen de práctica', 'Detalles'],
+    'fr': ['Tout en un coup d’œil', 'Tout voir', 'Test d’entraînement', 'Détails'],
+    'pt': ['Tudo num só lugar', 'Ver tudo', 'Simulado', 'Detalhes'],
+    'id': ['Semua dalam satu halaman', 'Lihat semua', 'Tes latihan', 'Detail'],
+    'vi': ['Tất cả trong một trang', 'Xem tất cả', 'Bài thi thử', 'Chi tiết'],
+    'tl': ['Lahat sa isang tingin', 'Tingnan lahat', 'Pagsasanay na pagsusulit', 'Detalye'],
+    'uz': ['Hammasi bir sahifada', 'Hammasini ko‘rish', 'Sinov testi', 'Batafsil'],
+    'ru': ['Всё на одной странице', 'Смотреть всё', 'Пробный тест', 'Подробнее'],
+    'mn': ['Бүгдийг нэг дор', 'Бүгдийг харах', 'Туршилтын шалгалт', 'Дэлгэрэнгүй'],
+    'ja': ['すべてを一覧で', 'すべて見る', '模擬テスト', '詳しく'],
+    'zh-Hans': ['全部内容一览', '查看全部', '模拟测试', '详情'],
+    'th': ['ดูทั้งหมดในหน้าเดียว', 'ดูทั้งหมด', 'แบบทดสอบฝึก', 'รายละเอียด'],
+    'km': ['មើលទាំងអស់ក្នុងទំព័រតែមួយ', 'មើលទាំងអស់', 'តេស្តសាកល្បង', 'លម្អិត'],
+    'my': ['အားလုံးကို တစ်နေရာတည်းမှာ', 'အားလုံးကြည့်ရန်', 'စမ်းသပ်စာမေးပွဲ', 'အသေးစိတ်'],
+    'ne': ['सबै एकै ठाउँमा', 'सबै हेर्नुहोस्', 'अभ्यास परीक्षा', 'विवरण'],
+    'bn': ['সবকিছু এক নজরে', 'সব দেখুন', 'অনুশীলন পরীক্ষা', 'বিস্তারিত'],
+    'si': ['සියල්ල එක බැල්මකින්', 'සියල්ල බලන්න', 'පුහුණු විභාගය', 'විස්තර'],
+    'ar': ['كل شيء في صفحة واحدة', 'عرض الكل', 'اختبار تجريبي', 'التفاصيل'],
+    'ur': ['سب کچھ ایک نظر میں', 'سب دیکھیں', 'مشقی ٹیسٹ', 'تفصیلات'],
+}
+
+
+def map_ui(code):
+    v = MAP_UI.get('en' if code == '_root' else code, MAP_UI['en'])
+    return dict(title=v[0], btn=v[1], practice=v[2], details=v[3])
+
+
 def level_info(level, code):
     if level not in LEVEL_KEY:
         return None
@@ -180,7 +211,7 @@ def cover_exists(book_id, lang_file):
     return os.path.exists(os.path.join(HERE, 'covers', book_id, lang_file + '.jpg'))
 
 
-def build_page(site, env, lang, is_root, collect=None, preview=False):
+def build_page(site, env, lang, is_root, collect=None, preview=False, map_out=None):
     site_url = site['site_url'].rstrip('/')
     code = lang['code']
     T = site['text']
@@ -316,7 +347,7 @@ def build_page(site, env, lang, is_root, collect=None, preview=False):
     for A in axes:
         A['guide'] = bool(_gt) and A['key'] in _G['order']
     tpl = env.get_template('template.html')
-    return tpl.render(guides=guides, guide_base=('en/' if is_root else ''), 
+    ctx = dict(guides=guides, guide_base=('en/' if is_root else ''), 
         lang=lang, t=t, is_root=is_root, base=base, page_url=page_url, site_url=site_url,
         og_image=og_image, og_locale=OG_LOCALE.get(code, 'en_US'),
         level_names={L['key']: L['ko'] + ('' if code == 'ko' else ' ' + L['word']) for L in levels}, goatcounter=site.get('goatcounter', ''), qrname=('root' if is_root else lang['code']), youtube_sub=site['youtube'].rstrip('/') + '?sub_confirmation=1', alternates=alternates, langs=site['langs'], groups=groups, tiers=tiers, axes=axes, book_count=count, preview=preview,
@@ -327,6 +358,14 @@ def build_page(site, env, lang, is_root, collect=None, preview=False):
         pc_ui={k: t['ui'][k] for k in PC_KEYS},
         jsonld=json.dumps(jsonld, ensure_ascii=False).replace('</', '<\\/'),
     )
+    ctx['mu'] = map_ui(code)
+    if map_out:   # 전체 보기 페이지: <목록 페이지>/map/index.html
+        vids = {b['video'] for g in groups for b in g['books'] if b['video']} | {f['ref'] for g in groups for b in g['books'] for f in b['flow'] if f['kind'] == 'video'}
+        sites = {f['ref'].split('?')[0] for g in groups for b in g['books'] for f in b['flow'] if f['kind'] == 'site'}
+        os.makedirs(map_out, exist_ok=True)
+        with open(os.path.join(map_out, 'index.html'), 'w', encoding='utf-8') as f:
+            f.write(env.get_template('map.html').render(ctx, map_url=page_url + 'map/', n_video=len(vids), n_site=len(sites)).replace('<html lang="_root">', '<html lang="en">'))
+    return tpl.render(ctx)
 
 
 BOOK_FREE = {  # 상세 페이지 제목에 붙는 "무료 PDF 교재" — 없으면 영어
@@ -454,22 +493,23 @@ def main():
         desc=root_text['desc'].replace('with English explanations', 'explained in 20 languages'),
         h1='무료 한국어 교재')
     root_lang['code'] = '_root'
-    html_root = build_page(site, env, root_lang, True)
+    html_root = build_page(site, env, root_lang, True, map_out=os.path.join(HERE, 'map'))
     html_root = html_root.replace('<html lang="_root">', '<html lang="en">')
     del site['text']['_root']
     with open(os.path.join(HERE, 'index.html'), 'w', encoding='utf-8') as f:
         f.write(html_root)
     print('index.html')
 
-    urls = [site_url + '/']
+    urls = [site_url + '/', site_url + '/map/']
     book_urls = []
     for L in site['langs']:
         d = os.path.join(HERE, L['code'])
         os.makedirs(d, exist_ok=True)
         got = []
         with open(os.path.join(d, 'index.html'), 'w', encoding='utf-8') as f:
-            f.write(build_page(site, env, L, False, collect=got))
+            f.write(build_page(site, env, L, False, collect=got, map_out=os.path.join(d, 'map')))
         urls.append(f"{site_url}/{L['code']}/")
+        urls.append(f"{site_url}/{L['code']}/map/")
         print(f"{L['code']}/index.html")
         urls += build_guides(site, env, L, d, '../../')
         n = build_book_pages(site, env, L, got)

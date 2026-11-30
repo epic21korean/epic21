@@ -336,6 +336,11 @@ dialog.vdlg::backdrop{background:rgba(0,0,0,.8)}
   background:var(--chip-on);color:var(--chip-on-ink);font-weight:700;font-size:15px}
 .startbtn b{font-weight:400}
 [dir=rtl] .startbtn b{transform:scaleX(-1)}
+.allbtn{display:inline-flex;align-items:center;gap:9px;margin-top:18px;margin-inline-start:6px;min-height:46px;padding:0 18px;border-radius:999px;
+  background:linear-gradient(160deg,#17284F,#0B1430);color:#F4EEDF;font-weight:700;font-size:15px;text-decoration:none;border:1px solid rgba(217,184,114,.55);box-shadow:0 8px 20px -12px rgba(11,20,48,.9)}
+.allbtn svg{width:18px;height:18px;color:#D9B872;flex:none}.allbtn small{font-size:12px;color:#D9B872;font-weight:500}
+.allbtn:hover{border-color:#D9B872}
+@media (max-width:460px){.startbtn,.allbtn{width:100%;justify-content:center;margin-inline-start:0}.allbtn{margin-top:8px}}
 dialog.ldlg.guide{max-width:min(520px,calc(100vw - 24px))}
 .gstep[hidden]{display:none}
 .gpur{flex-direction:column;align-items:stretch}.gax{display:flex;align-items:center;gap:10px;text-align:start;padding:10px 12px}.gax .gaxi{width:40px;height:40px;flex:none}.gax .gaxi svg{width:40px;height:40px}.gax b{display:block}.gax small{display:block;font-size:13px;opacity:.75;font-weight:400}
@@ -571,6 +576,7 @@ details.ax>*:not(summary){margin-inline:14px}
   <button class="startbtn" id="startBtn" type="button" aria-haspopup="dialog">
     <span class="gm gm-sm gm-beg" aria-hidden="true"><i class="on c0"></i><i class="on c1"></i><i class=" c2"></i><i class=" c3"></i></span><span>ဘယ်ကစရမလဲ</span><b aria-hidden="true">→</b>
   </button>
+  <a class="allbtn" href="map/" data-goatcounter-click="map/open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>အားလုံးကြည့်ရန်</span><small lang="ko">전체 보기</small></a>
   
 </header>
 

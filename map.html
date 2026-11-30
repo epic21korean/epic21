@@ -1,0 +1,248 @@
+{#- 전체 보기(사이트 맵) — build.py 가 목록 페이지와 같은 자료로 만든다. 목록 페이지 기준 상대 주소에는 up(../)을 붙인다. -#}
+{%- set up = '../' -%}
+{%- set lc = 'en' if lang.code == '_root' else lang.code -%}
+{%- macro rel(u) -%}{{ u if (u.startswith('http') or u.startswith('#')) else up ~ u }}{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="{{ 'en' if lang.code == '_root' else lang.code }}"{% if lang.rtl %} dir="rtl"{% endif %}>
+<head>{% if preview %}<meta name="robots" content="noindex,nofollow">{% endif %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ mu.title }} · 한눈에 보기 | EPIC21</title>
+<meta name="description" content="{{ t.desc }}">
+<meta name="theme-color" content="#0B1430">
+<link rel="canonical" href="{{ map_url }}">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ up }}{{ base }}icons/favicon-32.png">
+<link rel="apple-touch-icon" href="{{ up }}{{ base }}icons/apple-touch-icon.png">
+{%- for alt in alternates %}
+<link rel="alternate" hreflang="{{ alt.code }}" href="{{ alt.url }}map/">
+{%- endfor %}
+<meta property="og:title" content="{{ mu.title }} · EPIC21">
+<meta property="og:image" content="{{ og_image }}">
+<script>try{var m=localStorage.getItem('epic21-theme');if(m==='light'||m==='dark')document.documentElement.setAttribute('data-theme',m);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700;900&text=%ED%95%9C%EB%88%88%EC%97%90%EB%B3%B4%EA%B8%B0&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+{% if goatcounter %}<script data-goatcounter="https://{{ goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{% endif %}
+<style>
+:root{
+  --bg:#F6F3EC;--surface:#FFFFFF;--ink:#121C38;--soft:#4A5674;--muted:#838BA0;--line:rgba(18,28,56,.10);
+  --gold:#B8924A;--gold2:#D9B872;--navy:#0B1430;--navy2:#17284F;--band:#F07A1A;--row:#FFFFFF;--rowh:#FBF7EE;
+  --sh:0 1px 0 rgba(18,28,56,.04),0 12px 32px -18px rgba(18,28,56,.35);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0A1128;--surface:#111C3B;--ink:#F2EDE2;--soft:#C2C8D8;--muted:#8A93AE;--line:rgba(242,237,226,.10);
+  --row:#111C3B;--rowh:#16234A;--sh:0 14px 34px -18px rgba(0,0,0,.8);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0A1128;--surface:#111C3B;--ink:#F2EDE2;--soft:#C2C8D8;--muted:#8A93AE;--line:rgba(242,237,226,.10);
+  --row:#111C3B;--rowh:#16234A;--sh:0 14px 34px -18px rgba(0,0,0,.8);color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);line-height:1.55;min-height:100vh;
+  font-family:"Noto Sans KR","Noto Sans","Noto Sans Arabic","Noto Nastaliq Urdu","Noto Sans Bengali","Noto Sans Devanagari","Noto Sans Khmer","Noto Sans Myanmar","Noto Sans Sinhala","Noto Sans Thai",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:2px;border-radius:6px}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+
+/* ── 머리: 남색 + 금색 원고지 ── */
+.hero{position:relative;color:#F4EEDF;background:radial-gradient(120% 90% at 85% 0%,#22386B 0%,transparent 60%),linear-gradient(160deg,var(--navy2),var(--navy) 70%);overflow:hidden;
+  padding:calc(14px + env(safe-area-inset-top,0px)) 0 34px}
+.hero::before{content:"";position:absolute;inset:0;opacity:.13;pointer-events:none;
+  background-image:linear-gradient(var(--gold2) 1px,transparent 1px),linear-gradient(90deg,var(--gold2) 1px,transparent 1px);background-size:44px 44px;
+  -webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.bar{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px 0 10px;border-radius:999px;border:1px solid rgba(217,184,114,.45);font-size:14px;font-weight:700}
+.back:hover{background:rgba(217,184,114,.12)}
+.back svg{width:18px;height:18px}[dir=rtl] .back svg{transform:scaleX(-1)}
+.brand{display:inline-flex;align-items:center;gap:8px;font-weight:900;letter-spacing:.06em;font-size:15px;opacity:.9}
+.brand i{width:16px;height:16px;border:2px solid var(--gold2);position:relative}.brand i::after{content:"";position:absolute;inset:3px;background:var(--band)}
+.bar .r{display:flex;gap:6px}
+.ib{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:40px;height:40px;padding:0 10px;border-radius:999px;border:1px solid rgba(217,184,114,.35);color:#F4EEDF;background:none;font:inherit;font-size:13px;cursor:pointer}
+.ib svg{width:18px;height:18px}
+.ttl{position:relative;margin-top:30px;display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.ko{font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(44px,11vw,78px);line-height:1;letter-spacing:.02em;
+  background:linear-gradient(180deg,#FFF6DD,#D9B872 80%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ttl .tr{font-size:clamp(17px,3.6vw,22px);font-weight:700;color:#E9E1CC;padding-bottom:6px}
+.rule{position:relative;height:1px;margin:22px 0 18px;background:linear-gradient(90deg,var(--gold2),rgba(217,184,114,0) 80%)}
+[dir=rtl] .rule{background:linear-gradient(270deg,var(--gold2),rgba(217,184,114,0) 80%)}
+.stats{position:relative;display:flex;flex-wrap:wrap;gap:10px 26px}
+.stat{display:flex;align-items:baseline;gap:8px}
+.stat b{font-size:30px;font-weight:900;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:#C9C3B2}
+.legend{position:relative;display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+@media (max-width:600px){.legend{display:grid;grid-template-columns:1fr 1fr}}
+.lg{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(217,184,114,.22);font-size:13px;color:#E9E1CC}
+
+/* ── 둥근 버튼(영상·연습·PDF·자세히) ── */
+.a{flex:none;display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;color:#fff;position:relative;transition:transform .15s,box-shadow .15s}
+.a svg{width:20px;height:20px}
+.a:hover{transform:translateY(-2px)}
+.a.v{background:#E62117;box-shadow:0 6px 14px -8px #E62117}
+.a.p{background:linear-gradient(135deg,#6D28D9,#2563EB);box-shadow:0 6px 14px -8px #4F46E5}
+.a.d{background:var(--band);box-shadow:0 6px 14px -8px var(--band)}
+.a.m{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.lg .a{width:28px;height:28px}.lg .a svg{width:15px;height:15px}.lg .a.m{color:#F4EEDF;border-color:rgba(217,184,114,.4)}
+.a.off{opacity:.18;pointer-events:none;filter:grayscale(1)}
+
+/* ── 붙어 다니는 길잡이 ── */
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-top:calc(10px + env(safe-area-inset-top,0px));padding-bottom:10px}
+.nav .wrap::-webkit-scrollbar{display:none}
+.nv{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 8px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-weight:700;font-size:14px;white-space:nowrap;box-shadow:var(--sh)}
+.nv .axi{width:30px;height:30px}
+.nv small{font-weight:500;color:var(--muted);font-size:12px}
+
+/* ── 축 ── */
+.ax{margin-top:34px}
+.axh{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;align-items:center;padding:20px;border-radius:18px;
+  background:linear-gradient(135deg,var(--navy2),var(--navy));color:#F4EEDF;box-shadow:var(--sh);position:relative;overflow:hidden}
+.axh::after{content:"";position:absolute;inset:auto -40px -60px auto;width:180px;height:180px;border-radius:50%;border:1px solid rgba(217,184,114,.25)}
+.axh .ic{grid-row:span 3;width:64px;height:64px;border-radius:16px;display:grid;place-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(217,184,114,.3)}
+.axh .ic .axi{width:48px;height:48px}
+.axh h2{font-size:clamp(22px,5vw,28px);font-weight:900;line-height:1.15}
+.axh h2 .k{display:block;font-size:14px;font-weight:700;color:var(--gold2);margin-top:4px}
+.axh .who{font-size:14.5px;color:#E3DCC8}
+.axh .n{font-size:12.5px;color:#B9B19C}.axh .n b{color:var(--gold2);font-size:15px}
+.gl{display:inline-flex;margin-top:12px;gap:8px;align-items:center;padding:10px 14px;border-radius:12px;background:var(--surface);border:1px solid var(--line);font-size:14px;font-weight:600}
+.gl b{color:var(--gold)}
+.grp{margin-top:20px}
+.gh{display:flex;align-items:baseline;gap:10px;padding:0 4px 8px;border-bottom:1px solid var(--gold);margin-bottom:8px}
+.gh h3{font-size:16px;font-weight:800}
+.gh .k{font-size:12.5px;color:var(--muted)}
+.gh .c{margin-inline-start:auto;font-size:12px;color:var(--gold);font-weight:700;white-space:nowrap}
+.rows{list-style:none;display:grid;gap:8px}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px 10px 10px;border-radius:14px;background:var(--row);border:1px solid var(--line);transition:background .15s}
+.row:hover{background:var(--rowh)}
+.cv{width:44px;aspect-ratio:1/1.414;border-radius:4px;overflow:hidden;background:linear-gradient(135deg,#E9E2D2,#D8CDB4);box-shadow:0 4px 10px -6px rgba(0,0,0,.5)}
+.cv img{width:100%;height:100%;object-fit:cover;display:block}
+.tx{min-width:0}
+.nm{font-weight:700;font-size:15.5px;line-height:1.35;overflow-wrap:anywhere}
+.sb{font-size:13px;color:var(--muted);line-height:1.35;margin-top:1px;overflow-wrap:anywhere}
+.lvb{display:inline-flex;align-items:center;gap:5px;margin-top:5px;font-size:11.5px;font-weight:700;color:var(--soft)}
+.lvb i{width:9px;height:9px;border-radius:2px;background:var(--c)}
+.acts{display:flex;gap:6px}
+@media (max-width:600px){
+  .row{grid-template-columns:40px minmax(0,1fr);grid-template-areas:"cv tx" "acts acts";row-gap:10px}
+  .cv{grid-area:cv;width:40px}.tx{grid-area:tx}
+  .acts{grid-area:acts;justify-content:flex-start;padding-inline-start:52px}
+}
+/* 안내 · 구독 */
+.guides{margin-top:40px;display:grid;gap:8px}
+.guides h2{font-size:18px;font-weight:900;margin-bottom:4px}
+.gc{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-weight:700}
+.gc span{font-size:22px}.gc i{margin-inline-start:auto;font-style:normal;color:var(--gold)}
+.sub{margin:44px 0 0;padding:26px 22px;border-radius:20px;text-align:center;color:#F4EEDF;background:linear-gradient(160deg,var(--navy2),var(--navy));position:relative;overflow:hidden}
+.sub::before{content:"";position:absolute;inset:0;opacity:.1;background-image:linear-gradient(var(--gold2) 1px,transparent 1px),linear-gradient(90deg,var(--gold2) 1px,transparent 1px);background-size:36px 36px}
+.sub p{position:relative;font-size:15px;color:#E3DCC8;max-width:30em;margin:0 auto 14px}
+.sub a{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;background:#E62117;color:#fff;font-weight:800}
+.sub a svg{width:22px;height:22px}
+footer{padding:30px 0 calc(40px + env(safe-area-inset-bottom,0px));text-align:center;font-size:12.5px;color:var(--muted)}
+.totop{position:fixed;inset-inline-end:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--gold2);border:1px solid rgba(217,184,114,.4);box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.totop[hidden]{display:none}.totop svg{width:22px;height:22px}
+@media (prefers-reduced-motion:no-preference){.ax{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(10px)}}}
+</style>
+</head>
+<body>
+{%- macro svg(k) -%}
+{%- if k == 'v' -%}<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+{%- elif k == 'p' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+{%- elif k == 'd' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg>
+{%- else -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+{%- endif -%}
+{%- endmacro %}
+{% from 'template_icons.html' import axicon %}
+<header class="hero">
+  <div class="wrap">
+    <div class="bar">
+      <a class="back" href="{{ up }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span class="brand"><i aria-hidden="true"></i>EPIC21</span></a>
+      <div class="r">
+        <button class="ib" id="themeBtn" type="button" aria-label="{{ t.ui.theme }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      </div>
+    </div>
+    <div class="ttl">
+      <h1 class="ko" lang="ko">한눈에 보기</h1>
+      {% if lc != 'ko' %}<p class="tr">{{ mu.title }}</p>{% endif %}
+    </div>
+    <div class="rule"></div>
+    <div class="stats">
+      <div class="stat"><b>{{ book_count }}</b><span>{{ t.ui.books }}</span></div>
+      <div class="stat"><b>{{ n_video }}</b><span>▶ YouTube</span></div>
+      <div class="stat"><b>{{ n_site }}</b><span>✔ {{ mu.practice }}</span></div>
+      <div class="stat"><b>20</b><span>{{ t.ui.languages }}</span></div>
+    </div>
+    <div class="legend" aria-hidden="true">
+      <span class="lg"><span class="a v">{{ svg('v') }}</span>{{ t.ui.watch }}</span>
+      <span class="lg"><span class="a p">{{ svg('p') }}</span>{{ mu.practice }}</span>
+      <span class="lg"><span class="a d">{{ svg('d') }}</span>PDF</span>
+      <span class="lg"><span class="a m">{{ svg('m') }}</span>{{ mu.details }}</span>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="{{ mu.title }}"><div class="wrap">
+  {%- for A in axes %}<a class="nv" href="#m-{{ A.key }}">{{ axicon(A.key) }}{{ A.name }}<small>{{ A.n }}</small></a>{%- endfor %}
+</div></nav>
+
+<main class="wrap">
+{%- for A in axes %}
+<section class="ax" id="m-{{ A.key }}">
+  <div class="axh">
+    <span class="ic">{{ axicon(A.key) }}</span>
+    <h2>{{ A.name }}{% if lc != 'ko' and A.ko != A.name %}<span class="k" lang="ko">{{ A.ko }}</span>{% endif %}</h2>
+    {% if A.who %}<p class="who">{{ A.who }}</p>{% endif %}
+    {%- set cp = t.ui.count.split('{n}') %}
+    <p class="n">{{ cp[0] }}<b>{{ A.n }}</b>{{ cp[1] if cp|length > 1 else '' }}</p>
+  </div>
+  {%- if A.guide %}
+  <a class="gl" href="{{ up }}{{ guide_base }}guide/{{ A.key }}/">📖 {{ guides[0]|selectattr('key','equalto',A.key)|map(attribute='title')|first }} <b>→</b></a>
+  {%- endif %}
+  {%- for g in A.groups %}
+  <div class="grp">
+    {%- if A.groups|length > 1 %}
+    <div class="gh"><h3>{{ g.name }}</h3>{% if lc != 'ko' %}<span class="k" lang="ko">{{ g.ko }}</span>{% endif %}<span class="c">{{ g.books|length }}</span></div>
+    {%- endif %}
+    <ul class="rows">
+    {%- for b in g.books %}
+      {%- set site = (b.flow|selectattr('kind','equalto','site')|list) %}
+      <li class="row">
+        <a class="cv" href="{{ rel(b.page) }}" tabindex="-1" aria-hidden="true"><img src="{{ rel(b.cover) }}" alt="" loading="lazy" width="44" height="62" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='{{ b.cover_fallback }}'}else{this.remove()}"></a>
+        <div class="tx">
+          <a class="nm" lang="ko" href="{{ rel(b.page) }}">{%- if b.single %}{{ b.ko }}{% elif b.vol %}{{ b.ko.split('·')[-1].strip() if '·' in b.ko else (b.ko_sub or b.short) }}{% else %}{{ b.ko_sub or b.short }}{% endif %}</a>
+          {% if lc != 'ko' and b.sub %}<p class="sb" lang="{{ b.sub_lang }}">{{ b.sub }}</p>{% endif %}
+          {%- if b.lv %}<span class="lvb" style="--c:{{ {'start':'#1F9A44','beg':'#1E6FFF','int':'#E57A00','adv':'#D9213A','all':'#8B5CF6'}[b.lv.key] }}"><i></i><span lang="ko">{{ b.lv.ko }}</span>{% if lc != 'ko' %} · {{ b.lv.word }}{% endif %}</span>{% endif %}
+        </div>
+        <div class="acts">
+          <a class="a v" href="{{ b.video_url }}" rel="noopener" aria-label="{{ t.ui.watch }}" title="{{ t.ui.watch }}" data-goatcounter-click="map/{{ b.slug }}/video">{{ svg('v') }}</a>
+          {%- if site %}<a class="a p" href="{{ site[0].ref }}" rel="noopener" aria-label="{{ mu.practice }}" title="{{ mu.practice }}" data-goatcounter-click="map/{{ b.slug }}/site">{{ svg('p') }}</a>{% else %}<span class="a p off" aria-hidden="true">{{ svg('p') }}</span>{% endif %}
+          {%- if b.pdf %}<a class="a d" href="{{ b.pdf }}" target="_blank" rel="noopener" aria-label="PDF" title="PDF{% if b.size %} · {{ b.size }}{% endif %}" data-goatcounter-click="map/{{ b.slug }}/pdf">{{ svg('d') }}</a>{% else %}<span class="a d off" aria-hidden="true">{{ svg('d') }}</span>{% endif %}
+          <a class="a m" href="{{ rel(b.page) }}" aria-label="{{ mu.details }}" title="{{ mu.details }}">{{ svg('m') }}</a>
+        </div>
+      </li>
+    {%- endfor %}
+    </ul>
+  </div>
+  {%- endfor %}
+</section>
+{%- endfor %}
+
+{%- if guides %}
+<section class="guides">
+  <h2>📖 {{ guides[1].corner }}</h2>
+  {%- for x in guides[0] %}<a class="gc" href="{{ up }}{{ guide_base }}guide/{{ x.key }}/"><span aria-hidden="true">{{ {'eps':'🧑‍🏭','topik':'📝','kiip':'🏛️'}.get(x.key,'📖') }}</span>{{ x.title }}<i aria-hidden="true">→</i></a>{%- endfor %}
+</section>
+{%- endif %}
+
+<section class="sub">
+  <p>{{ t.ui.sub_text }}</p>
+  <a href="{{ youtube_sub }}" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>{{ t.ui.sub_btn }}</a>
+</section>
+</main>
+<footer>EPIC21 · @EPIC21korean · {{ t.ui.free }}</footer>
+<a class="totop" id="totop" href="#" hidden aria-label="{{ t.ui.top }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></a>
+<script>
+(function(){
+  var tb=document.getElementById('themeBtn');
+  tb.addEventListener('click',function(){var c=document.documentElement.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');var n=c==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('epic21-theme',n)}catch(e){}});
+  var tt=document.getElementById('totop');addEventListener('scroll',function(){tt.hidden=scrollY<600},{passive:true});
+})();
+</script>
+</body>
+</html>
