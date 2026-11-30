@@ -245,7 +245,9 @@ def build_page(site, env, lang, is_root, collect=None, preview=False):
             page = f"{base}{'en/' if is_root else ''}{b['slug']}/" if is_root else f"{b['slug']}/"
             if preview:
                 page = f"{base}{code}/{b['slug']}/"
-            bk = dict(b, page=page, gname=gt['name'], gdesc=gt['desc'], added=site.get('added', {}).get(b['id'], ''), sub=sub, sub_lang=sub_lang, size=size, short=short, video=vid, video_list=plist if vid else '', video_url=video_url, search=search, pdf=pdf, cover=cover, cover_fallback=cover_fallback, vol_label=vol_label, name=name, single=single, lv=lv)
+            fcode = 'en' if code == '_root' else code   # 학습 순서(시험 영상 → 채점 → 해설 영상): 썸네일로 「풀이 영상이 있다」를 한눈에
+            flow = [dict(f, label=f['ko'], label_tr=(f.get('tr') or {}).get(fcode, (f.get('tr') or {}).get('en', ''))) for f in b.get('flow', [])]
+            bk = dict(b, flow=flow, page=page, gname=gt['name'], gdesc=gt['desc'], added=site.get('added', {}).get(b['id'], ''), sub=sub, sub_lang=sub_lang, size=size, short=short, video=vid, video_list=plist if vid else '', video_url=video_url, search=search, pdf=pdf, cover=cover, cover_fallback=cover_fallback, vol_label=vol_label, name=name, single=single, lv=lv)
             books.append(bk)
             if collect is not None:
                 collect.append(bk)
