@@ -119,8 +119,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   border-bottom:1.5px solid var(--grid-soft);border-inline-end:1.5px solid var(--grid-soft);
   font-size:calc(var(--c) * .62);color:var(--ink)}
 @media (prefers-reduced-motion:no-preference){
-  .gk span b{display:inline-block;opacity:0;transform:translateY(.12em);animation:ink .5s cubic-bezier(.2,.7,.2,1) forwards;font-weight:inherit}
-  {% for i in range(9) %}.gk span:nth-child({{ i+1 }}) b{animation-delay:{{ 120 + i*90 }}ms}{% endfor %}
+  .gk span b{display:inline-block;opacity:.35;transform:translateY(.12em);animation:ink .35s cubic-bezier(.2,.7,.2,1) forwards;font-weight:inherit}
+  {% for i in range(9) %}.gk span:nth-child({{ i+1 }}) b{animation-delay:{{ i*45 }}ms}{% endfor %}
 }
 @keyframes ink{to{opacity:1;transform:none}}
 .h1loc{font-size:clamp(22px,4.4vw,34px);font-weight:900;line-height:1.3;margin-top:22px;max-width:22em}
@@ -320,6 +320,7 @@ dialog.vdlg::backdrop{background:rgba(0,0,0,.8)}
 [dir=rtl] .startbtn b{transform:scaleX(-1)}
 dialog.ldlg.guide{max-width:min(520px,calc(100vw - 24px))}
 .gstep[hidden]{display:none}
+.gpur{flex-direction:column;align-items:stretch}.gax{display:flex;align-items:center;gap:10px;text-align:start;padding:10px 12px}.gax .gaxi{width:40px;height:40px;flex:none}.gax .gaxi svg{width:40px;height:40px}.gax b{display:block}.gax small{display:block;font-size:13px;opacity:.75;font-weight:400}
 .gq{font-size:19px;font-weight:700;line-height:1.45;margin:6px 0 16px}
 .gans{display:flex;flex-wrap:wrap;gap:10px}
 .gbtn{min-height:48px;padding:0 22px;border-radius:8px;border:1.5px solid var(--line);background:var(--surface);font-weight:700;font-size:16px}
@@ -736,7 +737,7 @@ details.ax>*:not(summary){margin-inline:14px}
       {%- endfor %}
       <ol class="mflow">
         {%- for f in b.flow if f.kind == 'video' %}
-        <li><a href="https://www.youtube.com/watch?v={{ f.ref }}{% if b.video_list %}&list={{ b.video_list }}{% endif %}" rel="noopener" title="{{ f.label }}{% if f.label_tr %} · {{ f.label_tr }}{% endif %}">
+        <li><a href="https://www.youtube.com/watch?v={{ f.ref }}{% if f.t %}&t={{ f.t }}s{% endif %}{% if b.video_list %}&list={{ b.video_list }}{% endif %}" rel="noopener" title="{{ f.label }}{% if f.label_tr %} · {{ f.label_tr }}{% endif %}">
           <span class="mt" data-no="{{ f.no }}"><img src="https://i.ytimg.com/vi/{{ f.ref }}/mqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"></i></span>
           <span class="ml"{% if lang.code != 'ko' and f.label_tr %} lang="{{ 'en' if lang.code == '_root' else lang.code }}"{% else %} lang="ko"{% endif %}>{{ f.label_tr if (lang.code != 'ko' and f.label_tr) else f.label }}</span></a></li>
         {%- endfor %}
@@ -774,6 +775,9 @@ details.ax>*:not(summary){margin-inline:14px}
 <a class="totop" id="totop" href="#" aria-label="{{ t.ui.top }}" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></svg></a>
 <dialog class="ldlg guide" id="guideDlg" aria-labelledby="guideT">
   <div class="ldlg-head"><h2 id="guideT">{{ t.ui.start }}</h2><button class="ibtn" type="button" data-close aria-label="{{ t.ui.close }}">✕</button></div>
+  <div class="gstep" data-step="0"><p class="gq">{{ t.ui.q0 }}</p><div class="gans gpur">
+    {%- for A in axes if not A.minor and A.key in ('eps','topik','kiip') %}<button type="button" class="gbtn gax" data-ax2="{{ A.key }}"><span class="gaxi">{{ axicon(A.key) }}</span><span><b>{{ A.name }}</b><small>{{ A.who }}</small></span></button>{%- endfor %}
+    <button type="button" class="gbtn" data-go="1">{{ t.ui.q0x }}</button></div></div>
   <div class="gstep" data-step="1"><p class="gq">{{ t.ui.q1 }}</p><div class="gans"><button type="button" class="gbtn" data-go="2">{{ t.ui.yes }}</button><button type="button" class="gbtn" data-res="hangul">{{ t.ui.no }}</button></div></div>
   <div class="gstep" data-step="2" hidden><p class="gq">{{ t.ui.q2 }}</p><div class="gans"><button type="button" class="gbtn" data-go="3">{{ t.ui.yes }}</button><button type="button" class="gbtn" data-res="beg">{{ t.ui.no }}</button></div></div>
   <div class="gstep" data-step="3" hidden><p class="gq">{{ t.ui.q3 }}</p><div class="gans"><button type="button" class="gbtn" data-res="adv">{{ t.ui.yes }}</button><button type="button" class="gbtn" data-res="int">{{ t.ui.no }}</button></div></div>
@@ -1060,8 +1064,9 @@ details.ax>*:not(summary){margin-inline:14px}
   /* 어디서부터 시작할까 */
   var gd=$('#guideDlg'), LV={{ level_names|tojson }}, gres='';
   function gstep(n){$$('.gstep',gd).forEach(function(x){x.hidden=x.dataset.step!==String(n)})}
-  $('#startBtn').addEventListener('click',function(){gstep(1);gd.showModal();track('guide/open','수준 찾기 열기')});
+  $('#startBtn').addEventListener('click',function(){gstep(0);gd.showModal();track('guide/open','수준 찾기 열기')});
   gd.addEventListener('click',function(e){
+    var ax=e.target.closest('[data-ax2]'); if(ax){gd.close();openTarget('ax-'+ax.dataset.ax2);track('guide/ax/'+ax.dataset.ax2,'목적 '+ax.dataset.ax2);return}
     var g=e.target.closest('[data-go]'); if(g){gstep(g.dataset.go);return}
     var r=e.target.closest('[data-res]'); if(!r)return;
     gres=r.dataset.res; var key=gres==='hangul'?($('#lv-start')?'start':'beg'):gres;
@@ -1069,7 +1074,7 @@ details.ax>*:not(summary){margin-inline:14px}
     $('#gresText').textContent=gres==='hangul'?UI.rhangul:UI.rlevel.replace('{level}',LV[key]||key);
     gstep('res'); track('guide/'+gres,'수준 찾기 결과 '+gres);
   });
-  $('#gAgain').addEventListener('click',function(){gstep(1)});
+  $('#gAgain').addEventListener('click',function(){gstep(0)});
   $('#gShow').addEventListener('click',function(){
     gd.close();
     var key=gres==='hangul'?($('#lv-start')?'start':'beg'):gres;

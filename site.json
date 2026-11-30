@@ -165,7 +165,7 @@
    "name": "ភាសាខ្មែរ",
    "rtl": false,
    "en": "Khmer",
-   "ko": "캄보디아어"
+   "ko": "크메르어"
   },
   {
    "file": "Burmese",
@@ -316,7 +316,9 @@
     "pc_menu": "주소창 오른쪽 끝의 설치 아이콘을 누르거나, 브라우저 메뉴(⋮ 또는 …)에서 ‘앱 설치’를 고르세요.",
     "pc_mac": "화면 맨 위 메뉴 막대에서 ‘파일’ → ‘Dock에 추가’를 누르세요.",
     "pc_other": "이 브라우저에서는 설치할 수 없어요. 크롬(Chrome)이나 엣지(Edge)에서 이 링크를 여세요.",
-    "pc_done": "완료! 이제 바탕화면·작업 표시줄·Dock에서 EPIC21을 바로 여세요."
+    "pc_done": "완료! 이제 바탕화면·작업 표시줄·Dock에서 EPIC21을 바로 여세요.",
+    "q0": "한국어를 왜 배우나요?",
+    "q0x": "그냥 배우고 싶어요 → 내 수준 찾기"
    }
   },
   "en": {
@@ -418,7 +420,9 @@
     "pc_menu": "Click the install icon at the right end of the address bar, or choose “Install app” in the browser menu (⋮ or …).",
     "pc_mac": "In the menu bar at the top of the screen, choose File → Add to Dock.",
     "pc_other": "This browser can’t install apps. Open this link in Chrome or Edge.",
-    "pc_done": "Done! Open EPIC21 from your desktop, taskbar or Dock anytime."
+    "pc_done": "Done! Open EPIC21 from your desktop, taskbar or Dock anytime.",
+    "q0": "Why are you learning Korean?",
+    "q0x": "Just for fun → find my level"
    }
   },
   "es": {
@@ -561,7 +565,9 @@
     "pc_menu": "Haz clic en el icono de instalación al final de la barra de direcciones o elige «Instalar aplicación» en el menú del navegador (⋮ o …).",
     "pc_mac": "En la barra de menús de la parte superior, elige Archivo → Añadir al Dock.",
     "pc_other": "Este navegador no puede instalar aplicaciones. Abre este enlace en Chrome o Edge.",
-    "pc_done": "¡Listo! Abre EPIC21 cuando quieras desde el escritorio, la barra de tareas o el Dock."
+    "pc_done": "¡Listo! Abre EPIC21 cuando quieras desde el escritorio, la barra de tareas o el Dock.",
+    "q0": "¿Para qué aprendes coreano?",
+    "q0x": "Solo por aprender → ver mi nivel"
    }
   },
   "fr": {
@@ -704,7 +710,9 @@
     "pc_menu": "Cliquez sur l’icône d’installation au bout de la barre d’adresse, ou choisissez « Installer l’application » dans le menu du navigateur (⋮ ou …).",
     "pc_mac": "Dans la barre des menus en haut de l’écran, choisissez Fichier → Ajouter au Dock.",
     "pc_other": "Ce navigateur ne peut pas installer d’applications. Ouvrez ce lien dans Chrome ou Edge.",
-    "pc_done": "C’est fait ! Ouvrez EPIC21 quand vous voulez depuis le bureau, la barre des tâches ou le Dock."
+    "pc_done": "C’est fait ! Ouvrez EPIC21 quand vous voulez depuis le bureau, la barre des tâches ou le Dock.",
+    "q0": "Pourquoi apprenez-vous le coréen ?",
+    "q0x": "Juste pour apprendre → trouver mon niveau"
    }
   },
   "pt": {
@@ -847,7 +855,9 @@
     "pc_menu": "Clique no ícone de instalação no fim da barra de endereço ou escolha “Instalar app” no menu do navegador (⋮ ou …).",
     "pc_mac": "Na barra de menus no topo da tela, escolha Arquivo → Adicionar ao Dock.",
     "pc_other": "Este navegador não instala apps. Abra este link no Chrome ou no Edge.",
-    "pc_done": "Pronto! Abra o EPIC21 quando quiser pela área de trabalho, barra de tarefas ou Dock."
+    "pc_done": "Pronto! Abra o EPIC21 quando quiser pela área de trabalho, barra de tarefas ou Dock.",
+    "q0": "Para que você aprende coreano?",
+    "q0x": "Só por aprender → ver meu nível"
    }
   },
   "id": {
@@ -990,7 +1000,9 @@
     "pc_menu": "Klik ikon pasang di ujung kanan bilah alamat, atau pilih “Instal aplikasi” di menu browser (⋮ atau …).",
     "pc_mac": "Di bilah menu bagian atas layar, pilih Arsip (File) → Tambahkan ke Dock (Add to Dock).",
     "pc_other": "Browser ini tidak bisa memasang aplikasi. Buka tautan ini di Chrome atau Edge.",
-    "pc_done": "Selesai! Buka EPIC21 kapan saja dari desktop, taskbar, atau Dock."
+    "pc_done": "Selesai! Buka EPIC21 kapan saja dari desktop, taskbar, atau Dock.",
+    "q0": "Untuk apa kamu belajar bahasa Korea?",
+    "q0x": "Sekadar belajar → cari level saya"
    }
   },
   "vi": {
@@ -1133,7 +1145,9 @@
     "pc_menu": "Bấm biểu tượng cài đặt ở cuối thanh địa chỉ, hoặc chọn “Cài đặt ứng dụng” trong menu trình duyệt (⋮ hoặc …).",
     "pc_mac": "Trên thanh menu ở đầu màn hình, chọn Tệp (File) → Thêm vào Dock (Add to Dock).",
     "pc_other": "Trình duyệt này không cài được ứng dụng. Hãy mở liên kết này bằng Chrome hoặc Edge.",
-    "pc_done": "Xong! Giờ hãy mở EPIC21 ngay từ màn hình nền, thanh tác vụ hoặc Dock."
+    "pc_done": "Xong! Giờ hãy mở EPIC21 ngay từ màn hình nền, thanh tác vụ hoặc Dock.",
+    "q0": "Bạn học tiếng Hàn để làm gì?",
+    "q0x": "Chỉ muốn học → tìm trình độ của tôi"
    }
   },
   "tl": {
@@ -1276,7 +1290,9 @@
     "pc_menu": "I-click ang install icon sa dulo ng address bar, o piliin ang “Install app” sa menu ng browser (⋮ o …).",
     "pc_mac": "Sa menu bar sa itaas ng screen, piliin ang File → Add to Dock.",
     "pc_other": "Hindi makapag-install ng app ang browser na ito. Buksan ang link na ito sa Chrome o Edge.",
-    "pc_done": "Tapos na! Buksan ang EPIC21 anumang oras mula sa desktop, taskbar o Dock."
+    "pc_done": "Tapos na! Buksan ang EPIC21 anumang oras mula sa desktop, taskbar o Dock.",
+    "q0": "Bakit ka nag-aaral ng Korean?",
+    "q0x": "Gusto ko lang matuto → alamin ang level ko"
    }
   },
   "uz": {
@@ -1419,7 +1435,9 @@
     "pc_menu": "Manzil satrining o‘ng chetidagi o‘rnatish belgisini bosing yoki brauzer menyusidan (⋮ yoki …) “Ilovani o‘rnatish”ni tanlang.",
     "pc_mac": "Ekran tepasidagi menyu satrida File → Add to Dock ni tanlang.",
     "pc_other": "Bu brauzer ilova o‘rnata olmaydi. Havolani Chrome yoki Edge’da oching.",
-    "pc_done": "Tayyor! Endi EPIC21 ni ish stoli, vazifalar paneli yoki Dock’dan oching."
+    "pc_done": "Tayyor! Endi EPIC21 ni ish stoli, vazifalar paneli yoki Dock’dan oching.",
+    "q0": "Koreys tilini nima uchun o‘rganyapsiz?",
+    "q0x": "Shunchaki o‘rganmoqchiman → darajamni aniqlash"
    }
   },
   "ru": {
@@ -1562,7 +1580,9 @@
     "pc_menu": "Нажмите значок установки в правом конце адресной строки или выберите «Установить приложение» в меню браузера (⋮ или …).",
     "pc_mac": "В строке меню вверху экрана выберите Файл → Добавить в Dock.",
     "pc_other": "Этот браузер не умеет устанавливать приложения. Откройте ссылку в Chrome или Edge.",
-    "pc_done": "Готово! Открывайте EPIC21 с рабочего стола, панели задач или из Dock."
+    "pc_done": "Готово! Открывайте EPIC21 с рабочего стола, панели задач или из Dock.",
+    "q0": "Зачем вы учите корейский?",
+    "q0x": "Просто так → узнать мой уровень"
    }
   },
   "mn": {
@@ -1705,7 +1725,9 @@
     "pc_menu": "Хаягийн мөрийн баруун захын суулгах дүрсийг дарах эсвэл хөтчийн цэснээс (⋮ эсвэл …) “Апп суулгах”-ыг сонгоорой.",
     "pc_mac": "Дэлгэцийн дээд талын цэсний мөрөөс File → Add to Dock-ийг сонгоорой.",
     "pc_other": "Энэ хөтөч апп суулгаж чадахгүй. Холбоосыг Chrome эсвэл Edge-ээр нээгээрэй.",
-    "pc_done": "Боллоо! EPIC21-ийг ширээний дэлгэц, ажлын самбар эсвэл Dock-оос хүссэн үедээ нээгээрэй."
+    "pc_done": "Боллоо! EPIC21-ийг ширээний дэлгэц, ажлын самбар эсвэл Dock-оос хүссэн үедээ нээгээрэй.",
+    "q0": "Та солонгос хэлийг юунд сурч байна вэ?",
+    "q0x": "Зүгээр сурах → түвшнээ олох"
    }
   },
   "ja": {
@@ -1848,7 +1870,9 @@
     "pc_menu": "アドレスバーの右端にあるインストールのアイコンを押すか、ブラウザのメニュー（⋮ または …）で「アプリをインストール」を選んでください。",
     "pc_mac": "画面上部のメニューバーで「ファイル」→「Dockに追加」を選んでください。",
     "pc_other": "このブラウザではインストールできません。ChromeかEdgeでこのリンクを開いてください。",
-    "pc_done": "完了！デスクトップ、タスクバー、DockからいつでもEPIC21を開けます。"
+    "pc_done": "完了！デスクトップ、タスクバー、DockからいつでもEPIC21を開けます。",
+    "q0": "何のために韓国語を学びますか？",
+    "q0x": "ただ学びたい → レベルを調べる"
    }
   },
   "zh-Hans": {
@@ -1991,7 +2015,9 @@
     "pc_menu": "点击地址栏最右侧的安装图标，或在浏览器菜单（⋮ 或 …）中选择“安装应用”。",
     "pc_mac": "在屏幕顶部的菜单栏中选择“文件”→“添加到程序坞”。",
     "pc_other": "此浏览器无法安装应用。请用 Chrome 或 Edge 打开此链接。",
-    "pc_done": "完成！现在可以随时从桌面、任务栏或程序坞打开 EPIC21。"
+    "pc_done": "完成！现在可以随时从桌面、任务栏或程序坞打开 EPIC21。",
+    "q0": "你为什么学韩语？",
+    "q0x": "只是想学 → 测我的级别"
    }
   },
   "th": {
@@ -2134,7 +2160,9 @@
     "pc_menu": "คลิกไอคอนติดตั้งที่ปลายขวาของแถบที่อยู่ หรือเลือก “ติดตั้งแอป” ในเมนูเบราว์เซอร์ (⋮ หรือ …)",
     "pc_mac": "ในแถบเมนูด้านบนของหน้าจอ เลือก ไฟล์ (File) → เพิ่มไปยัง Dock (Add to Dock)",
     "pc_other": "เบราว์เซอร์นี้ติดตั้งแอปไม่ได้ โปรดเปิดลิงก์นี้ใน Chrome หรือ Edge",
-    "pc_done": "เสร็จแล้ว! เปิด EPIC21 ได้ทุกเมื่อจากเดสก์ท็อป แถบงาน หรือ Dock"
+    "pc_done": "เสร็จแล้ว! เปิด EPIC21 ได้ทุกเมื่อจากเดสก์ท็อป แถบงาน หรือ Dock",
+    "q0": "คุณเรียนภาษาเกาหลีเพื่ออะไร?",
+    "q0x": "แค่อยากเรียน → หาระดับของฉัน"
    }
   },
   "km": {
@@ -2277,7 +2305,9 @@
     "pc_menu": "ចុចរូបតំណាងដំឡើងនៅចុងខាងស្តាំនៃរបារអាសយដ្ឋាន ឬជ្រើស “Install app” ក្នុងម៉ឺនុយកម្មវិធីរុករក (⋮ ឬ …)។",
     "pc_mac": "នៅរបារម៉ឺនុយខាងលើអេក្រង់ ជ្រើស File → Add to Dock។",
     "pc_other": "កម្មវិធីរុករកនេះមិនអាចដំឡើងកម្មវិធីបានទេ។ សូមបើកតំណនេះក្នុង Chrome ឬ Edge។",
-    "pc_done": "រួចរាល់! ឥឡូវបើក EPIC21 ពីផ្ទៃតុ របារភារកិច្ច ឬ Dock បានគ្រប់ពេល។"
+    "pc_done": "រួចរាល់! ឥឡូវបើក EPIC21 ពីផ្ទៃតុ របារភារកិច្ច ឬ Dock បានគ្រប់ពេល។",
+    "q0": "ហេតុអ្វីបានជាអ្នករៀនភាសាកូរ៉េ?",
+    "q0x": "គ្រាន់តែចង់រៀន → ស្វែងរកកម្រិតខ្ញុំ"
    }
   },
   "my": {
@@ -2420,7 +2450,9 @@
     "pc_menu": "လိပ်စာဘား၏ ညာဘက်အစွန်ရှိ install အိုင်ကွန်ကို နှိပ်ပါ၊ သို့မဟုတ် browser menu (⋮ သို့မဟုတ် …) တွင် “Install app” ကို ရွေးပါ။",
     "pc_mac": "မျက်နှာပြင်ထိပ်ရှိ menu bar တွင် File → Add to Dock ကို ရွေးပါ။",
     "pc_other": "ဤ browser သည် app ထည့်သွင်း၍ မရပါ။ ဤလင့်ခ်ကို Chrome သို့မဟုတ် Edge တွင် ဖွင့်ပါ။",
-    "pc_done": "ပြီးပါပြီ! EPIC21 ကို Desktop၊ Taskbar သို့မဟုတ် Dock မှ အချိန်မရွေး ဖွင့်ပါ။"
+    "pc_done": "ပြီးပါပြီ! EPIC21 ကို Desktop၊ Taskbar သို့မဟုတ် Dock မှ အချိန်မရွေး ဖွင့်ပါ။",
+    "q0": "ကိုရီးယားဘာသာကို ဘာကြောင့် သင်နေသလဲ?",
+    "q0x": "သင်ချင်လို့ → ကျွန်ုပ်အဆင့် ရှာရန်"
    }
   },
   "ne": {
@@ -2563,7 +2595,9 @@
     "pc_menu": "ठेगाना पट्टीको दायाँ छेउको इन्स्टल आइकन थिच्नुहोस्, वा ब्राउजर मेनु (⋮ वा …) मा “Install app” छान्नुहोस्।",
     "pc_mac": "स्क्रिनको माथिको मेनु पट्टीमा File → Add to Dock छान्नुहोस्।",
     "pc_other": "यो ब्राउजरले एप इन्स्टल गर्न सक्दैन। यो लिङ्क Chrome वा Edge मा खोल्नुहोस्।",
-    "pc_done": "भयो! अब EPIC21 डेस्कटप, टास्कबार वा Dock बाट जुनसुकै बेला खोल्नुहोस्।"
+    "pc_done": "भयो! अब EPIC21 डेस्कटप, टास्कबार वा Dock बाट जुनसुकै बेला खोल्नुहोस्।",
+    "q0": "तपाईं किन कोरियाली सिक्दै हुनुहुन्छ?",
+    "q0x": "सिक्न मात्र → मेरो स्तर खोज्नुहोस्"
    }
   },
   "bn": {
@@ -2706,7 +2740,9 @@
     "pc_menu": "ঠিকানা বারের ডান প্রান্তের ইনস্টল আইকনে ক্লিক করুন, অথবা ব্রাউজারের মেনু (⋮ বা …) থেকে “Install app” বেছে নিন।",
     "pc_mac": "স্ক্রিনের উপরের মেনু বারে File → Add to Dock বেছে নিন।",
     "pc_other": "এই ব্রাউজারে অ্যাপ ইনস্টল করা যায় না। লিংকটি Chrome বা Edge-এ খুলুন।",
-    "pc_done": "হয়ে গেছে! এখন ডেস্কটপ, টাস্কবার বা Dock থেকে যেকোনো সময় EPIC21 খুলুন।"
+    "pc_done": "হয়ে গেছে! এখন ডেস্কটপ, টাস্কবার বা Dock থেকে যেকোনো সময় EPIC21 খুলুন।",
+    "q0": "আপনি কেন কোরিয়ান শিখছেন?",
+    "q0x": "শুধু শিখতে চাই → আমার লেভেল খুঁজুন"
    }
   },
   "si": {
@@ -2849,7 +2885,9 @@
     "pc_menu": "ලිපින තීරුවේ දකුණු කෙළවරේ ඇති ස්ථාපන අයිකනය ඔබන්න, නැතහොත් බ්‍රවුසර මෙනුවේ (⋮ හෝ …) “Install app” තෝරන්න.",
     "pc_mac": "තිරයේ ඉහළ මෙනු තීරුවේ File → Add to Dock තෝරන්න.",
     "pc_other": "මෙම බ්‍රවුසරයට යෙදුම් ස්ථාපනය කළ නොහැක. මෙම සබැඳිය Chrome හෝ Edge තුළ විවෘත කරන්න.",
-    "pc_done": "අවසන්! දැන් ඩෙස්ක්ටොප්, ටාස්ක්බාර් හෝ Dock වෙතින් ඕනෑම වේලාවක EPIC21 විවෘත කරන්න."
+    "pc_done": "අවසන්! දැන් ඩෙස්ක්ටොප්, ටාස්ක්බාර් හෝ Dock වෙතින් ඕනෑම වේලාවක EPIC21 විවෘත කරන්න.",
+    "q0": "ඔබ කොරියානු ඉගෙන ගන්නේ ඇයි?",
+    "q0x": "ඉගෙන ගන්න පමණයි → මගේ මට්ටම සොයන්න"
    }
   },
   "ar": {
@@ -2992,7 +3030,9 @@
     "pc_menu": "انقر على أيقونة التثبيت في طرف شريط العنوان، أو اختر «تثبيت التطبيق» من قائمة المتصفح (⋮ أو …).",
     "pc_mac": "من شريط القوائم أعلى الشاشة اختر ملف (File) ← إضافة إلى Dock (Add to Dock).",
     "pc_other": "لا يستطيع هذا المتصفح تثبيت التطبيقات. افتح هذا الرابط في Chrome أو Edge.",
-    "pc_done": "تم! افتح EPIC21 في أي وقت من سطح المكتب أو شريط المهام أو Dock."
+    "pc_done": "تم! افتح EPIC21 في أي وقت من سطح المكتب أو شريط المهام أو Dock.",
+    "q0": "لماذا تتعلم الكورية؟",
+    "q0x": "للتعلّم فقط ← اعرف مستواي"
    }
   },
   "ur": {
@@ -3135,7 +3175,9 @@
     "pc_menu": "ایڈریس بار کے آخری سرے پر انسٹال آئیکن پر کلک کریں، یا براؤزر مینو (⋮ یا …) میں “Install app” منتخب کریں۔",
     "pc_mac": "اسکرین کے اوپر مینو بار میں File ← Add to Dock منتخب کریں۔",
     "pc_other": "یہ براؤزر ایپ انسٹال نہیں کر سکتا۔ یہ لنک Chrome یا Edge میں کھولیں۔",
-    "pc_done": "ہو گیا! اب EPIC21 کو ڈیسک ٹاپ، ٹاسک بار یا Dock سے کسی بھی وقت کھولیں۔"
+    "pc_done": "ہو گیا! اب EPIC21 کو ڈیسک ٹاپ، ٹاسک بار یا Dock سے کسی بھی وقت کھولیں۔",
+    "q0": "آپ کورین کیوں سیکھ رہے ہیں؟",
+    "q0x": "بس سیکھنا ہے ← میرا لیول معلوم کریں"
    }
   }
  },
@@ -3972,7 +4014,7 @@
    "ko": "2056 시간여행 가이드북 시리즈 1 (#01~#10)",
    "en": "Time Travel Guide 2056 · Series 1 (#01–#10)",
    "vol": 1,
-   "ko_sub": "시리즈 1",
+   "ko_sub": "시리즈 1 · #01~#10",
    "en_sub": "#01–#10",
    "video": "5mWymAi3eFg"
   },
@@ -3984,7 +4026,7 @@
    "ko": "2056 시간여행 가이드북 시리즈 2 (#11~#20)",
    "en": "Time Travel Guide 2056 · Series 2 (#11–#20)",
    "vol": 2,
-   "ko_sub": "시리즈 2",
+   "ko_sub": "시리즈 2 · #11~#20",
    "en_sub": "#11–#20",
    "video": "NJsQvsHVX2E"
   },
@@ -3996,7 +4038,7 @@
    "ko": "2056 시간여행 가이드북 시리즈 3 (#21~#30)",
    "en": "Time Travel Guide 2056 · Series 3 (#21–#30)",
    "vol": 3,
-   "ko_sub": "시리즈 3",
+   "ko_sub": "시리즈 3 · #21~#30",
    "en_sub": "#21–#30",
    "video": "f2WTAx2mJ-g"
   },
@@ -4008,7 +4050,7 @@
    "ko": "2056 시간여행 가이드북 시리즈 4 (#31~#40)",
    "en": "Time Travel Guide 2056 · Series 4 (#31–#40)",
    "vol": 4,
-   "ko_sub": "시리즈 4",
+   "ko_sub": "시리즈 4 · #31~#40",
    "en_sub": "#31–#40",
    "video": "4TRgrjYLRnQ"
   },
@@ -4020,7 +4062,7 @@
    "ko": "2056 시간여행 가이드북 시리즈 5 (#41~#50)",
    "en": "Time Travel Guide 2056 · Series 5 (#41–#50)",
    "vol": 5,
-   "ko_sub": "시리즈 5",
+   "ko_sub": "시리즈 5 · #41~#50",
    "en_sub": "#41–#50",
    "video": "xsk8I-d39jE"
   },
@@ -4564,7 +4606,95 @@
     "fr": "Examen 1 · 40 questions, 50 minutes"
    },
    "video": "jdF8gxbYMDY",
-   "playlist": "PLQTlQrYgFhkc"
+   "playlist": "PLQTlQrYgFhkc",
+   "flow": [
+    {
+     "kind": "video",
+     "ref": "eJd2BXoV5tM",
+     "t": 0,
+     "icon": "🎧",
+     "ko": "듣기 시험 영상",
+     "tr": {
+      "en": "Listening test video",
+      "vi": "Video thi nghe",
+      "ne": "सुनाइ परीक्षा भिडियो",
+      "ru": "Видео: аудирование",
+      "mn": "Сонсголын шалгалтын бичлэг",
+      "my": "နားထောင်ခြင်း စာမေးပွဲ ဗီဒီယို",
+      "bn": "শোনার পরীক্ষার ভিডিও",
+      "es": "Video de audición",
+      "si": "සවන්දීමේ විභාග වීඩියෝව",
+      "ar": "فيديو اختبار الاستماع",
+      "ur": "سننے کے امتحان کی ویڈیو",
+      "uz": "Tinglash imtihoni videosi",
+      "id": "Video ujian menyimak",
+      "ja": "聞き取り試験の動画",
+      "zh-Hans": "听力考试视频",
+      "km": "វីដេអូប្រឡងស្តាប់",
+      "tl": "Video ng pagsusulit sa pakikinig",
+      "th": "วิดีโอสอบการฟัง",
+      "pt": "Vídeo da prova de audição",
+      "fr": "Vidéo de l'épreuve d'écoute"
+     }
+    },
+    {
+     "kind": "site",
+     "ref": "https://epic21korean.github.io/epic21/eps/set01.html",
+     "icon": "📱✅",
+     "ko": "휴대폰으로 풀기 · 바로 점수",
+     "tr": {
+      "en": "Take it on your phone · instant score",
+      "ne": "मोबाइलमा हल गर्नुहोस् · तुरुन्त अंक",
+      "ru": "Решить на телефоне · сразу балл",
+      "mn": "Утсаараа бодох · шууд оноо",
+      "my": "ဖုန်းဖြင့် ဖြေ · ချက်ချင်း အမှတ်",
+      "vi": "Làm bài trên điện thoại · biết điểm ngay",
+      "bn": "মোবাইলে সমাধান · সঙ্গে সঙ্গে নম্বর",
+      "es": "Hazlo en el móvil · nota al instante",
+      "si": "දුරකථනයෙන් විසඳන්න · වහාම ලකුණු",
+      "ar": "حلّ على الهاتف · الدرجة فورًا",
+      "ur": "فون پر حل کریں · فوراً نمبر",
+      "uz": "Telefonda yeching · darhol ball",
+      "id": "Kerjakan di HP · nilai langsung",
+      "ja": "スマホで解く · すぐ点数",
+      "zh-Hans": "手机作答 · 立即出分",
+      "km": "ធ្វើលើទូរស័ព្ទ · ពិន្ទុភ្លាមៗ",
+      "tl": "Sagutan sa cellphone · iskor agad",
+      "th": "ทำบนมือถือ · รู้คะแนนทันที",
+      "pt": "Faça no celular · nota na hora",
+      "fr": "Sur votre téléphone · note immédiate"
+     }
+    },
+    {
+     "kind": "video",
+     "ref": "jdF8gxbYMDY",
+     "t": 0,
+     "icon": "✅",
+     "ko": "정답·해설",
+     "tr": {
+      "en": "Answers & explanations",
+      "vi": "Đáp án & giải thích",
+      "ne": "उत्तर र व्याख्या",
+      "ru": "Ответы и разбор",
+      "mn": "Хариу ба тайлбар",
+      "my": "အဖြေနှင့် ရှင်းလင်းချက်",
+      "bn": "উত্তর ও ব্যাখ্যা",
+      "es": "Respuestas y explicación",
+      "si": "පිළිතුරු සහ පැහැදිලි කිරීම",
+      "ar": "الإجابات والشرح",
+      "ur": "جوابات اور وضاحت",
+      "uz": "Javoblar va izoh",
+      "id": "Jawaban & pembahasan",
+      "ja": "正解と解説",
+      "zh-Hans": "答案与解析",
+      "km": "ចម្លើយ និងការពន្យល់",
+      "tl": "Mga sagot at paliwanag",
+      "th": "เฉลยและคำอธิบาย",
+      "pt": "Respostas e explicação",
+      "fr": "Réponses et explications"
+     }
+    }
+   ]
   },
   {
    "id": "epic21-eps-mock02",
@@ -4598,7 +4728,95 @@
     "fr": "Examen 2 · 40 questions, 50 minutes"
    },
    "video": "jdF8gxbYMDY",
-   "playlist": "PLQTlQrYgFhkc"
+   "playlist": "PLQTlQrYgFhkc",
+   "flow": [
+    {
+     "kind": "video",
+     "ref": "eJd2BXoV5tM",
+     "t": 605,
+     "icon": "🎧",
+     "ko": "듣기 시험 영상",
+     "tr": {
+      "en": "Listening test video",
+      "vi": "Video thi nghe",
+      "ne": "सुनाइ परीक्षा भिडियो",
+      "ru": "Видео: аудирование",
+      "mn": "Сонсголын шалгалтын бичлэг",
+      "my": "နားထောင်ခြင်း စာမေးပွဲ ဗီဒီယို",
+      "bn": "শোনার পরীক্ষার ভিডিও",
+      "es": "Video de audición",
+      "si": "සවන්දීමේ විභාග වීඩියෝව",
+      "ar": "فيديو اختبار الاستماع",
+      "ur": "سننے کے امتحان کی ویڈیو",
+      "uz": "Tinglash imtihoni videosi",
+      "id": "Video ujian menyimak",
+      "ja": "聞き取り試験の動画",
+      "zh-Hans": "听力考试视频",
+      "km": "វីដេអូប្រឡងស្តាប់",
+      "tl": "Video ng pagsusulit sa pakikinig",
+      "th": "วิดีโอสอบการฟัง",
+      "pt": "Vídeo da prova de audição",
+      "fr": "Vidéo de l'épreuve d'écoute"
+     }
+    },
+    {
+     "kind": "site",
+     "ref": "https://epic21korean.github.io/epic21/eps/set02.html",
+     "icon": "📱✅",
+     "ko": "휴대폰으로 풀기 · 바로 점수",
+     "tr": {
+      "en": "Take it on your phone · instant score",
+      "ne": "मोबाइलमा हल गर्नुहोस् · तुरुन्त अंक",
+      "ru": "Решить на телефоне · сразу балл",
+      "mn": "Утсаараа бодох · шууд оноо",
+      "my": "ဖုန်းဖြင့် ဖြေ · ချက်ချင်း အမှတ်",
+      "vi": "Làm bài trên điện thoại · biết điểm ngay",
+      "bn": "মোবাইলে সমাধান · সঙ্গে সঙ্গে নম্বর",
+      "es": "Hazlo en el móvil · nota al instante",
+      "si": "දුරකථනයෙන් විසඳන්න · වහාම ලකුණු",
+      "ar": "حلّ على الهاتف · الدرجة فورًا",
+      "ur": "فون پر حل کریں · فوراً نمبر",
+      "uz": "Telefonda yeching · darhol ball",
+      "id": "Kerjakan di HP · nilai langsung",
+      "ja": "スマホで解く · すぐ点数",
+      "zh-Hans": "手机作答 · 立即出分",
+      "km": "ធ្វើលើទូរស័ព្ទ · ពិន្ទុភ្លាមៗ",
+      "tl": "Sagutan sa cellphone · iskor agad",
+      "th": "ทำบนมือถือ · รู้คะแนนทันที",
+      "pt": "Faça no celular · nota na hora",
+      "fr": "Sur votre téléphone · note immédiate"
+     }
+    },
+    {
+     "kind": "video",
+     "ref": "jdF8gxbYMDY",
+     "t": 734,
+     "icon": "✅",
+     "ko": "정답·해설",
+     "tr": {
+      "en": "Answers & explanations",
+      "vi": "Đáp án & giải thích",
+      "ne": "उत्तर र व्याख्या",
+      "ru": "Ответы и разбор",
+      "mn": "Хариу ба тайлбар",
+      "my": "အဖြေနှင့် ရှင်းလင်းချက်",
+      "bn": "উত্তর ও ব্যাখ্যা",
+      "es": "Respuestas y explicación",
+      "si": "පිළිතුරු සහ පැහැදිලි කිරීම",
+      "ar": "الإجابات والشرح",
+      "ur": "جوابات اور وضاحت",
+      "uz": "Javoblar va izoh",
+      "id": "Jawaban & pembahasan",
+      "ja": "正解と解説",
+      "zh-Hans": "答案与解析",
+      "km": "ចម្លើយ និងការពន្យល់",
+      "tl": "Mga sagot at paliwanag",
+      "th": "เฉลยและคำอธิบาย",
+      "pt": "Respostas e explicação",
+      "fr": "Réponses et explications"
+     }
+    }
+   ]
   },
   {
    "id": "epic21-eps-mock03",
@@ -4632,7 +4850,95 @@
     "fr": "Examen 3 · 40 questions, 50 minutes"
    },
    "video": "jdF8gxbYMDY",
-   "playlist": "PLQTlQrYgFhkc"
+   "playlist": "PLQTlQrYgFhkc",
+   "flow": [
+    {
+     "kind": "video",
+     "ref": "eJd2BXoV5tM",
+     "t": 1190,
+     "icon": "🎧",
+     "ko": "듣기 시험 영상",
+     "tr": {
+      "en": "Listening test video",
+      "vi": "Video thi nghe",
+      "ne": "सुनाइ परीक्षा भिडियो",
+      "ru": "Видео: аудирование",
+      "mn": "Сонсголын шалгалтын бичлэг",
+      "my": "နားထောင်ခြင်း စာမေးပွဲ ဗီဒီယို",
+      "bn": "শোনার পরীক্ষার ভিডিও",
+      "es": "Video de audición",
+      "si": "සවන්දීමේ විභාග වීඩියෝව",
+      "ar": "فيديو اختبار الاستماع",
+      "ur": "سننے کے امتحان کی ویڈیو",
+      "uz": "Tinglash imtihoni videosi",
+      "id": "Video ujian menyimak",
+      "ja": "聞き取り試験の動画",
+      "zh-Hans": "听力考试视频",
+      "km": "វីដេអូប្រឡងស្តាប់",
+      "tl": "Video ng pagsusulit sa pakikinig",
+      "th": "วิดีโอสอบการฟัง",
+      "pt": "Vídeo da prova de audição",
+      "fr": "Vidéo de l'épreuve d'écoute"
+     }
+    },
+    {
+     "kind": "site",
+     "ref": "https://epic21korean.github.io/epic21/eps/set03.html",
+     "icon": "📱✅",
+     "ko": "휴대폰으로 풀기 · 바로 점수",
+     "tr": {
+      "en": "Take it on your phone · instant score",
+      "ne": "मोबाइलमा हल गर्नुहोस् · तुरुन्त अंक",
+      "ru": "Решить на телефоне · сразу балл",
+      "mn": "Утсаараа бодох · шууд оноо",
+      "my": "ဖုန်းဖြင့် ဖြေ · ချက်ချင်း အမှတ်",
+      "vi": "Làm bài trên điện thoại · biết điểm ngay",
+      "bn": "মোবাইলে সমাধান · সঙ্গে সঙ্গে নম্বর",
+      "es": "Hazlo en el móvil · nota al instante",
+      "si": "දුරකථනයෙන් විසඳන්න · වහාම ලකුණු",
+      "ar": "حلّ على الهاتف · الدرجة فورًا",
+      "ur": "فون پر حل کریں · فوراً نمبر",
+      "uz": "Telefonda yeching · darhol ball",
+      "id": "Kerjakan di HP · nilai langsung",
+      "ja": "スマホで解く · すぐ点数",
+      "zh-Hans": "手机作答 · 立即出分",
+      "km": "ធ្វើលើទូរស័ព្ទ · ពិន្ទុភ្លាមៗ",
+      "tl": "Sagutan sa cellphone · iskor agad",
+      "th": "ทำบนมือถือ · รู้คะแนนทันที",
+      "pt": "Faça no celular · nota na hora",
+      "fr": "Sur votre téléphone · note immédiate"
+     }
+    },
+    {
+     "kind": "video",
+     "ref": "jdF8gxbYMDY",
+     "t": 1451,
+     "icon": "✅",
+     "ko": "정답·해설",
+     "tr": {
+      "en": "Answers & explanations",
+      "vi": "Đáp án & giải thích",
+      "ne": "उत्तर र व्याख्या",
+      "ru": "Ответы и разбор",
+      "mn": "Хариу ба тайлбар",
+      "my": "အဖြေနှင့် ရှင်းလင်းချက်",
+      "bn": "উত্তর ও ব্যাখ্যা",
+      "es": "Respuestas y explicación",
+      "si": "පිළිතුරු සහ පැහැදිලි කිරීම",
+      "ar": "الإجابات والشرح",
+      "ur": "جوابات اور وضاحت",
+      "uz": "Javoblar va izoh",
+      "id": "Jawaban & pembahasan",
+      "ja": "正解と解説",
+      "zh-Hans": "答案与解析",
+      "km": "ចម្លើយ និងការពន្យល់",
+      "tl": "Mga sagot at paliwanag",
+      "th": "เฉลยและคำอธิบาย",
+      "pt": "Respostas e explicação",
+      "fr": "Réponses et explications"
+     }
+    }
+   ]
   },
   {
    "id": "epic21-eps-mock04",
@@ -4666,7 +4972,95 @@
     "fr": "Examen 4 · 40 questions, 50 minutes"
    },
    "video": "jdF8gxbYMDY",
-   "playlist": "PLQTlQrYgFhkc"
+   "playlist": "PLQTlQrYgFhkc",
+   "flow": [
+    {
+     "kind": "video",
+     "ref": "eJd2BXoV5tM",
+     "t": 1774,
+     "icon": "🎧",
+     "ko": "듣기 시험 영상",
+     "tr": {
+      "en": "Listening test video",
+      "vi": "Video thi nghe",
+      "ne": "सुनाइ परीक्षा भिडियो",
+      "ru": "Видео: аудирование",
+      "mn": "Сонсголын шалгалтын бичлэг",
+      "my": "နားထောင်ခြင်း စာမေးပွဲ ဗီဒီယို",
+      "bn": "শোনার পরীক্ষার ভিডিও",
+      "es": "Video de audición",
+      "si": "සවන්දීමේ විභාග වීඩියෝව",
+      "ar": "فيديو اختبار الاستماع",
+      "ur": "سننے کے امتحان کی ویڈیو",
+      "uz": "Tinglash imtihoni videosi",
+      "id": "Video ujian menyimak",
+      "ja": "聞き取り試験の動画",
+      "zh-Hans": "听力考试视频",
+      "km": "វីដេអូប្រឡងស្តាប់",
+      "tl": "Video ng pagsusulit sa pakikinig",
+      "th": "วิดีโอสอบการฟัง",
+      "pt": "Vídeo da prova de audição",
+      "fr": "Vidéo de l'épreuve d'écoute"
+     }
+    },
+    {
+     "kind": "site",
+     "ref": "https://epic21korean.github.io/epic21/eps/set04.html",
+     "icon": "📱✅",
+     "ko": "휴대폰으로 풀기 · 바로 점수",
+     "tr": {
+      "en": "Take it on your phone · instant score",
+      "ne": "मोबाइलमा हल गर्नुहोस् · तुरुन्त अंक",
+      "ru": "Решить на телефоне · сразу балл",
+      "mn": "Утсаараа бодох · шууд оноо",
+      "my": "ဖုန်းဖြင့် ဖြေ · ချက်ချင်း အမှတ်",
+      "vi": "Làm bài trên điện thoại · biết điểm ngay",
+      "bn": "মোবাইলে সমাধান · সঙ্গে সঙ্গে নম্বর",
+      "es": "Hazlo en el móvil · nota al instante",
+      "si": "දුරකථනයෙන් විසඳන්න · වහාම ලකුණු",
+      "ar": "حلّ على الهاتف · الدرجة فورًا",
+      "ur": "فون پر حل کریں · فوراً نمبر",
+      "uz": "Telefonda yeching · darhol ball",
+      "id": "Kerjakan di HP · nilai langsung",
+      "ja": "スマホで解く · すぐ点数",
+      "zh-Hans": "手机作答 · 立即出分",
+      "km": "ធ្វើលើទូរស័ព្ទ · ពិន្ទុភ្លាមៗ",
+      "tl": "Sagutan sa cellphone · iskor agad",
+      "th": "ทำบนมือถือ · รู้คะแนนทันที",
+      "pt": "Faça no celular · nota na hora",
+      "fr": "Sur votre téléphone · note immédiate"
+     }
+    },
+    {
+     "kind": "video",
+     "ref": "jdF8gxbYMDY",
+     "t": 2177,
+     "icon": "✅",
+     "ko": "정답·해설",
+     "tr": {
+      "en": "Answers & explanations",
+      "vi": "Đáp án & giải thích",
+      "ne": "उत्तर र व्याख्या",
+      "ru": "Ответы и разбор",
+      "mn": "Хариу ба тайлбар",
+      "my": "အဖြေနှင့် ရှင်းလင်းချက်",
+      "bn": "উত্তর ও ব্যাখ্যা",
+      "es": "Respuestas y explicación",
+      "si": "පිළිතුරු සහ පැහැදිලි කිරීම",
+      "ar": "الإجابات والشرح",
+      "ur": "جوابات اور وضاحت",
+      "uz": "Javoblar va izoh",
+      "id": "Jawaban & pembahasan",
+      "ja": "正解と解説",
+      "zh-Hans": "答案与解析",
+      "km": "ចម្លើយ និងការពន្យល់",
+      "tl": "Mga sagot at paliwanag",
+      "th": "เฉลยและคำอธิบาย",
+      "pt": "Respostas e explicação",
+      "fr": "Réponses et explications"
+     }
+    }
+   ]
   },
   {
    "id": "epic21-eps-mock05",
@@ -4700,7 +5094,95 @@
     "fr": "Examen 5 · 40 questions, 50 minutes"
    },
    "video": "jdF8gxbYMDY",
-   "playlist": "PLQTlQrYgFhkc"
+   "playlist": "PLQTlQrYgFhkc",
+   "flow": [
+    {
+     "kind": "video",
+     "ref": "eJd2BXoV5tM",
+     "t": 2361,
+     "icon": "🎧",
+     "ko": "듣기 시험 영상",
+     "tr": {
+      "en": "Listening test video",
+      "vi": "Video thi nghe",
+      "ne": "सुनाइ परीक्षा भिडियो",
+      "ru": "Видео: аудирование",
+      "mn": "Сонсголын шалгалтын бичлэг",
+      "my": "နားထောင်ခြင်း စာမေးပွဲ ဗီဒီယို",
+      "bn": "শোনার পরীক্ষার ভিডিও",
+      "es": "Video de audición",
+      "si": "සවන්දීමේ විභාග වීඩියෝව",
+      "ar": "فيديو اختبار الاستماع",
+      "ur": "سننے کے امتحان کی ویڈیو",
+      "uz": "Tinglash imtihoni videosi",
+      "id": "Video ujian menyimak",
+      "ja": "聞き取り試験の動画",
+      "zh-Hans": "听力考试视频",
+      "km": "វីដេអូប្រឡងស្តាប់",
+      "tl": "Video ng pagsusulit sa pakikinig",
+      "th": "วิดีโอสอบการฟัง",
+      "pt": "Vídeo da prova de audição",
+      "fr": "Vidéo de l'épreuve d'écoute"
+     }
+    },
+    {
+     "kind": "site",
+     "ref": "https://epic21korean.github.io/epic21/eps/set05.html",
+     "icon": "📱✅",
+     "ko": "휴대폰으로 풀기 · 바로 점수",
+     "tr": {
+      "en": "Take it on your phone · instant score",
+      "ne": "मोबाइलमा हल गर्नुहोस् · तुरुन्त अंक",
+      "ru": "Решить на телефоне · сразу балл",
+      "mn": "Утсаараа бодох · шууд оноо",
+      "my": "ဖုန်းဖြင့် ဖြေ · ချက်ချင်း အမှတ်",
+      "vi": "Làm bài trên điện thoại · biết điểm ngay",
+      "bn": "মোবাইলে সমাধান · সঙ্গে সঙ্গে নম্বর",
+      "es": "Hazlo en el móvil · nota al instante",
+      "si": "දුරකථනයෙන් විසඳන්න · වහාම ලකුණු",
+      "ar": "حلّ على الهاتف · الدرجة فورًا",
+      "ur": "فون پر حل کریں · فوراً نمبر",
+      "uz": "Telefonda yeching · darhol ball",
+      "id": "Kerjakan di HP · nilai langsung",
+      "ja": "スマホで解く · すぐ点数",
+      "zh-Hans": "手机作答 · 立即出分",
+      "km": "ធ្វើលើទូរស័ព្ទ · ពិន្ទុភ្លាមៗ",
+      "tl": "Sagutan sa cellphone · iskor agad",
+      "th": "ทำบนมือถือ · รู้คะแนนทันที",
+      "pt": "Faça no celular · nota na hora",
+      "fr": "Sur votre téléphone · note immédiate"
+     }
+    },
+    {
+     "kind": "video",
+     "ref": "jdF8gxbYMDY",
+     "t": 2896,
+     "icon": "✅",
+     "ko": "정답·해설",
+     "tr": {
+      "en": "Answers & explanations",
+      "vi": "Đáp án & giải thích",
+      "ne": "उत्तर र व्याख्या",
+      "ru": "Ответы и разбор",
+      "mn": "Хариу ба тайлбар",
+      "my": "အဖြေနှင့် ရှင်းလင်းချက်",
+      "bn": "উত্তর ও ব্যাখ্যা",
+      "es": "Respuestas y explicación",
+      "si": "පිළිතුරු සහ පැහැදිලි කිරීම",
+      "ar": "الإجابات والشرح",
+      "ur": "جوابات اور وضاحت",
+      "uz": "Javoblar va izoh",
+      "id": "Jawaban & pembahasan",
+      "ja": "正解と解説",
+      "zh-Hans": "答案与解析",
+      "km": "ចម្លើយ និងការពន្យល់",
+      "tl": "Mga sagot at paliwanag",
+      "th": "เฉลยและคำอธิบาย",
+      "pt": "Respostas e explicação",
+      "fr": "Réponses et explications"
+     }
+    }
+   ]
   }
  ],
  "files": {

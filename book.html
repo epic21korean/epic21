@@ -96,7 +96,7 @@ footer{margin-top:36px;font-size:13px;color:var(--muted)}
     </div>
   </header>
 
-  {%- if b.video %}
+  {%- if b.video and not b.flow %}
   <div class="video">
     <a href="https://www.youtube.com/watch?v={{ b.video }}{% if b.video_list %}&list={{ b.video_list }}{% endif %}" data-play="{{ b.video }}" aria-label="{{ t.ui.watch }}">
       <img src="https://i.ytimg.com/vi/{{ b.video }}/hqdefault.jpg" alt="" loading="lazy">
@@ -124,7 +124,7 @@ footer{margin-top:36px;font-size:13px;color:var(--muted)}
   {%- endfor %}
   <ol class="flow">
     {%- for f in b.flow if f.kind == 'video' %}
-    <li><a href="https://www.youtube.com/watch?v={{ f.ref }}{% if b.video_list %}&list={{ b.video_list }}{% endif %}" rel="noopener" data-goatcounter-click="flow/{{ b.slug }}/{{ f.no }}">
+    <li><a href="https://www.youtube.com/watch?v={{ f.ref }}{% if f.t %}&t={{ f.t }}s{% endif %}{% if b.video_list %}&list={{ b.video_list }}{% endif %}" rel="noopener" data-goatcounter-click="flow/{{ b.slug }}/{{ f.no }}">
       <span class="th" data-no="{{ f.no }}"><img src="https://i.ytimg.com/vi/{{ f.ref }}/mqdefault.jpg" alt="" loading="lazy"><span class="pl" aria-hidden="true"></span></span>
       <span class="lb"><b lang="ko">{{ f.label }}</b>{% if f.label_tr %}<span lang="{{ lang.code }}">{{ f.label_tr }}</span>{% endif %}</span></a></li>
     {%- endfor %}
