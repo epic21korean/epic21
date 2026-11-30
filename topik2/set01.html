@@ -13,12 +13,15 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .top .brand{font-weight:800;letter-spacing:.5px}
 .top .brand b{color:var(--ora)}
 .top .sec{font-size:13px;background:var(--navy2);border-radius:99px;padding:4px 10px}
-.top .time{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:700;font-size:18px}
-.top .time.warn{color:#ffb4a0}
-.top .pace{font-size:13px;font-weight:800;padding:3px 8px;border-radius:99px;margin-left:auto;margin-right:8px}
-.top .pace.ok{background:#1f7a3a;color:#fff}.top .pace.slow{background:#c2410c;color:#fff}
-.aclk{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;z-index:20;background:#111827;color:#fff;border-radius:99px;padding:10px 18px;font-weight:800;font-size:17px;box-shadow:0 8px 24px rgba(0,0,0,.35);display:flex;gap:10px;align-items:center}
-.aclk b{font-size:22px;color:#FFD34D;min-width:2ch;text-align:right}.aclk.end b{color:#ff8a65}
+.tbar{position:sticky;top:calc(44px + env(safe-area-inset-top));z-index:4;display:flex;align-items:center;justify-content:center;gap:12px;background:var(--navy2);color:#fff;padding:6px 14px}
+.tbar:has(.time:empty){display:none}
+.tbar .time{font-variant-numeric:tabular-nums;font-weight:800;font-size:30px;letter-spacing:1px}
+.tbar .time::before{content:"⏳ ";font-size:22px}
+.tbar .time.warn{color:#ffb4a0}
+.tbar .pace{font-size:14px;font-weight:800;padding:4px 10px;border-radius:99px}.tbar .pace:empty{display:none}
+.tbar .pace.ok{background:#1f7a3a;color:#fff}.tbar .pace.slow{background:#c2410c;color:#fff}
+.aclk{position:fixed;right:14px;bottom:84px;z-index:20;background:#111827;color:#fff;border-radius:99px;padding:10px 18px;font-weight:800;font-size:17px;box-shadow:0 8px 24px rgba(0,0,0,.35);display:flex;gap:10px;align-items:center}
+.aclk b{font-size:22px;color:#FFD34D;min-width:2ch;text-align:right}.aclk.end b{color:#ff8a65}.aclk.pz{opacity:.75}
 main{max-width:760px;margin:0 auto;padding:16px 14px 120px}
 .card{background:#fff;border-radius:16px;box-shadow:0 2px 10px rgba(14,23,48,.08);padding:18px;margin-bottom:12px}
 .start h1{font-size:24px;line-height:1.35;margin-bottom:6px}
@@ -64,6 +67,7 @@ main{max-width:760px;margin:0 auto;padding:16px 14px 120px}
 .opts.wide .opt.img{flex-direction:row;align-items:flex-start}
 .listen{display:flex;align-items:center;gap:10px;background:var(--navy);color:#fff;border-radius:14px;padding:12px 14px;margin:6px 0 14px;width:100%;font-weight:700;font-size:16px}
 .listen .ic{width:34px;height:34px;border-radius:50%;background:var(--ora);display:flex;align-items:center;justify-content:center}
+.ctl{display:flex;gap:8px;margin:-6px 0 14px}.ctl button{flex:1;background:#eef1f7;color:var(--navy);border-radius:12px;padding:10px 0;font-size:18px;font-weight:800}
 .listen small{font-weight:400;opacity:.75;margin-left:auto;font-size:12px}
 .wbox{display:flex;align-items:center;gap:8px;margin:8px 0}
 .wbox b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
@@ -110,7 +114,8 @@ textarea:focus,.wbox input:focus{outline:none;border-color:var(--navy)}
 .yt{position:fixed;width:1px;height:1px;left:-9999px;top:0}
 .sub-cta{display:block;text-align:center;background:#ff0033;color:#fff;font-weight:800;border-radius:14px;padding:15px;text-decoration:none;margin-top:12px}
 </style></head><body>
-<header class="top"><span class="brand">EPIC<b>21</b></span><span class="sec" id="sec">TOPIK II</span><span class="pace" id="pace"></span><span class="time" id="time"></span></header>
+<header class="top"><span class="brand">EPIC<b>21</b></span><span class="sec" id="sec">TOPIK II</span></header>
+<div class="tbar" id="tbar"><span class="time" id="time"></span><span class="pace" id="pace"></span></div>
 <div class="aclk" id="aclk" hidden></div>
 <main id="app"></main>
 <nav class="nav" id="nav" style="display:none">
@@ -167,7 +172,7 @@ function startScreen(){
  · 쓰기는 직접 써서 글자 수를 확인합니다. 쓰기 점수는 해설 영상의 모범 답안과 채점 기준을 보고 스스로 매깁니다.<br>
  · 1교시와 2교시를 따로 풀어도 이 기기에 결과가 남아 합계 점수와 등급을 알려 드립니다.<br>
  · 틀린 문제는 <b>해설 영상</b>(20개 언어 자막)의 그 문제로 바로 연결됩니다.</p></div>`;
- $('go1').onclick=()=>startPhase('L'); $('go2').onclick=()=>startPhase('R'); if($('res')) $('res').onclick=result}
+ $('go1').onclick=()=>{startPhase('L');play(by.L[1])}; $('go2').onclick=()=>startPhase('R'); if($('res')) $('res').onclick=result}
 function groupOf(p,q){ if(q.group) return q.group; const g=[...PH[p].items].reverse().find(x=>x.n<q.n&&x.group); return g?g.group:''}
 function render(){
  const p=S.phase, q=by[p][S.cur]; let h=`<div class="card">`;
@@ -175,6 +180,7 @@ function render(){
  h+=`<div><span class="qno">${q.n}</span></div>`;
  if(p==='L'){
    h+=`<button class="listen" id="play"><span class="ic">▶</span>듣기 ${q.n}번<small>${q.n<=20?'한 번':'두 번'}${T.listen_video?'':' · 미리 듣기 음성'}</small></button>`;
+   h+=`<div class="ctl"><button id="cBack" aria-label="5초 뒤로">⏪ 5</button><button id="cPause" aria-label="멈춤">⏸</button><button id="cRe" aria-label="처음부터 다시">↺</button></div>`;
    if(q.stem) h+=`<div class="stem">${esc(q.stem)}</div>`;
    h+=opts(p,q);
  } else if(p==='R'){
@@ -203,6 +209,7 @@ function render(){
  if($('ta')){const ta=$('ta'),cn=$('cnt'),[lo,hi]=q.length,up=()=>{const n=len(ta.value);cn.textContent=`${n}자 / ${lo}~${hi}자`;cn.className='cnt '+(n>hi?'out':n>=lo?'in':'')};
    ta.oninput=()=>{(S.ans.W[q.n]=S.ans.W[q.n]||{}).text=ta.value;save();up()};up()}
  if($('play')) $('play').onclick=()=>play(q);
+ if($('cPause')){$('cPause').onclick=()=>S.paused?resumeAll():pauseAll(); $('cBack').onclick=back5; $('cRe').onclick=()=>play(q); ctl()}
  pace();
  $('prev').disabled=S.cur===PH[p].first;
  $('next').textContent=S.cur===PH[p].last?(p==='L'?'쓰기로 ▶':'제출하기'):'다음 ▶'}
@@ -215,21 +222,33 @@ function opts(p,q){
 /* 듣기: 유튜브 「1교시」 영상의 그 문제 구간만 재생. 영상이 아직 없으면 브라우저 음성으로 미리 듣기 */
 let YTP=null,ytReady=false,stopT=null;
 function loadYT(){ if(!T.listen_video||window.YT) return; const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s);
- window.onYouTubeIframeAPIReady=()=>{YTP=new YT.Player('ytp',{videoId:T.listen_video,playerVars:{playsinline:1},events:{onReady:()=>ytReady=true}})}}
-function stopAudio(){try{speechSynthesis.cancel()}catch(e){} clearTimeout(stopT); if(YTP&&ytReady)YTP.pauseVideo()}
+ window.onYouTubeIframeAPIReady=()=>{YTP=new YT.Player('ytp',{videoId:T.listen_video,playerVars:{playsinline:1},events:{onReady:()=>{ytReady=true; if(S.wantPlay&&S.phase==='L'&&S.cur===S.wantPlay){const n=S.wantPlay;S.wantPlay=0;play(by.L[n])}}}})}}
+function stopAudio(){try{speechSynthesis.cancel()}catch(e){} clearTimeout(stopT); S.aud=0; if(YTP&&ytReady)YTP.pauseVideo()}
 const segOf=n=>T.listen&&T.listen[n], sameSeg=(a,b)=>{const x=segOf(a),y=segOf(b);return !!(x&&y&&x[0]===y[0])};
 function nextNew(n){let m=n+1;while(m<=50&&sameSeg(n,m))m++;return m}
 function gapAfter(n){const s=segOf(n),t=segOf(nextNew(n));return Math.round(s&&t?Math.max(8,Math.min(40,t[0]-s[1])):15)}
 function stopClock(){clearInterval(S.lt);S.lt=null;$('aclk').hidden=true}
-function showClock(){const c=$('aclk');c.hidden=false;c.className='aclk'+(S.lleft<=3?' end':'');c.innerHTML=`⏱ <b>${S.lleft}</b> → ${nextNew(S.lfor)>50?'✍️':'▶ '+nextNew(S.lfor)}`}
-function startClock(n){stopClock();if(S.phase!=='L')return;S.lfor=n;S.lleft=gapAfter(n);showClock();
- S.lt=setInterval(()=>{S.lleft--;if(S.lleft>0){showClock();return}stopClock();if(S.phase!=='L')return;const m=nextNew(S.lfor);
+function showClock(){const c=$('aclk');c.hidden=false;c.className='aclk'+(S.lleft<=3?' end':'')+(S.paused?' pz':'');c.innerHTML=`${S.paused?'⏸':'⏱'} <b>${S.lleft}</b> → ${nextNew(S.lfor)>50?'✍️':'▶ '+nextNew(S.lfor)}`}
+function runClock(){clearInterval(S.lt);S.lt=setInterval(()=>{S.lleft--;if(S.lleft>0){showClock();return}stopClock();if(S.phase!=='L')return;const m=nextNew(S.lfor);
    if(m>50){S.done.L=1;save();endPhase(false);return} S.cur=m;render();play(by.L[m])},1000)}
+function startClock(n){stopClock();if(S.phase!=='L')return;S.lfor=n;S.lleft=gapAfter(n);showClock();runClock();ctl()}
+/* 소리가 끝날 때(구간 끝)를 예약 → 끝나면 답할 시간 시작 */
+function arm(sec){clearTimeout(stopT);S.aud=1;stopT=setTimeout(()=>{if(YTP&&ytReady)YTP.pauseVideo();S.aud=0;startClock(S.pn)},Math.max(0,sec)*1000)}
 function play(q){
- stopAudio(); stopClock(); const seg=T.listen&&T.listen[q.n];
- if(T.listen_video&&seg&&ytReady){const [a,b]=seg;YTP.seekTo(a,true);YTP.playVideo();stopT=setTimeout(()=>{YTP.pauseVideo();startClock(q.n)},(b-a)*1000);return}
- const sc=q.script||by.L[q.script_ref].script, times=q.n>20?2:1;
- for(let r=0;r<times;r++) sc.forEach(([who,t],i)=>{const u=new SpeechSynthesisUtterance(t);u.lang='ko-KR';u.rate=.95;u.pitch=who==='남'?.8:1.15;if(r===times-1&&i===sc.length-1)u.onend=()=>startClock(q.n);speechSynthesis.speak(u)})}
+ stopAudio(); stopClock(); S.pn=q.n; S.paused=0; const seg=segOf(q.n);
+ if(T.listen_video&&seg){ if(!ytReady){S.wantPlay=q.n;ctl();return} const [a,b]=seg;YTP.seekTo(a,true);YTP.playVideo();arm(b-a);ctl();return}
+ const sc=q.script||by.L[q.script_ref].script, times=q.n>20?2:1; S.aud=1;
+ for(let r=0;r<times;r++) sc.forEach(([who,t],i)=>{const u=new SpeechSynthesisUtterance(t);u.lang='ko-KR';u.rate=.95;u.pitch=who==='남'?.8:1.15;if(r===times-1&&i===sc.length-1)u.onend=()=>{S.aud=0;startClock(q.n)};speechSynthesis.speak(u)});ctl()}
+/* 소리 조작: ⏸ 멈춤/▶ 다시 · ⏪ 5초 뒤로 · ↺ 처음부터 (멈추면 남은 시간도 함께 멈춤) */
+function pauseAll(){ if(S.paused) return; S.paused=1; clearInterval(S.timer);
+ if(S.aud){clearTimeout(stopT); if(YTP&&ytReady)YTP.pauseVideo(); try{speechSynthesis.pause()}catch(e){}}
+ else if(S.lt){clearInterval(S.lt); showClock()} ctl()}
+function resumeAll(){ if(!S.paused) return; S.paused=0; S.timer=setInterval(tick,1000);
+ if(S.aud){const seg=segOf(S.pn); if(YTP&&ytReady&&seg){YTP.playVideo(); arm(seg[1]-YTP.getCurrentTime())} else {try{speechSynthesis.resume()}catch(e){}}}
+ else if(S.lt){runClock(); showClock()} ctl()}
+function back5(){const seg=segOf(S.pn); if(!(YTP&&ytReady&&seg)) return; if(S.paused) resumeAll(); stopClock();
+ const t=Math.max(seg[0],(S.aud?YTP.getCurrentTime():seg[1])-5); YTP.seekTo(t,true); YTP.playVideo(); arm(seg[1]-t); ctl()}
+function ctl(){const b=$('cPause'); if(b){b.textContent=S.paused?'▶':'⏸'; b.setAttribute('aria-label',S.paused?'다시 재생':'멈춤')}}
 function next(){const p=S.phase;
  if(S.cur<PH[p].last){const n0=S.cur;S.cur++;render();if(p==='L'&&!sameSeg(n0,S.cur)){stopClock();play(by.L[S.cur])}return}
  if(p==='L'){const left=D.L.filter(q=>!S.ans.L[q.n]).length; if(confirm((left?`안 푼 문제가 ${left}개 있습니다. `:'')+'듣기를 끝내고 쓰기를 시작할까요? 듣기로 돌아올 수 없습니다.'))endPhase(false)}
