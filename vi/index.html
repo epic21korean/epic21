@@ -332,15 +332,27 @@ dialog.vdlg::backdrop{background:rgba(0,0,0,.8)}
   display:flex;align-items:center;justify-content:center;background:var(--chip-on);color:var(--chip-on-ink);box-shadow:0 6px 18px rgba(0,0,0,.3)}
 .totop[hidden]{display:none}.totop svg{width:22px;height:22px}
 /* 어디서부터 */
-.startbtn{display:inline-flex;align-items:center;gap:10px;margin-top:18px;min-height:46px;padding:0 18px;border-radius:999px;
-  background:var(--chip-on);color:var(--chip-on-ink);font-weight:700;font-size:15px}
-.startbtn b{font-weight:400}
-[dir=rtl] .startbtn b{transform:scaleX(-1)}
-.allbtn{display:inline-flex;align-items:center;gap:9px;margin-top:18px;margin-inline-start:6px;min-height:46px;padding:0 18px;border-radius:999px;
-  background:linear-gradient(160deg,#17284F,#0B1430);color:#F4EEDF;font-weight:700;font-size:15px;text-decoration:none;border:1px solid rgba(217,184,114,.55);box-shadow:0 8px 20px -12px rgba(11,20,48,.9)}
-.allbtn svg{width:18px;height:18px;color:#D9B872;flex:none}.allbtn small{font-size:12px;color:#D9B872;font-weight:500}
-.allbtn:hover{border-color:#D9B872}
-@media (max-width:460px){.startbtn,.allbtn{width:100%;justify-content:center;margin-inline-start:0}.allbtn{margin-top:8px}}
+.cta2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px;max-width:860px}
+@media (max-width:640px){.cta2{grid-template-columns:1fr;gap:12px}}
+.startbtn,.allbtn{display:flex;align-items:center;gap:16px;min-height:96px;padding:16px 20px;border-radius:20px;text-align:start;text-decoration:none;font:inherit;cursor:pointer;
+  transition:transform .15s,box-shadow .15s}
+.startbtn:hover,.allbtn:hover{transform:translateY(-2px)}
+.startbtn{background:linear-gradient(135deg,#FF9A3D,#F06A12);color:#fff;border:0;box-shadow:0 14px 30px -14px rgba(240,106,18,.9)}
+.allbtn{background:linear-gradient(150deg,#22396E,#0B1430);color:#F4EEDF;border:1.5px solid #D9B872;box-shadow:0 14px 30px -14px rgba(11,20,48,.9)}
+.cta2 .ci{flex:none;width:56px;height:56px;border-radius:16px;display:grid;place-items:center}
+.startbtn .ci{background:rgba(255,255,255,.22)}
+.allbtn .ci{background:rgba(217,184,114,.16);color:#D9B872}
+.cta2 .ci svg{width:32px;height:32px}
+.cta2 .ct{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.cta2 .ct b{font-size:clamp(19px,2.4vw,22px);font-weight:900;line-height:1.25}
+.cta2 .ct small{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;opacity:.92}
+.cta2 .ct small.cko{font-size:13px;font-weight:500;opacity:.8}
+.allbtn .ct small{color:#E7CF95}
+.startbtn .gm{--gc:rgba(255,255,255,.7)}
+.cta2 .qq{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#fff;color:#F06A12;font-style:normal;font-weight:900;font-size:13px}
+[dir=rtl] .cta2 .cko{text-align:right;justify-content:flex-end}
+.cta2 .cg{flex:none;font-size:30px;font-weight:300;line-height:1}
+[dir=rtl] .cta2 .cg{transform:scaleX(-1)}
 dialog.ldlg.guide{max-width:min(520px,calc(100vw - 24px))}
 .gstep[hidden]{display:none}
 .gpur{flex-direction:column;align-items:stretch}.gax{display:flex;align-items:center;gap:10px;text-align:start;padding:10px 12px}.gax .gaxi{width:40px;height:40px;flex:none}.gax .gaxi svg{width:40px;height:40px}.gax b{display:block}.gax small{display:block;font-size:13px;opacity:.75;font-weight:400}
@@ -573,10 +585,18 @@ details.ax>*:not(summary){margin-inline:14px}
     <span>TOPIK I · II</span>
     <span>Không đăng ký · Không trả phí</span>
   </div>
+  <div class="cta2">
   <button class="startbtn" id="startBtn" type="button" aria-haspopup="dialog">
-    <span class="gm gm-sm gm-beg" aria-hidden="true"><i class="on c0"></i><i class="on c1"></i><i class=" c2"></i><i class=" c3"></i></span><span>Bắt đầu từ đâu?</span><b aria-hidden="true">→</b>
+    <span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m15.5 8.5-2.2 4.8-4.8 2.2 2.2-4.8z" fill="currentColor"/></svg></span>
+    <span class="ct"><b>Bắt đầu từ đâu?</b><small aria-hidden="true"><i class="qq">?</i><i class="qq">?</i><i class="qq">?</i> → <span class="gm gm-sm gm-beg" aria-hidden="true"><i class="on c0"></i><i class="on c1"></i><i class=" c2"></i><i class=" c3"></i></span></small><small class="cko" lang="ko" dir="ltr">어디서부터 시작할까요?</small></span>
+    <span class="cg" aria-hidden="true">→</span>
   </button>
-  <a class="allbtn" href="map/" data-goatcounter-click="map/open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Xem tất cả</span><small lang="ko">전체 보기</small></a>
+  <a class="allbtn" href="map/" data-goatcounter-click="map/open">
+    <span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg></span>
+    <span class="ct"><b>Xem tất cả</b><small aria-hidden="true" dir="ltr">📘 46 · ▶ 45 · ✓ 11</small><small class="cko" lang="ko" dir="ltr">전체 보기</small></span>
+    <span class="cg" aria-hidden="true">→</span>
+  </a>
+  </div>
   
 </header>
 

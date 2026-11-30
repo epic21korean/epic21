@@ -359,12 +359,13 @@ def build_page(site, env, lang, is_root, collect=None, preview=False, map_out=No
         jsonld=json.dumps(jsonld, ensure_ascii=False).replace('</', '<\\/'),
     )
     ctx['mu'] = map_ui(code)
+    vids = {b['video'] for g in groups for b in g['books'] if b['video']} | {f['ref'] for g in groups for b in g['books'] for f in b['flow'] if f['kind'] == 'video'}
+    sites = {f['ref'].split('?')[0] for g in groups for b in g['books'] for f in b['flow'] if f['kind'] == 'site'}
+    ctx.update(n_video=len(vids), n_site=len(sites))
     if map_out:   # 전체 보기 페이지: <목록 페이지>/map/index.html
-        vids = {b['video'] for g in groups for b in g['books'] if b['video']} | {f['ref'] for g in groups for b in g['books'] for f in b['flow'] if f['kind'] == 'video'}
-        sites = {f['ref'].split('?')[0] for g in groups for b in g['books'] for f in b['flow'] if f['kind'] == 'site'}
         os.makedirs(map_out, exist_ok=True)
         with open(os.path.join(map_out, 'index.html'), 'w', encoding='utf-8') as f:
-            f.write(env.get_template('map.html').render(ctx, map_url=page_url + 'map/', n_video=len(vids), n_site=len(sites)).replace('<html lang="_root">', '<html lang="en">'))
+            f.write(env.get_template('map.html').render(ctx, map_url=page_url + 'map/').replace('<html lang="_root">', '<html lang="en">'))
     return tpl.render(ctx)
 
 
