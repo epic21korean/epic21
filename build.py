@@ -347,7 +347,8 @@ def build_page(site, env, lang, is_root, collect=None, preview=False, map_out=No
     for A in axes:
         A['guide'] = bool(_gt) and A['key'] in _G['order']
     tpl = env.get_template('template.html')
-    ctx = dict(guides=guides, guide_base=('en/' if is_root else ''), 
+    import howto_tool
+    ctx = dict(guides=guides, guide_base=('en/' if is_root else ''), howto_title=howto_tool.title('en' if is_root else code),
         lang=lang, t=t, is_root=is_root, base=base, page_url=page_url, site_url=site_url,
         og_image=og_image, og_locale=OG_LOCALE.get(code, 'en_US'),
         level_names={L['key']: L['ko'] + ('' if code == 'ko' else ' ' + L['word']) for L in levels}, goatcounter=site.get('goatcounter', ''), qrname=('root' if is_root else lang['code']), youtube_sub=site['youtube'].rstrip('/') + '?sub_confirmation=1', alternates=alternates, langs=site['langs'], groups=groups, tiers=tiers, axes=axes, book_count=count, preview=preview,
@@ -517,6 +518,10 @@ def main():
         book_urls += [f"{site_url}/{L['code']}/{b['slug']}/" for b in got]
         print(f"  {L['code']}/<교재>/ ×{n}")
     urls += book_urls
+    # 앱 사용설명서: <언어>/app/ + app/(한국어)
+    import howto_tool
+    urls += howto_tool.build_howto(site, env)
+    print('app/ 사용설명서 ×21')
 
     today = datetime.date.today().isoformat()
     with open(os.path.join(HERE, 'sitemap.xml'), 'w', encoding='utf-8') as f:
