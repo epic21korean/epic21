@@ -38,7 +38,7 @@ def build_howto(site, env, preview=False):
         langlinks = [{'code': 'ko', 'name': '한국어', 'href': root + 'app/', 'on': code == 'ko'}] + \
                     [{'code': L['code'], 'name': L['name'], 'href': f"{root}{L['code']}/app/", 'on': L['code'] == code} for L in langs]
         jsonld = {'@context': 'https://schema.org', '@type': 'HowTo', 'name': h['title'], 'description': h['lead'], 'inLanguage': hl, 'url': page_url,
-                  'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': h[k]} for i, k in enumerate(['h_install', 'h_top', 'h_start', 'h_find', 'h_card', 'h_map'])],
+                  'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': h[k]} for i, k in enumerate(['h_install', 'h_top', 'h_start', 'h_find', 'h_card', 'h_test', 'h_map'])],
                   'publisher': {'@type': 'Organization', 'name': 'EPIC21'}}
         out = tpl.render(D=D, h=h, u=u, hl=hl, rtl=rtl, code=code, home=home, root=root, img=img, pdf=pdf, page_url=page_url, site_url=site_url,
                          alternates=alternates, langlinks=langlinks, preview=preview, goatcounter=site.get('goatcounter', ''),

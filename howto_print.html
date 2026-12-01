@@ -4,9 +4,9 @@
 <style>
 @page{size:A4;margin:0}
 *{box-sizing:border-box;margin:0}
-html,body{width:210mm;height:297mm}
+html,body{width:210mm}
 body{font-family:"Noto Sans","Noto Sans KR","Noto Sans CJK KR","Noto Sans JP","Noto Sans SC","Noto Sans Thai","Noto Sans Khmer","Noto Sans Myanmar","Noto Sans Devanagari","Noto Sans Bengali","Noto Sans Sinhala","Noto Sans Arabic","Noto Nastaliq Urdu",sans-serif;
-  color:#1b2140;background:#fff;font-size:9.9pt;line-height:1.45;word-break:keep-all;overflow-wrap:anywhere;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  color:#1b2140;background:#fff;font-size:9.7pt;line-height:1.44;word-break:keep-all;overflow-wrap:anywhere;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 html:lang(ur) body{line-height:1.75}
 .page{width:210mm;height:297mm;padding:11mm 12mm 10mm;display:flex;flex-direction:column;gap:3.2mm;overflow:hidden}
 .hero{display:flex;align-items:center;gap:4mm;padding:4.5mm 6mm;border-radius:5mm;color:#fff;background:linear-gradient(120deg,#FF8A1F,#E8336B 55%,#6D28D9)}
@@ -14,7 +14,7 @@ html:lang(ur) body{line-height:1.75}
 .hero h1{font-size:19pt;line-height:1.2;font-weight:900}
 .hero .ko{font-size:9pt;font-weight:700;opacity:.9}
 .hero p{font-size:10pt;opacity:.97;margin-top:1mm}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:3.2mm;flex:1;min-height:0;align-items:start}.col{display:flex;flex-direction:column;gap:3.2mm}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:3.2mm;align-items:start}.col{display:flex;flex-direction:column;gap:3.2mm}
 .box{border-radius:4mm;padding:3.4mm 4mm;background:#F7F5EF;border:.3mm solid #E7E1D2;min-height:0}
 h2{font-size:11.5pt;font-weight:900;display:flex;align-items:center;gap:2mm;margin-bottom:1.8mm;line-height:1.25}
 h2 i{font-style:normal;flex:none;display:grid;place-items:center;width:6.4mm;height:6.4mm;border-radius:1.8mm;color:#fff;background:linear-gradient(140deg,#FF8A1F,#E8336B);font-size:9.5pt}
@@ -30,8 +30,9 @@ ol.st li::before{content:counter(s);position:absolute;inset-inline-start:0;top:1
 .lg{list-style:none;padding:0;display:grid;gap:.9mm}
 .lg li{display:flex;gap:1.8mm;align-items:flex-start;font-weight:600}
 .lg li b{flex:none;display:grid;place-items:center;width:4.6mm;height:4.6mm;border-radius:50%;background:#FF4D2E;color:#fff;font-size:7.5pt;margin-top:.3mm}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm;margin-top:1.4mm}.trio img{width:100%;border-radius:1.6mm;border:.3mm solid #e2dccd;max-height:34mm;object-fit:cover;object-position:top}
 .cardrow{display:flex;gap:3mm;align-items:flex-start}
-.cardrow img{width:31mm;flex:none;margin:0}
+.cardrow img{width:26mm;flex:none;margin:0}
 .tip{margin-top:1.8mm;font-weight:800;color:#B4232F}
 .foot{display:flex;align-items:center;gap:4mm;padding:3.4mm 5mm;border-radius:4mm;background:#0F1A36;color:#fff}
 .qr{position:relative;display:block;width:24mm;height:24mm;flex:none;background:#fff;border-radius:2mm;padding:1.3mm}
@@ -41,49 +42,59 @@ ol.st li::before{content:counter(s);position:absolute;inset-inline-start:0;top:1
 .qcap small{display:block;font-weight:600;opacity:.75;font-size:7.4pt;direction:ltr}
 .fmsg{flex:1;font-size:10.5pt;font-weight:800;line-height:1.4}
 .fmsg span{display:block;font-size:8.4pt;font-weight:600;opacity:.8;margin-top:.8mm}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:2.4mm;margin:1mm 0 2mm}
+.ob{background:#fff;border-radius:3mm;padding:2.2mm 3mm;border:.3mm solid #E7E1D2}.ob h3{margin-top:0}
+.sm{font-size:8.4pt;color:#4b5070;margin-top:1mm}
+.testrow{display:grid;grid-template-columns:1fr 26mm 26mm 26mm;gap:2.4mm;align-items:start}
+.testrow img{width:100%;border-radius:2mm;border:.3mm solid #e2dccd;max-height:56mm;object-fit:cover;object-position:top}
+.page{break-after:page}.page>*{flex-shrink:0}
 </style></head>
-<body><div class="page">
+<body>
+<div class="page">
 <header class="hero"><img src="{{ root }}icons/icon-192.png" alt="">
   <div><h1>{{ h.title }}</h1>{% if hl != 'ko' %}<div class="ko" lang="ko">EPIC21 앱 사용설명서</div>{% endif %}<p>{{ h.lead }}</p></div></header>
-
-<div class="grid">
-<div class="col">
-  <div class="box"><h2><i>1</i>{{ h.h_install }}</h2>
-    <h3><svg viewBox="0 0 24 24"><path fill="#3DDC84" d="M6 18c0 .6.4 1 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1c.6 0 1-.4 1-1V8H6v10zM3.5 8A1.5 1.5 0 0 0 2 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 3.5 8zm17 0A1.5 1.5 0 0 0 19 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 20.5 8zm-4.97-5.84 1.3-1.3a.5.5 0 0 0-.7-.7l-1.48 1.48A5.9 5.9 0 0 0 12 1c-.96 0-1.86.23-2.66.63L7.85.15a.5.5 0 0 0-.7.7l1.31 1.31A5.97 5.97 0 0 0 6 7h12a5.97 5.97 0 0 0-2.47-4.84z"/></svg>{{ h.android }}</h3>
-    <ol class="st"><li>{{ h.and1 }}</li><li>{{ u.menu }}</li><li>{{ h.and3 }}</li></ol>
-    <h3><svg viewBox="0 0 24 24"><path fill="#1b2140" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8s2.3-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9-.1 0-2.8-1-2.8-4.1zM13.9 5c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>{{ h.iphone }}</h3>
-    {%- set sp = u.ios1.split('{share}') %}
-    <ol class="st"><li>{{ sp[0] }}<svg class="shareico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 11H6a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-2"/></svg>{{ sp[1] if sp|length > 1 else '' }}</li><li>{{ u.ios2 }}</li><li>{{ u.ios3 }}</li></ol>
-    <div class="note"><b>💬 {{ h.inapp_h }}</b>{{ u.inapp }}</div>
+<div class="box"><h2><i>1</i>{{ h.h_install }}</h2>
+  <div class="note" style="margin:0 0 2mm">🔎 {{ h.look_for }}</div>
+  <div class="g2">
+    <div class="ob"><h3><svg viewBox="0 0 24 24"><path fill="#3DDC84" d="M6 18c0 .6.4 1 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1c.6 0 1-.4 1-1V8H6v10zM3.5 8A1.5 1.5 0 0 0 2 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 3.5 8zm17 0A1.5 1.5 0 0 0 19 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 20.5 8zm-4.97-5.84 1.3-1.3a.5.5 0 0 0-.7-.7l-1.48 1.48A5.9 5.9 0 0 0 12 1c-.96 0-1.86.23-2.66.63L7.85.15a.5.5 0 0 0-.7.7l1.31 1.31A5.97 5.97 0 0 0 6 7h12a5.97 5.97 0 0 0-2.47-4.84z"/></svg>{{ h.android }}</h3><ol class="st"><li>{{ h.and1 }}</li><li>{{ u.menu }}</li><li>{{ h.and3 }}</li></ol></div>
+    <div class="ob"><h3><svg viewBox="0 0 24 24"><path fill="#3DDC84" d="M6 18c0 .6.4 1 1 1h1v3.5a1.5 1.5 0 0 0 3 0V19h2v3.5a1.5 1.5 0 0 0 3 0V19h1c.6 0 1-.4 1-1V8H6v10zM3.5 8A1.5 1.5 0 0 0 2 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 3.5 8zm17 0A1.5 1.5 0 0 0 19 9.5v7a1.5 1.5 0 0 0 3 0v-7A1.5 1.5 0 0 0 20.5 8zm-4.97-5.84 1.3-1.3a.5.5 0 0 0-.7-.7l-1.48 1.48A5.9 5.9 0 0 0 12 1c-.96 0-1.86.23-2.66.63L7.85.15a.5.5 0 0 0-.7.7l1.31 1.31A5.97 5.97 0 0 0 6 7h12a5.97 5.97 0 0 0-2.47-4.84z"/></svg>{{ h.samsung }}</h3><ol class="st"><li>{{ h.sam1 }}</li><li>{{ h.sam2 }}</li><li>{{ h.sam3 }}</li></ol></div>
+    <div class="ob"><h3><svg viewBox="0 0 24 24"><path fill="#1b2140" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8s2.3-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9-.1 0-2.8-1-2.8-4.1zM13.9 5c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>{{ h.iphone }}</h3>{%- set sp = u.ios1.split('{share}') %}
+      <ol class="st"><li>{{ sp[0] }}<svg class="shareico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 11H6a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-2"/></svg>{{ sp[1] if sp|length > 1 else '' }}</li><li>{{ u.ios2 }}</li><li>{{ u.ios3 }}</li></ol><p class="sm">{{ h.ios_new }}</p></div>
+    <div class="ob"><h3><svg viewBox="0 0 24 24"><path fill="#1b2140" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8s2.3-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9-.1 0-2.8-1-2.8-4.1zM13.9 5c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>{{ h.iphone.replace('Safari','Chrome') }}</h3><ol class="st"><li>{{ h.ich1 }}</li><li>{{ u.ios2 }}</li><li>{{ u.ios3 }}</li></ol></div>
   </div>
-
-  <div class="box"><h2><i>3</i>{{ h.h_start }}</h2><p>{{ h.start_p }}</p>
-    <h2 style="margin-top:3mm"><i>4</i>{{ h.h_find }}</h2>
-    <p style="font-weight:700;margin-bottom:1.4mm">{{ h.find_axes }}</p>
-    <img class="shot" src="{{ img }}find.webp" alt="" style="width:70mm">
-    <ol class="lg"><li><b>1</b>{{ h.find_search }}</li><li><b>2</b>{{ h.find_level }}</li><li><b>3</b>{{ h.find_saved }}</li></ol>
-  </div>
-
+  <div class="note"><b>💬 {{ h.inapp_h }}</b>{{ u.inapp }}</div>
 </div>
-<div class="col">
+<div class="grid">
   <div class="box"><h2><i>2</i>{{ h.h_top }}</h2>
-    <img class="shot" src="{{ img }}top.webp" alt="" style="width:74mm">
-    <ol class="lg"><li><b>1</b>{{ h.top_lang }}</li><li><b>2</b>{{ h.top_yt }}</li><li><b>3</b>{{ h.top_qr }}</li><li><b>4</b>{{ h.top_install }}</li><li><b>5</b>{{ h.top_theme }}</li></ol>
-  </div>
-
+    <img class="shot" src="{{ img }}top.webp" alt="" style="width:62mm">
+    <ol class="lg"><li><b>1</b>{{ h.top_lang }}</li><li><b>2</b>{{ h.top_yt }}</li><li><b>3</b>{{ h.top_qr }}</li><li><b>4</b>{{ h.top_install }}</li><li><b>5</b>{{ h.top_theme }}</li></ol></div>
+  <div class="box"><h2><i>3</i>{{ h.h_start }}</h2><p>{{ h.start_p }}</p>
+    <img class="shot" src="{{ img }}start.webp" alt="" style="width:36mm"></div>
+</div>
+</div>
+<div class="page">
+<div class="grid">
+  <div class="box"><h2><i>4</i>{{ h.h_find }}</h2>
+    <p style="font-weight:700;margin-bottom:1.4mm">{{ h.find_axes }}</p>
+    <img class="shot" src="{{ img }}find.webp" alt="" style="width:76mm">
+    <ol class="lg"><li><b>1</b>{{ h.find_search }}</li><li><b>2</b>{{ h.find_level }}</li><li><b>3</b>{{ h.find_saved }}</li></ol>
+    <h2 style="margin-top:3mm"><i>7</i>{{ h.h_map }}</h2><p>{{ h.map_p }}</p></div>
   <div class="box"><h2><i>5</i>{{ h.h_card }}</h2>
     <div class="cardrow"><img class="shot" src="{{ img }}card.webp" alt="">
       <ol class="lg"><li><b>1</b>{{ h.card_level }}</li><li><b>2</b>{{ h.card_video }}</li><li><b>3</b>{{ h.card_pdf }}</li><li><b>4</b>{{ h.card_fav }}</li><li><b>5</b>{{ h.card_done }}</li><li><b>6</b>{{ h.card_share }}</li></ol></div>
-    <p class="tip">💡 {{ h.card_tip }}</p>
-    <h2 style="margin-top:2.4mm"><i>6</i>{{ h.h_map }}</h2><p>{{ h.map_p }}</p>
-  </div>
+    <p class="tip">💡 {{ h.card_tip }}</p></div>
 </div>
+<div class="box"><h2><i>6</i>{{ h.h_test }}</h2>
+  <div class="testrow"><div><p style="font-weight:600;margin-bottom:1mm">{{ h.test_p }}</p>
+    <ol class="st"><li>{{ h.test_1 }}</li><li>{{ h.test_2 }}</li><li>{{ h.test_3 }}</li></ol></div>
+    <img src="{{ img }}mock.webp" alt="" class="mk">
+    <img src="../img/test/listen.webp" alt=""><img src="../img/test/result.webp" alt=""></div>
 </div>
-
 <footer class="foot">
   <a class="qr" href="{{ guide_url }}"><img src="{{ qr_guide }}" alt=""><span class="tap">👆</span></a>
   <div class="qcap">📘 {{ h.end_open }}<small>{{ guide_short }}</small></div>
   <a class="qr" href="{{ youtube_sub }}"><img src="{{ qr_yt }}" alt=""><span class="tap">👆</span></a>
   <div class="qcap">▶ {{ h.end_sub }}<small>@EPIC21korean</small></div>
 </footer>
-</div></body></html>
+</div>
+</body></html>

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""앱 사용설명서 인쇄용 A4 한 장 PDF — howto/pdf/EPIC21_App_Guide_<언어>.pdf (20개 언어 + ko)
+"""앱 사용설명서 인쇄용 A4 두 쪽(앞뒤) PDF — howto/pdf/EPIC21_App_Guide_<언어>.pdf (20개 언어 + ko)
 
   python3 -m http.server 8765   (허브 폴더에서, 다른 창)
   python3 howto_pdf.py [언어코드 …]
@@ -45,7 +45,7 @@ async def main(codes):
             f = os.path.join(tmp, code + '.html')
             open(f, 'w', encoding='utf-8').write(html)
             await pg.goto(BASE + 'howto/_print/' + code + '.html'); await pg.wait_for_timeout(500)
-            over = await pg.evaluate("(()=>{return Math.max(...[...document.querySelectorAll('.page,.box')].map(p=>p.scrollHeight-p.clientHeight))})()")
+            over = await pg.evaluate("(()=>{return Math.max(...[...document.querySelectorAll('.page')].map(p=>{const r=p.getBoundingClientRect();return Math.max(...[...p.children].map(c=>c.getBoundingClientRect().bottom))-(r.bottom-38)}))})()")
             dst = os.path.join(out, f'EPIC21_App_Guide_{code}.pdf')
             await pg.pdf(path=dst, format='A4', print_background=True, margin={'top': '0', 'bottom': '0', 'left': '0', 'right': '0'})
             print(code, '넘침 %dpx' % over if over > 0 else 'ok')

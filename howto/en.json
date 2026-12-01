@@ -36,5 +36,18 @@
 "end_open": "Go to the textbooks",
 "end_sub": "Subscribe on YouTube to get new videos",
 "print": "Printable PDF",
-"back": "Textbooks"
+"back": "Textbooks",
+"h_test": "Take mock tests on your phone",
+"test_p": "Take EPS-TOPIK, TOPIK II and KIIP mock tests on your phone, just like the real exam. A timer runs, and you get your score as soon as you finish.",
+"test_1": "On a mock test card, tap the 📱✅ button.",
+"test_2": "Tap “▶ 시험 시작” (start) and the timer begins. For listening questions, tap ▶ to hear the audio.",
+"test_3": "When you finish, you see your score and wrong answers. Study each wrong answer with the ▶ explanation video.",
+"test_kiip": "KIIP",
+"samsung": "Samsung Internet",
+"sam1": "Tap the ≡ menu at the bottom.",
+"sam2": "Tap “Add page to” → “Home screen”.",
+"sam3": "Tap “Add”. That’s it!",
+"ich1": "Tap the Share button on the right of the address bar.",
+"ios_new": "On new iPhones (iOS 26), first tap ··· at the bottom, then tap “Share”.",
+"look_for": "Menu names and places differ a little on each phone. Look for one of these: “Add to Home screen”, “Install app”, “Add page to”."
 }

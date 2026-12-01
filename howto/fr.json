@@ -36,5 +36,18 @@
 "end_open": "Voir les manuels",
 "end_sub": "Abonnez-vous sur YouTube pour recevoir les nouvelles vidéos",
 "print": "PDF à imprimer",
-"back": "Manuels"
+"back": "Manuels",
+"h_test": "Passer des examens blancs sur votre téléphone",
+"test_p": "Passez des examens blancs EPS-TOPIK, TOPIK II et KIIP sur votre téléphone, comme le vrai examen. Un chronomètre tourne et vous avez votre note dès la fin.",
+"test_1": "Sur la fiche d’un examen blanc, touchez le bouton 📱✅.",
+"test_2": "Touchez « ▶ 시험 시작 » (commencer) : le chrono démarre. Pour l’écoute, touchez ▶ pour entendre l’audio.",
+"test_3": "À la fin, vous voyez votre note et vos erreurs. Révisez chaque erreur avec la ▶ vidéo d’explication.",
+"test_kiip": "KIIP",
+"samsung": "Samsung Internet",
+"sam1": "Touchez le menu ≡ en bas.",
+"sam2": "Touchez « Ajouter la page à » → « Écran d’accueil ».",
+"sam3": "Touchez « Ajouter ». C’est fait !",
+"ich1": "Touchez le bouton Partager à droite de la barre d’adresse.",
+"ios_new": "Sur les nouveaux iPhone (iOS 26), touchez d’abord ··· en bas, puis « Partager ».",
+"look_for": "Les noms et places du menu varient un peu selon le téléphone. Cherchez l’un de ceux-ci : « Ajouter à l’écran d’accueil », « Installer l’application », « Ajouter la page à »."
 }

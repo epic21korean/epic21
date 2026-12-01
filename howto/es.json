@@ -36,5 +36,18 @@
 "end_open": "Ir a los libros",
 "end_sub": "Suscríbete en YouTube para recibir los nuevos videos",
 "print": "PDF para imprimir",
-"back": "Libros"
+"back": "Libros",
+"h_test": "Haz exámenes de práctica en tu teléfono",
+"test_p": "Haz simulacros de EPS-TOPIK, TOPIK II y KIIP en tu teléfono, como en el examen real. Hay cronómetro y ves tu nota al terminar.",
+"test_1": "En la tarjeta de un simulacro, toca el botón 📱✅.",
+"test_2": "Toca «▶ 시험 시작» (empezar) y empieza el tiempo. En las preguntas de comprensión auditiva, toca ▶ para escuchar.",
+"test_3": "Al terminar verás tu nota y tus errores. Estudia cada error con el ▶ video de explicación.",
+"test_kiip": "KIIP",
+"samsung": "Samsung Internet",
+"sam1": "Toca el menú ≡ de abajo.",
+"sam2": "Toca «Añadir página a» → «Pantalla de inicio».",
+"sam3": "Toca «Añadir». ¡Listo!",
+"ich1": "Toca el botón Compartir a la derecha de la barra de direcciones.",
+"ios_new": "En los iPhone nuevos (iOS 26), toca primero ··· abajo y luego «Compartir».",
+"look_for": "Los nombres y lugares del menú cambian un poco según el teléfono. Busca uno de estos: «Añadir a pantalla de inicio», «Instalar app», «Añadir página a»."
 }

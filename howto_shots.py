@@ -89,6 +89,15 @@ async def one(b, code):
     bx = await pg.evaluate(f"(()=>{{const r=document.querySelector('{sel}').getBoundingClientRect();return [r.left,r.top,r.width,r.height]}})()")
     shot = await pg.screenshot(clip={'x': max(0, bx[0] - 14), 'y': bx[1] - 20, 'width': bx[2] + 28, 'height': bx[3] + 40})
     save(shot, os.path.join(out, 'card.webp'))
+    # 5-2) 모의고사 카드: 📱✅ 휴대폰으로 풀기
+    await pg.evaluate("document.querySelectorAll('.hx-mark,.hx-ring').forEach(e=>e.remove())")
+    sel = 'article.book[data-slug="eps-mock1"]'
+    await pg.evaluate(f"""(()=>{{const a=document.querySelector('{sel}');let d=a.closest('details');while(d){{d.open=true;d=d.parentElement.closest('details')}};a.parentElement.querySelectorAll('article.book').forEach(x=>{{if(x!==a)x.style.visibility='hidden'}});a.scrollIntoView({{block:'start'}});scrollBy(0,-80)}})()""")
+    await lazy(pg)
+    await pg.evaluate(MARK, [[f'{sel} .mcta', 1, 'l']])
+    bx = await pg.evaluate(f"(()=>{{const r=document.querySelector('{sel}').getBoundingClientRect(),m=document.querySelector('{sel} .mcta').getBoundingClientRect();return [r.left,r.top,r.width,m.bottom-r.top]}})()")
+    shot = await pg.screenshot(clip={'x': max(0, bx[0] - 14), 'y': bx[1] - 20, 'width': min(390, bx[2] + 28), 'height': bx[3] + 36})
+    save(shot, os.path.join(out, 'mock.webp'))
     # 6) 전체 보기
     await pg.goto(BASE + code + '/map/'); await pg.wait_for_timeout(1000); await lazy(pg)
     await pg.add_style_tag(content='.subsheet,.toast{display:none!important}')
