@@ -84,3 +84,5 @@ git add -A && git commit -m "hub v2" && git push
 - 시험·제도 안내: `/<언어>/guide/eps|topik|kiip/`. 본문은 `guides/<언어>.txt` (한 줄에 한 문장, 117줄, 줄 순서 고정 — `guides/ko.txt` 가 기준). 축 이름·지도 문구도 이 파일에 있다. 공식 사이트 링크와 확인 날짜는 `guides.json`.
 - 문구를 고치면 `python guides_tool.py` 로 줄 수를 확인하고 `python build.py`.
 - 미리보기: `python build.py --preview` → `preview/ko`, `preview/en` (검색 제외).
+
+- 화면용 표지(2026-12-02): `build.py` 가 `covers/<id>/<언어>.jpg` 마다 폭 360px `.webp` 를 자동으로 만들고(jpg 가 더 새것이면 다시 만듦) 화면에는 `.webp` 를 쓴다. jpg 는 공유 미리보기·검색(JSON-LD)용으로 그대로 둔다. Pillow 필요.
