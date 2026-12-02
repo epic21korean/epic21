@@ -51,7 +51,7 @@ try{var m=localStorage.getItem('epic21-theme');if(m==='light'||m==='dark')docume
    원고지(붉은 칸) · 표지 남색 · 띠지 주황
    ───────────────────────────────────────────── */
 :root{
-  --bg:#F7F4EC; --surface:#FFFFFF; --ink:#13203F; --ink-soft:#4A5674; --muted:#7A8399;
+  --bg:#F7F4EC; --surface:#FFFFFF; --ink:#13203F; --ink-soft:#4A5674; --muted:#7A8399; --eps-ink:#C8102E;
   --line:rgba(19,32,63,.12); --grid:#D45B47; --grid-soft:rgba(212,91,71,.38);
   --band:#F07A1A; --band-ink:#1A1206; --vol:#A85500; --chip:#ECE7DA; --chip-on:#13203F; --chip-on-ink:#F7F4EC;
   --shadow:0 10px 24px -12px rgba(19,32,63,.45);
@@ -63,7 +63,7 @@ try{var m=localStorage.getItem('epic21-theme');if(m==='light'||m==='dark')docume
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:#0F1A36; --surface:#17244A; --ink:#F3EEE1; --ink-soft:#C5CBDC; --muted:#8D98B5;
+    --bg:#0F1A36; --surface:#17244A; --ink:#F3EEE1; --ink-soft:#C5CBDC; --muted:#8D98B5; --eps-ink:#FF3D5A;
     --line:rgba(243,238,225,.12); --grid:#E87A66; --grid-soft:rgba(232,122,102,.4);
     --band:#F28A2E; --vol:#F5A65B; --chip:#1D2B55; --chip-on:#F3EEE1; --chip-on-ink:#0F1A36;
     --shadow:0 14px 30px -12px rgba(0,0,0,.7); --hl:rgba(242,138,46,.18);
@@ -71,7 +71,7 @@ try{var m=localStorage.getItem('epic21-theme');if(m==='light'||m==='dark')docume
   }
 }
 :root[data-theme="dark"]{
-  --bg:#0F1A36; --surface:#17244A; --ink:#F3EEE1; --ink-soft:#C5CBDC; --muted:#8D98B5;
+  --bg:#0F1A36; --surface:#17244A; --ink:#F3EEE1; --ink-soft:#C5CBDC; --muted:#8D98B5; --eps-ink:#FF3D5A;
   --line:rgba(243,238,225,.12); --grid:#E87A66; --grid-soft:rgba(232,122,102,.4);
   --band:#F28A2E; --vol:#F5A65B; --chip:#1D2B55; --chip-on:#F3EEE1; --chip-on-ink:#0F1A36;
   --shadow:0 14px 30px -12px rgba(0,0,0,.7); --hl:rgba(242,138,46,.18);
@@ -403,8 +403,8 @@ dialog.ldlg.appdlg{max-width:min(440px,calc(100vw - 24px))}
 /* ── 아래 ── */
 .about{margin-top:64px;padding-top:24px;border-top:1.5px solid var(--grid-soft);display:grid;gap:8px;color:var(--ink-soft);font-size:14px;max-width:48em}
 .about h2{font-size:15px;color:var(--ink)}
-footer{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--muted);font-size:13px}
-footer a{color:var(--muted)}
+footer{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--ink-soft);font-size:13px}
+footer a{color:var(--ink-soft)}
 
 @media (min-width:720px){
   .solo .book{grid-template-columns:180px 1fr}
@@ -473,7 +473,9 @@ details.grp>.books{padding:6px 0 26px}
 .sq.vid .yt{fill:#fff}
 .sq.vid span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .acts .get{flex:1}
-@container (max-width:210px){.acts .sq.vid{flex:1 1 100%}}
+@container (max-width:210px){.acts .sq.vid{flex:1 1 100%}.acts .get{padding:0 6px;gap:4px}}
+@container (max-width:185px){.acts .get svg{display:none}.acts .get{flex-direction:column;gap:0;line-height:1.1;font-size:14px}.acts .get .sz{font-size:11px}}
+.acts>*{min-width:0}
 
 /* ── 허브 v4 지도: 젊은 감각 (그라데이션·그림 기호·빛망울) ── */
 .map h2{font-size:22px;font-weight:900;letter-spacing:-.01em;display:inline-block;background:linear-gradient(90deg,#FF5A5F,#7C3AED 55%,#2563EB);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -518,7 +520,7 @@ details.ax>*:not(summary){margin-inline:14px}
 .gcorner h2{font-size:18px;background:none;-webkit-text-fill-color:currentColor;color:var(--ink);display:block}
 .gcorner p{font-size:13.5px;color:var(--ink-soft);margin-bottom:8px}
 .gc{--a1:#38BDF8;--a2:#6D28D9;display:grid;grid-template-columns:1fr auto;gap:0 10px;align-items:center;padding:12px 14px;margin-top:8px;border-radius:16px;text-decoration:none;color:var(--ink);background:var(--bg,#fff);border-inline-start:6px solid var(--a2)}
-.gc-eps{--a2:#FF3D5A}.gc-topik{--a2:#6D28D9}.gc-kiip{--a2:#1D4ED8}
+.gc-eps{--a2:#FF3D5A}.gc.gc-eps span{color:var(--eps-ink,#C8102E)}.gc-topik{--a2:#6D28D9}.gc-kiip{--a2:#1D4ED8}
 .gc span{font-size:12px;font-weight:800;color:var(--a2);grid-column:1}.gc b{font-size:15.5px;grid-column:1}.gc i{grid-column:2;grid-row:1/3;font-style:normal;font-weight:900;color:var(--a2)}
 .glink{display:block;margin:2px 14px 12px;padding:12px 14px;border-radius:14px;text-decoration:none;font-size:14.5px;color:var(--ink);background:var(--bg,#fff);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--lc) 25%,transparent)}
 .glink b{color:var(--lc);white-space:nowrap}
@@ -554,7 +556,7 @@ details.ax>*:not(summary){margin-inline:14px}
     <button class="ibtn" id="qrBtn" type="button" aria-haspopup="dialog" aria-label="{{ t.ui.qr }}" title="{{ t.ui.qr }}">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg>
     </button>
-    <button class="ibtn" id="installBtn" type="button" hidden>
+    <button class="ibtn" id="installBtn" type="button" aria-label="{{ t.ui.install }}" hidden>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7m0 0-3-3m3 3 3-3"/></svg>
       <span class="lbl">{{ t.ui.install }}</span>
     </button>

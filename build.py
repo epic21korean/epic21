@@ -211,6 +211,45 @@ def cover_exists(book_id, lang_file):
     return os.path.exists(os.path.join(HERE, 'covers', book_id, lang_file + '.jpg'))
 
 
+COVER_W = 360   # 화면 표지 폭(px) — 카드 폭 136~180px × 고해상도 화면 2배
+
+
+def ensure_webp():
+    """covers/<id>/<언어>.jpg 마다 가벼운 화면용 .webp(폭 360px)를 만든다. jpg는 공유 미리보기·검색용으로 그대로 둔다.
+    jpg가 더 새것이면 다시 만든다. (2026-12-02: 첫 화면 이미지 약 60% 감소)"""
+    try:
+        from PIL import Image
+    except ImportError:
+        print('  ! Pillow가 없어 .webp 표지를 만들지 못함 — pip install pillow')
+        return
+    made = 0
+    for d in sorted(os.listdir(os.path.join(HERE, 'covers'))):
+        folder = os.path.join(HERE, 'covers', d)
+        if not os.path.isdir(folder):
+            continue
+        for f in os.listdir(folder):
+            if not f.endswith('.jpg'):
+                continue
+            src = os.path.join(folder, f)
+            dst = src[:-4] + '.webp'
+            if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
+                continue
+            im = Image.open(src).convert('RGB')
+            if im.width > COVER_W:
+                im = im.resize((COVER_W, round(im.height * COVER_W / im.width)), Image.LANCZOS)
+            im.save(dst, 'WEBP', quality=80, method=6)
+            made += 1
+    if made:
+        print('  화면용 .webp 표지 %d장 만듦' % made)
+
+
+def cover_src(base, book_id, lang_file):
+    """화면에 쓸 표지 주소: .webp가 있으면 그것, 없으면 .jpg"""
+    stem = os.path.join(HERE, 'covers', book_id, lang_file)
+    ext = '.webp' if os.path.exists(stem + '.webp') else '.jpg'
+    return f"{base}covers/{book_id}/{lang_file}{ext}"
+
+
 def build_page(site, env, lang, is_root, collect=None, preview=False, map_out=None):
     site_url = site['site_url'].rstrip('/')
     code = lang['code']
@@ -247,7 +286,7 @@ def build_page(site, env, lang, is_root, collect=None, preview=False, map_out=No
             mb = nbytes / 1048576
             size = (f"{mb:.0f} MB" if mb >= 10 else f"{mb:.1f} MB") if nbytes else ''
             # 표지: 로컬 → 아카이브 아이템 썸네일
-            cover = f"{base}covers/{b['id']}/{lang['file']}.jpg"
+            cover = cover_src(base, b['id'], lang['file'])
             cover_fallback = f"https://archive.org/services/img/{b['id']}"
             vol_label = t['ui']['vol'].replace('{n}', str(b['vol'])) if b.get('vol') else ''
             name = gt['name'] if code != 'ko' else b['ko'].split('·')[0].strip()
@@ -467,6 +506,7 @@ def build_guides(site, env, lang, outdir, home, preview=False):
 
 def main():
     site = load()
+    ensure_webp()
     if '--refresh-files' in sys.argv:
         print('아카이브에서 파일 목록 갱신')
         refresh_files(site)
