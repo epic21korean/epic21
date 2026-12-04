@@ -563,7 +563,17 @@ def main():
     urls += howto_tool.build_howto(site, env)
     print('app/ 사용설명서 ×21')
 
+    # 무료 모의고사 사이트(eps/ topik2/ kiip/)도 구글에 알린다 (2026-12-04)
+    for sub in ('eps', 'topik2', 'kiip'):
+        sd = os.path.join(HERE, sub)
+        if os.path.isdir(sd):
+            for fn in sorted(os.listdir(sd)):
+                if fn.endswith('.html'):
+                    urls.append(f"{site_url}/{sub}/" + ('' if fn == 'index.html' else fn))
+
     today = datetime.date.today().isoformat()
+    with open(os.path.join(HERE, 'sitemap.txt'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(urls) + '\n')   # 서치 콘솔용 텍스트 사이트맵
     with open(os.path.join(HERE, 'sitemap.xml'), 'w', encoding='utf-8') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for u in urls:
