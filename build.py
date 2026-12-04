@@ -447,16 +447,31 @@ def build_book_pages(site, env, lang, books):
             node['image'] = cover_abs
         if b['pdf']:
             node['encoding'] = {'@type': 'MediaObject', 'contentUrl': b['pdf'], 'encodingFormat': 'application/pdf'}
+        video_node = None
         if b['video']:
-            node['subjectOf'] = {'@type': 'VideoObject', 'name': ko_name, 'description': sub or ko_name,
-                                 'embedUrl': f"https://www.youtube.com/embed/{b['video']}",
-                                 'url': f"https://www.youtube.com/watch?v={b['video']}",
-                                 'thumbnailUrl': f"https://i.ytimg.com/vi/{b['video']}/hqdefault.jpg"}
+            vm = site.get('video_meta', {}).get(b['video'], {})
+            # 구글 동영상 검색에 뜨려면 name·thumbnailUrl·uploadDate 가 필요 (2026-12-04)
+            video_node = {'@type': 'VideoObject', '@id': page_url + '#video',
+                          'name': vm.get('title') or ko_name,
+                          'description': (f"{sub}. " if sub else '') + b['gdesc'],
+                          'embedUrl': f"https://www.youtube.com/embed/{b['video']}",
+                          'url': f"https://www.youtube.com/watch?v={b['video']}",
+                          'thumbnailUrl': [f"https://i.ytimg.com/vi/{b['video']}/maxresdefault.jpg",
+                                           f"https://i.ytimg.com/vi/{b['video']}/hqdefault.jpg"],
+                          'inLanguage': 'ko', 'isFamilyFriendly': True,
+                          'publisher': {'@type': 'Organization', 'name': 'EPIC21', 'url': site['youtube']}}
+            if vm.get('date'):
+                video_node['uploadDate'] = vm['date']
+            if vm.get('dur'):
+                video_node['duration'] = vm['dur']
+            node['subjectOf'] = {'@id': page_url + '#video'}
         crumbs = {'@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'EPIC21', 'item': site_url + '/'},
             {'@type': 'ListItem', 'position': 2, 'name': lang['name'], 'item': f"{site_url}/{code}/"},
             {'@type': 'ListItem', 'position': 3, 'name': ko_name, 'item': page_url}]}
-        jsonld = {'@context': 'https://schema.org', '@graph': [node, crumbs]}
+        jsonld = {'@context': 'https://schema.org', '@graph': [node, crumbs] + ([video_node] if video_node and video_node.get('uploadDate') else [])}
+        if video_node and not video_node.get('uploadDate'):
+            node['subjectOf'] = {k: v for k, v in video_node.items() if k != '@id'}
         others = [x for x in books if x['group'] == b['group'] and x['slug'] != b['slug']][:6]
         html_out = tpl.render(lang=lang, t=t, b=b, title=title, desc=desc, page_url=page_url, site_url=site_url,
                               alternates=alternates, cover_abs=cover_abs, og_locale=OG_LOCALE.get(code, 'en_US'),
