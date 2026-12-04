@@ -53,7 +53,7 @@ def main():
                 body += f'<a class="b y" href="{CH}">▶ 구독 · Subscribe</a><a class="b h" href="{HUB}">교재 허브 · Hub</a>'
                 page = PAGE.format(title=t, redirect='', body=body)
             elif shorts:
-                body = (emb(vid, 'v') if vid else f'<p>{soon["ko"]}<br><span style="font-size:13px">{soon["en"]}</span></p>')
+                body = emb(vid, 'v') if vid else ''          # 본편 없이 쇼츠만 있는 단원은 '곧 공개' 문구 없이 쇼츠만
                 body += '<h2>쇼츠 · Shorts</h2><div class="g">' + ''.join(emb(i, 's') for i in shorts) + '</div>'
                 body += f'<a class="b y" href="{CH}">▶ 구독 · Subscribe</a><a class="b h" href="{HUB}">교재 허브 · Hub</a>'
                 page = PAGE.format(title=t, redirect='', body=body)
