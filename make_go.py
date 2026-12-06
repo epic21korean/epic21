@@ -18,7 +18,7 @@ go/<시리즈>.json 의 {키: 유튜브 영상 ID 또는 null} 을 읽어
   · "answers": [[제목, 내용], ...] — 교재 정답 쪽(정답을 책에 싣지 않고 QR로 여기 보여 줌)
   · 시리즈 json 의 "soon": {"ko": "...", "en": "..."} 로 '공개 예정' 문구를 바꿀 수 있다
 """
-import json, os, glob, html
+import json, os, glob, html, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CH = 'https://www.youtube.com/@EPIC21korean?sub_confirmation=1'
@@ -62,6 +62,8 @@ def main():
                 if isinstance(v, dict) and v.get('t'):      # 모음 영상의 해당 챕터 시각(초)으로 바로
                     url += f'&t={int(v["t"])}s'
                 frm = v.get('from') if isinstance(v, dict) else None
+                if frm and datetime.datetime.fromisoformat(frm) <= datetime.datetime.now(datetime.timezone.utc):
+                    frm = None                                  # 공개 시각이 이미 지났으면 '공개 예정' 문구 없이 바로 영상으로 (2026-12-06)
                 if frm:                                         # 예약 공개 전에는 '공개 예정', 공개 시각이 지나면 자동으로 영상으로
                     page = PAGE.format(title=t, redirect=(
                         f'<script>if(Date.now()>=Date.parse("{frm}"))location.replace("{url}")</script>'), body=(
