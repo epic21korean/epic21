@@ -1,60 +1,173 @@
-<!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8">
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>EPIC21 한국어 LMS | EPIC21</title>
-<meta name="description" content="유학원 전용 온라인 한국어 학습 관리 시스템">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;700&display=swap" rel="stylesheet">
-<style>
-:root{--navy:#0e1730;--navy2:#18264a;--cream:#f5f0e3;--ora:#e8913c}
+<title>EPIC21 한국어 LMS | EPIC21</title><meta name="description" content="유학원 전용 온라인 한국어 학습 관리 시스템">
+<meta property="og:title" content="EPIC21 한국어 LMS | EPIC21"><meta property="og:description" content="유학원 전용 온라인 한국어 학습 관리 시스템">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>:root{--fb:'Pretendard Variable',Pretendard,'Manrope',system-ui,sans-serif;--fh:'Manrope','Pretendard Variable',Pretendard,sans-serif}
+:root{--bg:#060914;--bg2:#0B1024;--ink:#EEF1FA;--mute:#A8B1CC;--dim:#6F7899;--gold:#F6B968;--ora:#FF8A3D;--vio:#7B6CFF;--teal:#2DD4BF;--line:rgba(255,255,255,.10);--glass:rgba(255,255,255,.045)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Noto Sans KR","Noto Sans Khmer","Khmer OS","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;background:var(--cream);color:#1e1e28;line-height:1.6}
-.top{background:var(--navy);color:#fff;padding:14px 16px;padding-top:calc(14px + env(safe-area-inset-top));font-weight:800;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
-.top b{color:var(--ora)}.top nav a{color:#cfd6ea;font-size:13px;margin-left:10px;text-decoration:none}.top nav a.on{color:#fff;font-weight:800}
-main{max-width:760px;margin:0 auto;padding:20px 14px 60px}
-h1{font-size:28px;line-height:1.3;margin:4px 0;color:var(--navy)}
-.sub{color:#444;margin-bottom:12px}
-.badge{display:inline-block;background:var(--ora);color:#fff;font-weight:800;border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:8px}
-section{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(14,23,48,.06)}
-h2{font-size:19px;color:var(--navy);margin-bottom:10px}
-ul{padding-left:20px}li{margin:4px 0}
-table{width:100%;border-collapse:collapse;font-size:15px}
-th,td{padding:9px 8px;border-bottom:1px solid #eee;text-align:left;vertical-align:top}
-th{background:#f3f4f8;color:var(--navy2);font-size:13px}
-td.n{text-align:right;white-space:nowrap}
-td.mo{white-space:nowrap}td.mo b{font-size:18px;color:var(--navy)}
-small{color:#888;font-size:12px}
-td.n small{display:block}
-th{word-break:break-word}
-.free small{display:inline}
-.tot td{font-weight:800;border-top:2px solid var(--navy)}
-.free{margin-top:12px;background:var(--navy);color:#fff;border-radius:12px;padding:14px;text-align:center;font-size:18px;font-weight:800}
-.free s{color:#9aa6c8;font-weight:400}.free b{color:var(--ora);font-size:24px}
-.share{font-weight:800;color:var(--ora);font-size:18px}
-.note{font-size:13px;color:#666;margin-top:10px}
-.links a{display:block;background:var(--cream);border-radius:10px;padding:12px;margin:6px 0;color:var(--navy);font-weight:700;text-decoration:none}
-.contact p{margin:4px 0}.contact b{color:var(--navy)}
-footer{font-size:12px;color:#777;margin-top:18px}
-</style></head><body>
-<div class="top"><span>EPIC<b>21</b> · LMS</span><nav><a href="id.html">Bahasa Indonesia</a><a href="km.html">ភាសាខ្មែរ</a><a href="mn.html">Монгол</a><a href="ko.html" class=on>한국어</a></nav></div>
-<main>
-<span class="badge">2027년 3월 시범 운영 시작 · 지금 신청을 받습니다</span>
-<h1>EPIC21 한국어 LMS</h1>
-<p class="sub">유학원 전용 온라인 한국어 학습 관리 시스템</p>
-<section><h2>왜 지금 필요한가요?</h2><p>한국 정부는 유학생의 한국어 능력 요건을 강화하고 있습니다. TOPIK 4급 이상이면 유학 비자의 재정능력 입증을 면제하는 계획이 발표되었고, 한국어 능력에 따라 아르바이트를 제한하는 방안도 검토되고 있습니다. 학생의 한국어 실력이 곧 유학원의 경쟁력입니다.</p></section>
-<section><h2>무엇을 드리나요?</h2><ul><li>유학원 전용 반과 관리자 화면 — 학생별 진도와 점수를 한눈에 확인</li><li>EPIC21 유튜브 강의·교재와 연결된 TOPIK·EPS-TOPIK 과정</li><li>AI 쓰기 자동 채점 — 학생의 언어로 피드백</li><li>20개 언어 지원, 휴대폰으로 바로 사용</li><li>콘텐츠와 기능의 계속 업데이트</li></ul></section>
-<section><h2>LMS 구축비 정가</h2>
-<table><tr><td>학습 플랫폼 개발 (로그인·반 관리·진도 기록)</td><td class=n>500만 원 <small>(≈ US$3,450)</small></td></tr><tr><td>유학원 관리자 화면 (학생 진도·점수 보고서)</td><td class=n>200만 원 <small>(≈ US$1,380)</small></td></tr><tr><td>AI 쓰기 자동 채점 시스템</td><td class=n>200만 원 <small>(≈ US$1,380)</small></td></tr><tr><td>TOPIK·EPS-TOPIK 과정 구성 (유튜브 강의·교재 연결)</td><td class=n>200만 원 <small>(≈ US$1,380)</small></td></tr><tr><td>20개 언어 화면·안내 설정</td><td class=n>100만 원 <small>(≈ US$690)</small></td></tr><tr><td>콘텐츠 계속 업데이트 (새 강의·문제 추가)</td><td class=n>400만 원 <small>(≈ US$2,760)</small></td></tr><tr><td>기능 추가 개발·업데이트</td><td class=n>400만 원 <small>(≈ US$2,760)</small></td></tr><tr class=tot><td>합계</td><td class=n>2,000만 원 <small>(≈ US$13,790)</small></td></tr></table>
-<div class="free"><s>2,000만 원 <small>(≈ US$13,790)</small></s> → <b>100% 할인</b> → 0원</div></section>
-<section><h2>4가지 협력 모델 — 골라 주세요</h2><p>구축비 할인이 클수록 학생 유치 수수료의 유학원 몫이 작아지고, 구축비를 많이 낼수록 유학원 몫이 커집니다.</p>
-<table><tr><th>모델</th><th>구축비</th><th>유학원 몫 (유치 수수료)</th></tr><tr><td class=mo><b>A</b><br>100% 할인</td><td class=n>0원</td><td class="n share">50%</td></tr><tr><td class=mo><b>B</b><br>50% 할인</td><td class=n>1,000만 원 <small>(≈ US$6,900)</small></td><td class="n share">70%</td></tr><tr><td class=mo><b>C</b><br>25% 할인</td><td class=n>1,500만 원 <small>(≈ US$10,340)</small></td><td class="n share">80%</td></tr><tr><td class=mo><b>D</b><br>정가</td><td class=n>2,000만 원 <small>(≈ US$13,790)</small></td><td class="n share">90%</td></tr></table>
-<p class="note">※ A 모델(100% 할인)은 최소 6개월 이용 약정이 필요합니다.<br>학생 유치 수수료: 학생이 EPIC21과 협력하는 한국 대학에 입학할 때 대학이 지급하는 수수료입니다. 유학원 몫을 뺀 나머지는 EPIC21 몫입니다.</p></section>
-<section><h2>월 이용료 (모든 모델 공통)</h2>
-<table><tr><th>학생 수</th><th>월 이용료</th></tr><tr><td>1~99명</td><td class=n>20만 원 <small>(≈ US$140)</small></td></tr><tr><td>100~199명</td><td class=n>35만 원 <small>(≈ US$240)</small></td></tr><tr><td>200~299명</td><td class=n>50만 원 <small>(≈ US$340)</small></td></tr><tr><td>300~399명</td><td class=n>65만 원 <small>(≈ US$450)</small></td></tr><tr><td>400~499명</td><td class=n>80만 원 <small>(≈ US$550)</small></td></tr><tr><td>500~599명</td><td class=n>95만 원 <small>(≈ US$660)</small></td></tr><tr><td>600~699명</td><td class=n>110만 원 <small>(≈ US$760)</small></td></tr><tr><td>700~799명</td><td class=n>125만 원 <small>(≈ US$860)</small></td></tr><tr><td>800~899명</td><td class=n>140만 원 <small>(≈ US$970)</small></td></tr><tr><td>900~999명</td><td class=n>155만 원 <small>(≈ US$1,070)</small></td></tr><tr><td>1,000명 이상</td><td class=n>별도 협의</td></tr></table>
-<p class="note">서버·관리·AI 쓰기 채점 비용이 모두 포함됩니다. 학생 1명당 월 쓰기 채점 30편까지.</p></section>
-<section><h2>맞춤형</h2><p>유학원 이름·로고, 그 나라 학생을 위한 전용 과정, 전용 앱이 필요하면 별도로 협의합니다.</p></section>
-<section><h2>함께하면 좋은 것</h2><p>EPIC21은 한국의 다수의 대학과 협력하여 어학연수(한국어·영어), 학사, 석사 과정에 학생을 연결할 수 있습니다.</p>
-<div class="links"><a href="https://www.youtube.com/@EPIC21korean">▶ 무료 유튜브 채널</a><a href="https://epic21korean.github.io/epic21/">📘 무료 교재 (20개 언어)</a></div></section>
-<section class="contact"><h2>신청·문의</h2><p>아래 연락처로 유학원 이름과 학생 수를 알려 주세요.</p>
-<p>✉ 이메일: <b><a href="mailto:gjh5093@naver.com">gjh5093@naver.com</a></b></p><p>💬 카카오톡 ID: <b>gjh2554</b></p></section>
-<footer>이 안내의 금액과 조건은 2026년 12월 기준이며, 최종 내용은 계약서로 정합니다. US$ 금액은 참고용입니다(1달러 = 1,450원 기준).</footer>
-</main></body></html>
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--fb);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+nav.top{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(6,9,20,.62);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:10px}
+.logo{font-family:var(--fh);font-weight:800;letter-spacing:.5px;font-size:18px;text-decoration:none}
+.logo b{background:linear-gradient(90deg,var(--gold),var(--ora));-webkit-background-clip:text;background-clip:text;color:transparent}
+.langs{display:flex;gap:6px;flex-wrap:wrap}
+.langs a{font-size:12.5px;text-decoration:none;color:var(--mute);padding:5px 10px;border:1px solid var(--line);border-radius:999px}
+.langs a.on{color:#0B1024;background:var(--ink);border-color:var(--ink);font-weight:700}
+/* aurora */
+.aurora{position:relative;isolation:isolate;overflow:hidden}
+.aurora:before{content:"";position:absolute;inset:-30%;z-index:-2;background:
+ radial-gradient(38% 42% at 18% 28%,rgba(123,108,255,.55),transparent 70%),
+ radial-gradient(34% 38% at 82% 22%,rgba(45,212,191,.32),transparent 70%),
+ radial-gradient(40% 44% at 62% 86%,rgba(255,138,61,.38),transparent 70%);
+ filter:blur(30px);animation:drift 22s ease-in-out infinite alternate}
+.aurora:after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(70% 60% at 50% 40%,#000 30%,transparent 80%);mask-image:radial-gradient(70% 60% at 50% 40%,#000 30%,transparent 80%)}
+@keyframes drift{from{transform:translate3d(-3%,-2%,0) rotate(0deg)}to{transform:translate3d(3%,3%,0) rotate(8deg)}}
+.hero{padding:88px 0 72px}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.4px;color:var(--gold);padding:7px 14px;border-radius:999px;border:1px solid rgba(246,185,104,.35);background:rgba(246,185,104,.08)}
+.kick i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+h1{font-family:var(--fh);font-weight:800;font-size:clamp(38px,7vw,76px);line-height:1.05;letter-spacing:-1.5px;margin:22px 0 18px}
+h1 em,h2 em{font-style:normal;background:linear-gradient(100deg,#fff 10%,var(--gold) 55%,var(--ora));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:clamp(17px,2.2vw,21px);color:var(--mute);max-width:720px}
+.watermark{position:absolute;right:-2%;bottom:-6%;font-family:var(--fh);font-weight:800;font-size:clamp(120px,24vw,300px);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.08);z-index:-1;letter-spacing:-6px;user-select:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px}
+.stat{padding:20px 18px;border-radius:18px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.stat b{display:block;font-family:var(--fh);font-size:clamp(26px,3.4vw,38px);font-weight:800;letter-spacing:-1px;background:linear-gradient(90deg,#fff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:13.5px;color:var(--mute)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;padding:14px 22px;border-radius:14px;border:1px solid var(--line);background:var(--glass)}
+.btn.pri{background:linear-gradient(100deg,var(--gold),var(--ora));color:#1A1206;border:none;box-shadow:0 10px 30px -10px rgba(255,138,61,.7)}
+section.blk{padding:84px 0;position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+h2{font-family:var(--fh);font-weight:800;font-size:clamp(28px,4.4vw,46px);line-height:1.15;letter-spacing:-.8px;margin-bottom:14px}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--mute);max-width:760px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:38px}
+.card{position:relative;padding:28px;border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);overflow:hidden}
+.card .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.tag{font-size:12.5px;font-weight:700;color:var(--mute);letter-spacing:.5px;display:flex;align-items:center;gap:8px}
+.ic{width:22px;height:22px;color:var(--gold)}
+.big{font-family:var(--fh);font-weight:800;font-size:clamp(34px,4.6vw,48px);letter-spacing:-1.5px;line-height:1;background:linear-gradient(100deg,#fff,var(--gold) 70%);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:14px}
+.card h3{font-size:19px;font-weight:700;margin-bottom:8px;line-height:1.35}
+.card p{color:var(--mute);font-size:15.5px}
+.card:after{content:"";position:absolute;right:-60px;top:-60px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(246,185,104,.18),transparent 70%)}
+.chart{margin-top:16px;padding:28px;border-radius:22px;border:1px solid var(--line);background:var(--glass)}
+.chart h3{font-size:15px;color:var(--mute);font-weight:600;margin-bottom:22px}
+.bars{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;align-items:end;height:220px}
+.bar{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bar .v{font-family:var(--fh);font-weight:800;font-size:18px;margin-bottom:8px}
+.bar .col{width:100%;max-width:84px;border-radius:12px 12px 4px 4px;background:linear-gradient(180deg,var(--gold),rgba(255,138,61,.25));box-shadow:0 0 30px -8px rgba(246,185,104,.6);transform-origin:bottom;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) both}
+.bar:nth-child(1) .col{background:linear-gradient(180deg,#8A93B5,rgba(138,147,181,.2));box-shadow:none}
+.bar .y{font-size:13px;color:var(--dim);margin-top:10px}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.concl{margin-top:16px;padding:26px 28px;border-radius:22px;position:relative;background:linear-gradient(#0B1024,#0B1024) padding-box,linear-gradient(100deg,var(--vio),var(--teal),var(--gold)) border-box;border:1.5px solid transparent;font-size:clamp(18px,2.4vw,24px);font-weight:700;line-height:1.45}
+.concl small{display:block;font-size:13px;color:var(--dim);font-weight:400;margin-top:12px;line-height:1.6}
+.bridge{text-align:center;padding:70px 0 10px}
+.bridge p{font-family:var(--fh);font-weight:800;font-size:clamp(26px,4vw,40px);letter-spacing:-.6px}
+.bridge .arrow{display:block;margin:18px auto 0;width:2px;height:70px;background:linear-gradient(var(--gold),transparent)}
+.feat{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:34px}
+.f{padding:22px 18px;border-radius:18px;background:var(--glass);border:1px solid var(--line)}
+.f .ic{width:30px;height:30px;margin-bottom:14px}
+.f p{font-size:14.5px;color:var(--ink);line-height:1.5}
+.price{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin-top:34px}
+.items{padding:26px;border-radius:22px;background:var(--glass);border:1px solid var(--line)}
+.it{padding:12px 0;border-bottom:1px solid var(--line)}
+.it:last-child{border-bottom:none}
+.it .row{display:flex;justify-content:space-between;gap:14px;font-size:14.5px}
+.it .row b{white-space:nowrap;font-weight:700}
+.it .row small{color:var(--dim);font-weight:400}
+.it .track{height:5px;border-radius:9px;background:rgba(255,255,255,.06);margin-top:9px;overflow:hidden}
+.it .track i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--vio),var(--teal))}
+.zero{position:relative;padding:34px 28px;border-radius:22px;text-align:center;overflow:hidden;background:radial-gradient(80% 70% at 50% 0%,rgba(246,185,104,.22),transparent 70%),#0B1024;border:1px solid rgba(246,185,104,.35);display:flex;flex-direction:column;justify-content:center}
+.zero .was{font-size:18px;color:var(--dim);text-decoration:line-through}
+.zero .pct{display:inline-block;margin:16px auto;font-weight:800;font-size:15px;color:#1A1206;background:linear-gradient(100deg,var(--gold),var(--ora));padding:8px 16px;border-radius:999px}
+.zero .now{font-family:var(--fh);font-weight:800;font-size:clamp(64px,9vw,104px);line-height:1;letter-spacing:-3px;background:linear-gradient(180deg,#fff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 60px rgba(246,185,104,.25)}
+.zero small{display:block;margin-top:16px;color:var(--mute);font-size:13.5px}
+.models{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.m{position:relative;padding:26px 20px;border-radius:22px;background:var(--glass);border:1px solid var(--line);text-align:center}
+.m.best{background:linear-gradient(#0E1430,#0E1430) padding-box,linear-gradient(160deg,var(--gold),var(--ora),var(--vio)) border-box;border:1.5px solid transparent;box-shadow:0 20px 60px -24px rgba(246,185,104,.55)}
+.m .flag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12px;font-weight:800;color:#1A1206;background:linear-gradient(100deg,var(--gold),var(--ora));padding:5px 12px;border-radius:999px}
+.m .L{font-family:var(--fh);font-weight:800;font-size:28px;color:var(--mute)}
+.m .d{font-weight:700;margin:4px 0 12px}
+.m .fee{font-size:14px;color:var(--mute);min-height:40px}
+.m .fee small{display:block;color:var(--dim)}
+.donut{--p:50;width:120px;height:120px;border-radius:50%;margin:16px auto 12px;background:conic-gradient(var(--gold) calc(var(--p)*1%),rgba(255,255,255,.07) 0);display:grid;place-items:center;position:relative}
+.donut:before{content:"";position:absolute;inset:12px;border-radius:50%;background:#0B1024}
+.donut b{position:relative;font-family:var(--fh);font-weight:800;font-size:28px}
+.m .cap{font-size:12.5px;color:var(--mute);line-height:1.4}
+.notes{margin-top:18px;color:var(--dim);font-size:13.5px;line-height:1.7}
+.tiers{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 16px;margin-top:30px}
+.tier{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 18px;border-radius:14px;background:var(--glass);border:1px solid var(--line);font-size:15px}
+.tier b{font-family:var(--fh);font-weight:800;white-space:nowrap;text-align:right}
+.tier b small{display:block;font-family:var(--fb);font-weight:400;color:var(--dim);font-size:12px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+.duo .card p{font-size:16px}
+.cta{text-align:center;padding:90px 0}
+.cta h2{margin-bottom:12px}
+.cta .btns{justify-content:center}
+.kk{font-size:14px;color:var(--mute);margin-top:18px}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--dim);font-size:12.5px;line-height:1.7}
+.fade{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.d1{animation-delay:.08s}.d2{animation-delay:.16s}.d3{animation-delay:.24s}.d4{animation-delay:.32s}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.feat{grid-template-columns:repeat(2,1fr)}.models{grid-template-columns:repeat(2,1fr);row-gap:26px}.price{grid-template-columns:1fr}}
+@media (max-width:640px){.cards,.tiers,.duo{grid-template-columns:1fr}.hero{padding:60px 0 54px}section.blk{padding:62px 0}.bars{height:180px;gap:8px}}
+html:lang(km) .eyebrow,html:lang(km) .kick,html:lang(ko) .eyebrow{letter-spacing:0;text-transform:none}
+.logo{white-space:nowrap}
+@media (max-width:640px){nav.top .wrap{height:auto;padding:10px 16px;flex-direction:column;align-items:flex-start;gap:8px}.langs{flex-wrap:nowrap;overflow-x:auto;max-width:100%}.langs a{white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body><nav class="top"><div class="wrap"><a class="logo" href="ko.html">EPIC<b>21</b> · LMS</a><div class="langs"><a href="id.html">Bahasa Indonesia</a><a href="km.html">ភាសាខ្មែរ</a><a href="mn.html">Монгол</a><a href="ko.html" class=on>한국어</a></div></div></nav>
+<header class="aurora hero"><div class="wrap">
+<span class="kick fade"><i></i>2027년 3월 시범 운영 시작 · 지금 신청을 받습니다</span>
+<h1 class="fade d1"><em>EPIC21 한국어 LMS</em></h1>
+<p class="sub fade d2">유학원 전용 온라인 한국어 학습 관리 시스템</p>
+<div class="stats"><div class="stat fade d1"><b>₩0</b><span>구축비 (100% 할인)</span></div><div class="stat fade d2"><b>20</b><span>개 언어 지원</span></div><div class="stat fade d3"><b>AI</b><span>쓰기 자동 채점</span></div><div class="stat fade d4"><b>2027.03</b><span>시범 운영 시작</span></div></div>
+<div class="btns fade d4"><a class="btn pri" href="#contact">신청·문의 →</a><a class="btn" href="#policy">한국 유학 정책 변화 한눈에 보기</a></div>
+</div><div class="watermark">2027</div></header>
+
+<section class="blk" id="policy"><div class="wrap">
+<div class="eyebrow">한국 유학 정책 변화 · 2026–2030</div>
+<h2>2027년, 한국 유학의 규칙이 바뀝니다</h2><p class="lead">이제 한국 유학의 기준은 ‘통장 잔고’가 아니라 ‘한국어 실력’입니다.</p>
+<div class="cards"><div class="card fade d1"><div class="top"><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6z"/><circle cx="12" cy="10" r="3"/><path d="M9 16h6"/></svg>비자</span></div><div class="big">TOPIK 4</div><h3>재정 증명 면제</h3><p>TOPIK 4급(또는 사회통합프로그램 4단계)이면 유학 비자를 받을 때 재정 능력을 증명하지 않아도 됩니다.</p></div><div class="card fade d2"><div class="top"><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg>아르바이트</span></div><div class="big">KIIP 3</div><h3>아르바이트도 한국어가 필요합니다</h3><p>아르바이트 허가에 사회통합프로그램 3단계 수준의 한국어 요건이 붙습니다.</p></div><div class="card fade d3"><div class="top"><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5M21 9v6"/></svg>대학</span></div><div class="big">40→60%</div><h3>대학은 한국어 되는 학생을 뽑아야 합니다</h3><p>공인 언어능력 기준을 넘는 유학생 비율을 40%(2026)에서 60%(2030)까지 올립니다.</p></div><div class="card fade d4"><div class="top"><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg>유학원</span></div><div class="big">등록제</div><h3>해외 유학원 등록제 추진</h3><p>재외공관과 협력해 해외 유학원 등록제를 추진하고, 입학허가서에 모집 유학원 정보를 반드시 적게 합니다.</p></div></div>
+<div class="chart fade"><h3>언어능력 기준을 넘어야 하는 유학생 비율 (대학 평가 기준)</h3><div class="bars"><div class="bar"><span class="v">40%</span><span class="col" style="height:67%;animation-delay:0.00s"></span><span class="y">2026</span></div><div class="bar"><span class="v">45%</span><span class="col" style="height:75%;animation-delay:0.15s"></span><span class="y">2027</span></div><div class="bar"><span class="v">50%</span><span class="col" style="height:83%;animation-delay:0.30s"></span><span class="y">2028</span></div><div class="bar"><span class="v">55%</span><span class="col" style="height:92%;animation-delay:0.45s"></span><span class="y">2029</span></div><div class="bar"><span class="v">60%</span><span class="col" style="height:100%;animation-delay:0.60s"></span><span class="y">2030</span></div></div></div>
+<div class="concl fade">앞으로는 학생의 한국어 실력을 책임지는 유학원이 선택받습니다.<small>출처: 교육부 「외국인유학생 인재양성 혁신전략」(2026.9.8), 법무부 「외국인 유학생 비자제도 개선 추진 과제」(2026.10.7). 일부는 추진 중인 내용으로, 시행 일정은 바뀔 수 있습니다.</small></div>
+</div></section>
+
+<div class="bridge wrap"><p>그래서 EPIC21이 준비했습니다</p><span class="arrow"></span></div>
+
+<section class="blk aurora" style="padding-top:40px"><div class="wrap">
+<div class="eyebrow">EPIC21 한국어 LMS</div><h2>무엇을 드리나요?</h2>
+<div class="feat"><div class="f fade"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M17 11a3 3 0 0 0 0-6M21 20c0-2-1.5-3.6-3.5-4.4"/></svg><p>유학원 전용 반과 관리자 화면 — 학생별 진도와 점수를 한눈에 확인</p></div><div class="f fade"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg><p>EPIC21 유튜브 강의·교재와 연결된 TOPIK·EPS-TOPIK 과정</p></div><div class="f fade"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3M18 2l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></svg><p>AI 쓰기 자동 채점 — 학생의 언어로 피드백</p></div><div class="f fade"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><p>20개 언어 지원, 휴대폰으로 바로 사용</p></div><div class="f fade"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-3-6.2M20 4v5h-5"/></svg><p>콘텐츠와 기능의 계속 업데이트</p></div></div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+<div class="eyebrow">가격</div><h2>LMS 구축비 정가</h2>
+<div class="price"><div class="items"><div class="it"><div class="row"><span>학습 플랫폼 개발 (로그인·반 관리·진도 기록)</span><b>500만 원 <small>(≈ US$3,450)</small></b></div><div class="track"><i style="width:100%"></i></div></div><div class="it"><div class="row"><span>유학원 관리자 화면 (학생 진도·점수 보고서)</span><b>200만 원 <small>(≈ US$1,380)</small></b></div><div class="track"><i style="width:40%"></i></div></div><div class="it"><div class="row"><span>AI 쓰기 자동 채점 시스템</span><b>200만 원 <small>(≈ US$1,380)</small></b></div><div class="track"><i style="width:40%"></i></div></div><div class="it"><div class="row"><span>TOPIK·EPS-TOPIK 과정 구성 (유튜브 강의·교재 연결)</span><b>200만 원 <small>(≈ US$1,380)</small></b></div><div class="track"><i style="width:40%"></i></div></div><div class="it"><div class="row"><span>20개 언어 화면·안내 설정</span><b>100만 원 <small>(≈ US$690)</small></b></div><div class="track"><i style="width:20%"></i></div></div><div class="it"><div class="row"><span>콘텐츠 계속 업데이트 (새 강의·문제 추가)</span><b>400만 원 <small>(≈ US$2,760)</small></b></div><div class="track"><i style="width:80%"></i></div></div><div class="it"><div class="row"><span>기능 추가 개발·업데이트</span><b>400만 원 <small>(≈ US$2,760)</small></b></div><div class="track"><i style="width:80%"></i></div></div><div class="it"><div class="row" style="font-weight:800;font-size:16px"><span>합계</span><b>2,000만 원 <small>(≈ US$13,790)</small></b></div></div></div>
+<div class="zero"><div class="was">2,000만 원 <small>(≈ US$13,790)</small></div><span class="pct">100% 할인</span><div class="now">₩0</div><small>※ A 모델(100% 할인)은 최소 6개월 이용 약정이 필요합니다.</small></div></div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+<h2>4가지 협력 모델 — 골라 주세요</h2><p class="lead">구축비 할인이 클수록 학생 유치 수수료의 유학원 몫이 작아지고, 구축비를 많이 낼수록 유학원 몫이 커집니다.</p>
+<div class="models"><div class="m best"><span class="flag">구축비 0원</span><div class="L">A</div><div class="d">100% 할인</div><div class="fee">0원</div><div class="donut" style="--p:50"><b>50%</b></div><div class="cap">유학원 몫 (유치 수수료)</div></div><div class="m"><div class="L">B</div><div class="d">50% 할인</div><div class="fee">1,000만 원 <small>(≈ US$6,900)</small></div><div class="donut" style="--p:70"><b>70%</b></div><div class="cap">유학원 몫 (유치 수수료)</div></div><div class="m"><div class="L">C</div><div class="d">25% 할인</div><div class="fee">1,500만 원 <small>(≈ US$10,340)</small></div><div class="donut" style="--p:80"><b>80%</b></div><div class="cap">유학원 몫 (유치 수수료)</div></div><div class="m"><div class="L">D</div><div class="d">정가</div><div class="fee">2,000만 원 <small>(≈ US$13,790)</small></div><div class="donut" style="--p:90"><b>90%</b></div><div class="cap">유학원 몫 (유치 수수료)</div></div></div>
+<p class="notes">학생 유치 수수료: 학생이 EPIC21과 협력하는 한국 대학에 입학할 때 대학이 지급하는 수수료입니다. 유학원 몫을 뺀 나머지는 EPIC21 몫입니다.</p>
+</div></section>
+
+<section class="blk"><div class="wrap">
+<h2>월 이용료 (모든 모델 공통)</h2><p class="lead">서버·관리·AI 쓰기 채점 비용이 모두 포함됩니다. 학생 1명당 월 쓰기 채점 30편까지.</p>
+<div class="tiers"><div class="tier"><span>1~99명</span><b>20만 원 <small>(≈ US$140)</small></b></div><div class="tier"><span>100~199명</span><b>35만 원 <small>(≈ US$240)</small></b></div><div class="tier"><span>200~299명</span><b>50만 원 <small>(≈ US$340)</small></b></div><div class="tier"><span>300~399명</span><b>65만 원 <small>(≈ US$450)</small></b></div><div class="tier"><span>400~499명</span><b>80만 원 <small>(≈ US$550)</small></b></div><div class="tier"><span>500~599명</span><b>95만 원 <small>(≈ US$660)</small></b></div><div class="tier"><span>600~699명</span><b>110만 원 <small>(≈ US$760)</small></b></div><div class="tier"><span>700~799명</span><b>125만 원 <small>(≈ US$860)</small></b></div><div class="tier"><span>800~899명</span><b>140만 원 <small>(≈ US$970)</small></b></div><div class="tier"><span>900~999명</span><b>155만 원 <small>(≈ US$1,070)</small></b></div><div class="tier"><span>1,000명 이상</span><b>별도 협의</b></div></div>
+</div></section>
+
+<section class="blk"><div class="wrap"><div class="duo">
+<div class="card"><div class="top"><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5M21 9v6"/></svg>함께하면 좋은 것</span></div><p>EPIC21은 한국의 다수의 대학과 협력하여 어학연수(한국어·영어), 학사, 석사 과정에 학생을 연결할 수 있습니다.</p></div>
+<div class="card"><div class="top"><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3M18 2l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></svg>맞춤형</span></div><p>유학원 이름·로고, 그 나라 학생을 위한 전용 과정, 전용 앱이 필요하면 별도로 협의합니다.</p></div>
+</div></div></section>
+
+<section class="cta aurora" id="contact"><div class="wrap">
+<div class="eyebrow">함께 시작해요</div><h2>신청·문의</h2><p class="lead" style="margin:0 auto">아래 연락처로 유학원 이름과 학생 수를 알려 주세요.</p>
+<div class="btns"><a class="btn pri" href="mailto:gjh5093@naver.com">✉ gjh5093@naver.com</a><a class="btn" href="https://www.youtube.com/@EPIC21korean">▶ 무료 유튜브 채널</a><a class="btn" href="https://epic21korean.github.io/epic21/">📘 무료 교재 (20개 언어)</a></div>
+<p class="kk">💬 카카오톡 ID: <b>gjh2554</b></p>
+</div></section>
+<footer><div class="wrap">이 안내의 금액과 조건은 2026년 12월 기준이며, 최종 내용은 계약서로 정합니다. US$ 금액은 참고용입니다(1달러 = 1,450원 기준).<br>출처: 교육부 「외국인유학생 인재양성 혁신전략」(2026.9.8), 법무부 「외국인 유학생 비자제도 개선 추진 과제」(2026.10.7). 일부는 추진 중인 내용으로, 시행 일정은 바뀔 수 있습니다.</div></footer>
+</body></html>
