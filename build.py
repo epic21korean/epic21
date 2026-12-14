@@ -579,7 +579,7 @@ def main():
     print('app/ 사용설명서 ×21')
 
     # 무료 모의고사 사이트(eps/ topik2/ kiip/)도 구글에 알린다 (2026-12-04)
-    for sub in ('eps', 'topik2', 'kiip'):
+    for sub in ('eps', 'topik1', 'topik2', 'kiip'):
         sd = os.path.join(HERE, sub)
         if os.path.isdir(sd):
             for fn in sorted(os.listdir(sd)):
