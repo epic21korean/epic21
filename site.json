@@ -42,6 +42,10 @@
    "playlist": "PLbkrfZQvbu6o"
   },
   {
+   "key": "topik1",
+   "playlist": "PLDt0Yttr19gc"
+  },
+  {
    "key": "topik2",
    "playlist": "PLQWgz39Qf9i0"
   },
@@ -279,6 +283,10 @@
      "name": "EPS-TOPIK 모의고사",
      "desc": "고용허가제 한국어능력시험(EPS-TOPIK)과 같은 형식의 실전 모의고사. 문제지 PDF는 한국어판과 20개 언어판, 휴대폰으로 푸는 무료 연습 사이트(바로 채점), 듣기 영상과 정답·해설 영상(20개 언어 자막)이 함께 있습니다."
     },
+    "topik1": {
+     "name": "TOPIK I 모의고사",
+     "desc": "한국어능력시험 TOPIK I과 같은 형식의 실전 모의고사(듣기 30·읽기 40, 200점, 1~2급). 문제지·답안지 PDF는 한국어판과 20개 언어판, 휴대폰으로 푸는 무료 연습 사이트(바로 점수·등급), 실전 영상(듣기+읽기 타이머)과 듣기·읽기 해설 영상(20개 언어 자막)이 함께 있습니다."
+    },
     "topik2": {
      "name": "TOPIK II 모의고사",
      "desc": "한국어능력시험 TOPIK II와 같은 형식의 실전 모의고사(듣기 50·쓰기 4·읽기 50, 300점, 3~6급). 문제지·답안지 PDF는 한국어판과 20개 언어판, 휴대폰으로 푸는 무료 연습 사이트(바로 점수·등급), 1교시 듣기 영상과 듣기·쓰기·읽기 해설 영상(20개 언어 자막)이 함께 있습니다."
@@ -383,6 +391,10 @@
      "name": "EPS-TOPIK Mock Tests",
      "desc": "Full mock tests in the same format as the EPS-TOPIK (Employment Permit System Korean test). Question booklets (PDF) in Korean and 20 languages, a free practice site you can use on your phone (instant score), a listening video and an answers & explanations video (subtitles in 20 languages)."
     },
+    "topik1": {
+     "name": "TOPIK I Mock Tests",
+     "desc": "Full mock tests in the same format as TOPIK I (listening 30, reading 40; 200 points; levels 1–2). Question booklets and answer sheets (PDF) in Korean and 20 languages, a free practice site you can use on your phone (instant score and level), a full-test video (listening + reading timer) and listening and reading explanation videos (subtitles in 20 languages)."
+    },
     "topik2": {
      "name": "TOPIK II Mock Tests",
      "desc": "Full mock tests in the same format as TOPIK II (listening 50, writing 4, reading 50; 300 points; levels 3–6). Question booklets and answer sheets (PDF) in Korean and 20 languages, a free practice site you can use on your phone (instant score and level), a Section 1 listening video and listening, writing and reading explanation videos (subtitles in 20 languages)."
@@ -486,6 +498,10 @@
     "eps": {
      "name": "Simulacros EPS-TOPIK",
      "desc": "Exámenes de práctica con el mismo formato que el EPS-TOPIK. Cuadernillos (PDF) en coreano y en 20 idiomas, sitio de práctica gratis en el móvil (nota al instante), video de audición y video de respuestas y explicaciones (subtítulos en 20 idiomas)."
+    },
+    "topik1": {
+     "name": "Simulacros TOPIK I",
+     "desc": "Simulacros con el mismo formato que el TOPIK I (audición 30, lectura 40; 200 puntos; niveles 1–2). Cuadernillos y hojas de respuesta (PDF) en coreano y en 20 idiomas, sitio de práctica gratis en el móvil (nota y nivel al instante), video del examen completo y videos de explicación (subtítulos en 20 idiomas)."
     },
     "topik2": {
      "name": "Simulacros TOPIK II",
@@ -632,6 +648,10 @@
      "name": "Examens blancs EPS-TOPIK",
      "desc": "Examens blancs au même format que l'EPS-TOPIK. Livrets de questions (PDF) en coréen et en 20 langues, site d'entraînement gratuit sur téléphone (note immédiate), vidéo d'écoute et vidéo de corrigé expliqué (sous-titres en 20 langues)."
     },
+    "topik1": {
+     "name": "Examens blancs TOPIK I",
+     "desc": "Examens blancs au même format que le TOPIK I (écoute 30, lecture 40 ; 200 points ; niveaux 1 et 2). Livrets et feuilles de réponse (PDF) en coréen et en 20 langues, site d'entraînement gratuit sur téléphone (note et niveau immédiats), vidéo de l'examen complet et vidéos d'explication (sous-titres en 20 langues)."
+    },
     "topik2": {
      "name": "Examens blancs TOPIK II",
      "desc": "Examens blancs au même format que le TOPIK II (écoute 50, écriture 4, lecture 50 ; 300 points ; niveaux 3 à 6). Livrets et feuilles de réponse (PDF) en coréen et en 20 langues, site d'entraînement gratuit sur téléphone (note et niveau immédiats), vidéo d'écoute et vidéos d'explication (sous-titres en 20 langues)."
@@ -776,6 +796,10 @@
     "eps": {
      "name": "Simulados EPS-TOPIK",
      "desc": "Simulados no mesmo formato do EPS-TOPIK. Cadernos de questões (PDF) em coreano e em 20 idiomas, site de prática grátis no celular (nota na hora), vídeo de audição e vídeo de respostas e explicações (legendas em 20 idiomas)."
+    },
+    "topik1": {
+     "name": "Simulados TOPIK I",
+     "desc": "Simulados no mesmo formato do TOPIK I (audição 30, leitura 40; 200 pontos; níveis 1–2). Cadernos e folhas de resposta (PDF) em coreano e em 20 idiomas, site de prática grátis no celular (nota e nível na hora), vídeo da prova completa e vídeos de explicação (legendas em 20 idiomas)."
     },
     "topik2": {
      "name": "Simulados TOPIK II",
@@ -922,6 +946,10 @@
      "name": "Tryout EPS-TOPIK",
      "desc": "Tryout lengkap dengan format yang sama seperti EPS-TOPIK. Buku soal (PDF) dalam bahasa Korea dan 20 bahasa, situs latihan gratis di HP (nilai langsung), video mendengarkan dan video jawaban & pembahasan (subtitle 20 bahasa)."
     },
+    "topik1": {
+     "name": "Tryout TOPIK I",
+     "desc": "Tryout lengkap dengan format yang sama seperti TOPIK I (menyimak 30, membaca 40; 200 poin; level 1–2). Buku soal dan lembar jawaban (PDF) dalam bahasa Korea dan 20 bahasa, situs latihan gratis di HP (nilai dan level langsung), video ujian lengkap dan video pembahasan (subtitle 20 bahasa)."
+    },
     "topik2": {
      "name": "Tryout TOPIK II",
      "desc": "Tryout lengkap dengan format yang sama seperti TOPIK II (menyimak 50, menulis 4, membaca 50; 300 poin; level 3–6). Buku soal dan lembar jawaban (PDF) dalam bahasa Korea dan 20 bahasa, situs latihan gratis di HP (nilai dan level langsung), video menyimak dan video pembahasan (subtitle 20 bahasa)."
@@ -1066,6 +1094,10 @@
     "eps": {
      "name": "Đề thi thử EPS-TOPIK",
      "desc": "Đề thi thử theo đúng dạng EPS-TOPIK (kỳ thi tiếng Hàn theo Chương trình cấp phép lao động). Đề thi (PDF) bản tiếng Hàn và 20 ngôn ngữ, trang luyện thi miễn phí trên điện thoại (chấm điểm ngay), video nghe và video đáp án & giải thích (phụ đề 20 ngôn ngữ)."
+    },
+    "topik1": {
+     "name": "Đề thi thử TOPIK I",
+     "desc": "Đề thi thử theo đúng dạng TOPIK I (nghe 30, đọc 40; 200 điểm; cấp 1–2). Đề thi và phiếu trả lời (PDF) bản tiếng Hàn và 20 ngôn ngữ, trang luyện thi miễn phí trên điện thoại (biết ngay điểm và cấp), video thi đầy đủ và video giải đề nghe, đọc (phụ đề 20 ngôn ngữ)."
     },
     "topik2": {
      "name": "Đề thi thử TOPIK II",
@@ -1212,6 +1244,10 @@
      "name": "EPS-TOPIK Mock Test",
      "desc": "Mga mock test na kapareho ng format ng EPS-TOPIK. Question booklet (PDF) sa Korean at 20 wika, libreng practice site sa cellphone (agad ang score), listening video at video ng sagot at paliwanag (subtitle sa 20 wika)."
     },
+    "topik1": {
+     "name": "TOPIK I Mock Test",
+     "desc": "Mga mock test na kapareho ng format ng TOPIK I (pakikinig 30, pagbasa 40; 200 puntos; level 1–2). Question booklet at answer sheet (PDF) sa Korean at 20 wika, libreng practice site sa cellphone (agad ang iskor at level), video ng buong test at mga video ng paliwanag (subtitle sa 20 wika)."
+    },
     "topik2": {
      "name": "TOPIK II Mock Test",
      "desc": "Mga mock test na kapareho ng format ng TOPIK II (pakikinig 50, pagsulat 4, pagbasa 50; 300 puntos; level 3–6). Question booklet at answer sheet (PDF) sa Korean at 20 wika, libreng practice site sa cellphone (agad ang iskor at level), video ng pakikinig at mga video ng paliwanag (subtitle sa 20 wika)."
@@ -1356,6 +1392,10 @@
     "eps": {
      "name": "EPS-TOPIK sinov imtihonlari",
      "desc": "EPS-TOPIK bilan bir xil formatdagi sinov imtihonlari. Savollar kitobchasi (PDF) koreys tilida va 20 tilda, telefonda ishlaydigan bepul mashq sayti (darhol ball), tinglash videosi va javoblar va izohlar videosi (20 tilda subtitr)."
+    },
+    "topik1": {
+     "name": "TOPIK I sinov imtihonlari",
+     "desc": "TOPIK I bilan bir xil formatdagi sinov imtihonlari (tinglash 30, o‘qish 40; 200 ball; 1–2-daraja). Savollar kitobchasi va javob varaqalari (PDF) koreys tilida va 20 tilda, telefonda ishlanadigan bepul mashq sayti (ball va daraja darhol), to‘liq test videosi va izoh videolari (20 tilda subtitr)."
     },
     "topik2": {
      "name": "TOPIK II sinov imtihonlari",
@@ -1502,6 +1542,10 @@
      "name": "Пробные тесты EPS-TOPIK",
      "desc": "Пробные тесты в формате EPS-TOPIK (экзамен по корейскому для системы трудовых разрешений). Буклеты с заданиями (PDF) на корейском и 20 языках, бесплатный сайт для тренировки на телефоне (баллы сразу), видео аудирования и видео с ответами и объяснениями (субтитры на 20 языках)."
     },
+    "topik1": {
+     "name": "Пробные тесты TOPIK I",
+     "desc": "Пробные тесты в формате TOPIK I (аудирование 30, чтение 40; 200 баллов; уровни 1–2). Буклеты с заданиями и бланки ответов (PDF) на корейском и 20 языках, бесплатный сайт для тренировки на телефоне (сразу балл и уровень), видео полного теста и видео с разбором (субтитры на 20 языках)."
+    },
     "topik2": {
      "name": "Пробные тесты TOPIK II",
      "desc": "Пробные тесты в формате TOPIK II (аудирование 50, письмо 4, чтение 50; 300 баллов; уровни 3–6). Буклеты с заданиями и бланки ответов (PDF) на корейском и 20 языках, бесплатный сайт для тренировки на телефоне (сразу балл и уровень), видео для аудирования и видео с разбором (субтитры на 20 языках)."
@@ -1646,6 +1690,10 @@
     "eps": {
      "name": "EPS-TOPIK туршилтын шалгалт",
      "desc": "EPS-TOPIK-тэй ижил хэлбэрийн туршилтын шалгалт. Асуултын товхимол (PDF) солонгос болон 20 хэлээр, утсаараа хийх үнэгүй дасгалын сайт (оноо шууд), сонсголын видео ба хариулт, тайлбарын видео (20 хэлний хадмал)."
+    },
+    "topik1": {
+     "name": "TOPIK I туршилтын шалгалт",
+     "desc": "TOPIK I-тэй ижил хэлбэрийн туршилтын шалгалт (сонсгол 30, унших 40; 200 оноо; 1–2-р түвшин). Асуултын товхимол, хариултын хуудас (PDF) солонгос болон 20 хэлээр, утсаараа хийх үнэгүй дасгалын сайт (оноо, түвшин шууд), бүтэн шалгалтын бичлэг ба тайлбарын бичлэгүүд (20 хэлний хадмал)."
     },
     "topik2": {
      "name": "TOPIK II туршилтын шалгалт",
@@ -1792,6 +1840,10 @@
      "name": "EPS-TOPIK 模擬試験",
      "desc": "EPS-TOPIK（雇用許可制韓国語能力試験）と同じ形式の模擬試験。韓国語版と20言語版の問題冊子（PDF）、スマホで解ける無料練習サイト（すぐ採点）、聞き取り動画と正解・解説動画（20言語字幕）があります。"
     },
+    "topik1": {
+     "name": "TOPIK I 模擬試験",
+     "desc": "TOPIK Iと同じ形式の模擬試験（聞き取り30・読解40、200点、1〜2級）。韓国語版と20言語版の問題冊子・解答用紙（PDF）、スマホで解ける無料練習サイト（点数と級がすぐ分かる）、通し受験動画と聞き取り・読解の解説動画（20言語字幕）があります。"
+    },
     "topik2": {
      "name": "TOPIK II 模擬試験",
      "desc": "TOPIK IIと同じ形式の模擬試験（聞き取り50・作文4・読解50、300点、3〜6級）。韓国語版と20言語版の問題冊子・解答用紙（PDF）、スマホで解ける無料練習サイト（点数と級がすぐ分かる）、聞き取り動画と聞き取り・作文・読解の解説動画（20言語字幕）があります。"
@@ -1936,6 +1988,10 @@
     "eps": {
      "name": "EPS-TOPIK 模拟考试",
      "desc": "与EPS-TOPIK（雇佣许可制韩国语能力考试）形式相同的模拟考试。韩语版和20种语言版试题册（PDF）、用手机做题的免费练习网站（立即评分）、听力视频和答案解析视频（20种语言字幕）。"
+    },
+    "topik1": {
+     "name": "TOPIK I 模拟考试",
+     "desc": "与TOPIK I形式相同的模拟考试（听力30、阅读40，200分，1–2级）。韩语版和20种语言版试题册与答题卡（PDF）、用手机做题的免费练习网站（立即知道分数和级别）、完整考试视频和听力、阅读解析视频（20种语言字幕）。"
     },
     "topik2": {
      "name": "TOPIK II 模拟考试",
@@ -2082,6 +2138,10 @@
      "name": "ข้อสอบจำลอง EPS-TOPIK",
      "desc": "ข้อสอบจำลองรูปแบบเดียวกับ EPS-TOPIK สมุดข้อสอบ (PDF) ภาษาเกาหลีและ 20 ภาษา เว็บฝึกฟรีทำบนมือถือได้ (รู้คะแนนทันที) วิดีโอการฟังและวิดีโอเฉลยพร้อมคำอธิบาย (ซับ 20 ภาษา)"
     },
+    "topik1": {
+     "name": "ข้อสอบจำลอง TOPIK I",
+     "desc": "ข้อสอบจำลองรูปแบบเดียวกับ TOPIK I (ฟัง 30 อ่าน 40 คะแนน 200 ระดับ 1–2) สมุดข้อสอบและกระดาษคำตอบ (PDF) ภาษาเกาหลีและ 20 ภาษา เว็บฝึกฟรีทำบนมือถือได้ (รู้คะแนนและระดับทันที) วิดีโอสอบเต็มชุดและวิดีโอเฉลย (คำบรรยาย 20 ภาษา)"
+    },
     "topik2": {
      "name": "ข้อสอบจำลอง TOPIK II",
      "desc": "ข้อสอบจำลองรูปแบบเดียวกับ TOPIK II (ฟัง 50 เขียน 4 อ่าน 50 คะแนน 300 ระดับ 3–6) สมุดข้อสอบและกระดาษคำตอบ (PDF) ภาษาเกาหลีและ 20 ภาษา เว็บฝึกฟรีทำบนมือถือได้ (รู้คะแนนและระดับทันที) วิดีโอการฟังและวิดีโออธิบาย (คำบรรยาย 20 ภาษา)"
@@ -2226,6 +2286,10 @@
     "eps": {
      "name": "ប្រឡងសាកល្បង EPS-TOPIK",
      "desc": "ប្រឡងសាកល្បងទម្រង់ដូច EPS-TOPIK។ សៀវភៅសំណួរ (PDF) ជាភាសាកូរ៉េ និង ២០ ភាសា គេហទំព័រហាត់ឥតគិតថ្លៃលើទូរស័ព្ទ (ដឹងពិន្ទុភ្លាម) វីដេអូស្ដាប់ និងវីដេអូចម្លើយ និងការពន្យល់ (អក្សររត់ ២០ ភាសា)។"
+    },
+    "topik1": {
+     "name": "ប្រឡងសាកល្បង TOPIK I",
+     "desc": "ប្រឡងសាកល្បងទម្រង់ដូច TOPIK I (ស្តាប់ ៣០ អាន ៤០ ពិន្ទុ ២០០ កម្រិត ១–២)។ សៀវភៅសំណួរ និងសន្លឹកចម្លើយ (PDF) ជាភាសាកូរ៉េ និង ២០ ភាសា គេហទំព័រហាត់ឥតគិតថ្លៃលើទូរស័ព្ទ (ដឹងពិន្ទុ និងកម្រិតភ្លាមៗ) វីដេអូប្រឡងពេញ និងវីដេអូពន្យល់ (អក្សររត់ ២០ ភាសា)។"
     },
     "topik2": {
      "name": "ប្រឡងសាកល្បង TOPIK II",
@@ -2372,6 +2436,10 @@
      "name": "EPS-TOPIK စမ်းသပ်စာမေးပွဲ",
      "desc": "EPS-TOPIK နှင့် ပုံစံတူ စမ်းသပ်စာမေးပွဲများ။ ကိုရီးယားနှင့် ဘာသာစကား ၂၀ ဖြင့် မေးခွန်းစာအုပ် (PDF)၊ ဖုန်းဖြင့် ဖြေနိုင်သော အခမဲ့ လေ့ကျင့်ရေးဆိုက် (ချက်ချင်း အမှတ်ရ)၊ နားထောင်ခြင်း ဗီဒီယိုနှင့် အဖြေ၊ ရှင်းလင်းချက် ဗီဒီယို (ဘာသာစကား ၂၀ စာတန်းထိုး)။"
     },
+    "topik1": {
+     "name": "TOPIK I စမ်းသပ်စာမေးပွဲ",
+     "desc": "TOPIK I နှင့် ပုံစံတူ စမ်းသပ်စာမေးပွဲများ (နားထောင် ၃၀၊ ဖတ် ၄၀၊ အမှတ် ၂၀၀၊ အဆင့် ၁–၂)။ ကိုရီးယားနှင့် ဘာသာစကား ၂၀ ဖြင့် မေးခွန်းစာအုပ်နှင့် အဖြေလွှာ (PDF)၊ ဖုန်းဖြင့် ဖြေနိုင်သော အခမဲ့ လေ့ကျင့်ရေးဆိုက် (အမှတ်နှင့် အဆင့် ချက်ချင်းသိ)၊ စာမေးပွဲအပြည့် ဗီဒီယိုနှင့် ရှင်းလင်းချက် ဗီဒီယိုများ (စာတန်းထိုး ဘာသာ ၂၀)။"
+    },
     "topik2": {
      "name": "TOPIK II စမ်းသပ်စာမေးပွဲ",
      "desc": "TOPIK II နှင့် ပုံစံတူ စမ်းသပ်စာမေးပွဲများ (နားထောင် ၅၀၊ ရေး ၄၊ ဖတ် ၅၀၊ အမှတ် ၃၀၀၊ အဆင့် ၃–၆)။ ကိုရီးယားနှင့် ဘာသာစကား ၂၀ ဖြင့် မေးခွန်းစာအုပ်နှင့် အဖြေလွှာ (PDF)၊ ဖုန်းဖြင့် ဖြေနိုင်သော အခမဲ့ လေ့ကျင့်ရေးဆိုက် (အမှတ်နှင့် အဆင့် ချက်ချင်းသိ)၊ နားထောင်ဗီဒီယိုနှင့် ရှင်းလင်းချက် ဗီဒီယိုများ (စာတန်းထိုး ဘာသာ ၂၀)။"
@@ -2516,6 +2584,10 @@
     "eps": {
      "name": "EPS-TOPIK नमुना परीक्षा",
      "desc": "EPS-TOPIK जस्तै ढाँचाको नमुना परीक्षा। कोरियाली र २० भाषामा प्रश्नपत्र (PDF), मोबाइलमा गर्न मिल्ने निःशुल्क अभ्यास साइट (तुरुन्त अंक), सुन्ने भिडियो र उत्तर तथा व्याख्या भिडियो (२० भाषामा सबटाइटल)।"
+    },
+    "topik1": {
+     "name": "TOPIK I नमुना परीक्षा",
+     "desc": "TOPIK I जस्तै ढाँचाको नमुना परीक्षा (सुनाइ ३०, पढाइ ४०; २०० अंक; तह १–२)। कोरियाली र २० भाषामा प्रश्नपत्र र उत्तरपत्र (PDF), मोबाइलमा गर्न मिल्ने निःशुल्क अभ्यास साइट (तुरुन्तै अंक र तह), पूरा परीक्षा भिडियो र व्याख्या भिडियोहरू (२० भाषाको सबटाइटल)।"
     },
     "topik2": {
      "name": "TOPIK II नमुना परीक्षा",
@@ -2662,6 +2734,10 @@
      "name": "EPS-TOPIK মডেল টেস্ট",
      "desc": "EPS-TOPIK-এর মতো একই ধরনের মডেল টেস্ট। কোরিয়ান ও ২০টি ভাষায় প্রশ্নপত্র (PDF), মোবাইলে দেওয়ার মতো বিনামূল্যে অনুশীলন সাইট (সঙ্গে সঙ্গে নম্বর), শোনার ভিডিও এবং উত্তর ও ব্যাখ্যার ভিডিও (২০ ভাষায় সাবটাইটেল)।"
     },
+    "topik1": {
+     "name": "TOPIK I মডেল টেস্ট",
+     "desc": "TOPIK I-এর মতো একই ধরনের মডেল টেস্ট (শোনা ৩০, পড়া ৪০; ২০০ নম্বর; লেভেল ১–২)। কোরিয়ান ও ২০টি ভাষায় প্রশ্নপত্র ও উত্তরপত্র (PDF), মোবাইলে দেওয়ার মতো বিনামূল্যে অনুশীলন সাইট (সঙ্গে সঙ্গে নম্বর ও লেভেল), পূর্ণ পরীক্ষার ভিডিও ও ব্যাখ্যার ভিডিও (২০টি ভাষায় সাবটাইটেল)।"
+    },
     "topik2": {
      "name": "TOPIK II মডেল টেস্ট",
      "desc": "TOPIK II-এর মতো একই ধরনের মডেল টেস্ট (শোনা ৫০, লেখা ৪, পড়া ৫০; ৩০০ নম্বর; লেভেল ৩–৬)। কোরিয়ান ও ২০টি ভাষায় প্রশ্নপত্র ও উত্তরপত্র (PDF), মোবাইলে দেওয়ার মতো বিনামূল্যে অনুশীলন সাইট (সঙ্গে সঙ্গে নম্বর ও লেভেল), শোনার ভিডিও ও ব্যাখ্যার ভিডিও (২০টি ভাষায় সাবটাইটেল)।"
@@ -2806,6 +2882,10 @@
     "eps": {
      "name": "EPS-TOPIK ආදර්ශ විභාග",
      "desc": "EPS-TOPIK ආකෘතියටම සකස් කළ ආදර්ශ විභාග. කොරියානු සහ භාෂා 20කින් ප්‍රශ්න පත්‍ර (PDF), දුරකථනයෙන් කළ හැකි නොමිලේ පුහුණු අඩවිය (ලකුණු වහාම), සවන්දීමේ වීඩියෝව සහ පිළිතුරු හා පැහැදිලි කිරීම් වීඩියෝව (භාෂා 20 උපසිරැසි)."
+    },
+    "topik1": {
+     "name": "TOPIK I ආදර්ශ විභාග",
+     "desc": "TOPIK I ආකෘතියටම සකස් කළ ආදර්ශ විභාග (සවන්දීම 30, කියවීම 40; ලකුණු 200; මට්ටම 1–2). කොරියානු සහ භාෂා 20කින් ප්‍රශ්න පත්‍ර හා පිළිතුරු පත්‍ර (PDF), දුරකථනයෙන් කළ හැකි නොමිලේ පුහුණු වෙබ් අඩවිය (ලකුණු හා මට්ටම වහාම), සම්පූර්ණ විභාග වීඩියෝව සහ පැහැදිලි කිරීමේ වීඩියෝ (භාෂා 20ක උපසිරැසි)."
     },
     "topik2": {
      "name": "TOPIK II ආදර්ශ විභාග",
@@ -2952,6 +3032,10 @@
      "name": "اختبارات EPS-TOPIK التجريبية",
      "desc": "اختبارات تجريبية بنفس شكل EPS-TOPIK. كتيبات أسئلة (PDF) بالكورية وبـ20 لغة، وموقع تدريب مجاني على الهاتف (نتيجة فورية)، وفيديو الاستماع وفيديو الإجابات والشرح (ترجمة بـ20 لغة)."
     },
+    "topik1": {
+     "name": "اختبارات TOPIK I التجريبية",
+     "desc": "اختبارات تجريبية بنفس شكل TOPIK I (استماع 30، قراءة 40؛ 200 درجة؛ المستويان 1–2). كتيبات أسئلة وأوراق إجابة (PDF) بالكورية وبـ20 لغة، وموقع تدريب مجاني على الهاتف (الدرجة والمستوى فورًا)، وفيديو الاختبار كاملًا وفيديوهات الشرح (ترجمة بـ20 لغة)."
+    },
     "topik2": {
      "name": "اختبارات TOPIK II التجريبية",
      "desc": "اختبارات تجريبية بنفس شكل TOPIK II (استماع 50، كتابة 4، قراءة 50؛ 300 درجة؛ المستويات 3–6). كتيبات أسئلة وأوراق إجابة (PDF) بالكورية وبـ20 لغة، وموقع تدريب مجاني على الهاتف (الدرجة والمستوى فورًا)، وفيديو الاستماع وفيديوهات الشرح (ترجمة بـ20 لغة)."
@@ -3096,6 +3180,10 @@
     "eps": {
      "name": "EPS-TOPIK ماڈل ٹیسٹ",
      "desc": "EPS-TOPIK جیسے ہی فارمیٹ کے ماڈل ٹیسٹ۔ کوریائی اور 20 زبانوں میں سوالیہ کتابچے (PDF)، فون پر حل کرنے کے لیے مفت پریکٹس سائٹ (فوراً نمبر)، سننے کی ویڈیو اور جوابات و وضاحت کی ویڈیو (20 زبانوں میں سب ٹائٹل)۔"
+    },
+    "topik1": {
+     "name": "TOPIK I ماڈل ٹیسٹ",
+     "desc": "TOPIK I جیسے ہی فارمیٹ کے ماڈل ٹیسٹ (سننا 30، پڑھنا 40؛ 200 نمبر؛ لیول 1–2)۔ کوریائی اور 20 زبانوں میں سوالیہ کتابچے اور جوابی شیٹس (PDF)، فون پر حل کرنے کے لیے مفت پریکٹس سائٹ (فوراً نمبر اور لیول)، مکمل امتحان کی ویڈیو اور وضاحتی ویڈیوز (20 زبانوں میں سب ٹائٹل)۔"
     },
     "topik2": {
      "name": "TOPIK II ماڈل ٹیسٹ",
@@ -5143,6 +5231,153 @@
    ]
   },
   {
+   "id": "epic21-topik1-mock01",
+   "group": "topik1",
+   "level": "초급",
+   "slug": "topik1-mock1",
+   "ko": "TOPIK I 실전 모의고사 · 1회",
+   "en": "TOPIK I Mock Test 1",
+   "vol": 1,
+   "ko_sub": "1회 · 듣기 30·읽기 40 · 200점 · 연습 사이트 바로 채점 · ▶ 해설 영상 2편(20개 언어 자막)",
+   "en_sub": "Test 1 · listening 30, reading 40 · practice site + explanation videos",
+   "tr": {
+    "ne": "१ औं परीक्षा · सुनाइ ३०, पढाइ ४० · ▶ व्याख्या भिडियो",
+    "ru": "Тест 1 · аудирование 30, чтение 40 · ▶ видеоразбор",
+    "mn": "1-р шалгалт · сонсгол 30, унших 40 · ▶ тайлбар бичлэг",
+    "my": "စာမေးပွဲ 1 · နားထောင် ၃၀၊ ဖတ် ၄၀ · ▶ ရှင်းလင်းချက် ဗီဒီယို",
+    "vi": "Đề số 1 · nghe 30, đọc 40 · ▶ video giải đề",
+    "bn": "টেস্ট 1 · শোনা ৩০, পড়া ৪০ · ▶ ব্যাখ্যা ভিডিও",
+    "es": "Simulacro 1 · audición 30, lectura 40 · ▶ videos de explicación",
+    "si": "විභාගය 1 · සවන්දීම 30, කියවීම 40 · ▶ පැහැදිලි කිරීමේ වීඩියෝ",
+    "ar": "الاختبار 1 · استماع 30، قراءة 40 · ▶ فيديوهات الشرح",
+    "ur": "ٹیسٹ 1 · سننا 30، پڑھنا 40 · ▶ وضاحتی ویڈیوز",
+    "uz": "1-sinov · tinglash 30, o‘qish 40 · ▶ izoh videolari",
+    "id": "Tryout 1 · menyimak 30, membaca 40 · ▶ video pembahasan",
+    "ja": "第1回 · 聞き取り30・読解40 · ▶ 解説動画",
+    "zh-Hans": "第1套 · 听力30、阅读40 · ▶ 解析视频",
+    "km": "ប្រឡងទី 1 · ស្តាប់ ៣០ អាន ៤០ · ▶ វីដេអូពន្យល់",
+    "tl": "Test 1 · pakikinig 30, pagbasa 40 · ▶ mga video ng paliwanag",
+    "th": "ชุดที่ 1 · ฟัง 30 อ่าน 40 · ▶ วิดีโอเฉลย",
+    "pt": "Simulado 1 · audição 30, leitura 40 · ▶ vídeos de explicação",
+    "fr": "Examen 1 · écoute 30, lecture 40 · ▶ vidéos de corrigé"
+   },
+   "video": "TUxJRdolJMg",
+   "flow": [
+    {
+     "kind": "video",
+     "ref": "TUxJRdolJMg",
+     "icon": "🎧📖",
+     "ko": "실전 영상 (듣기+읽기)",
+     "tr": {
+      "en": "Full test video (listening + reading)",
+      "ne": "पूरा परीक्षा भिडियो (सुनाइ + पढाइ)",
+      "ru": "Видео полного теста (аудирование + чтение)",
+      "mn": "Бүтэн шалгалтын бичлэг (сонсгол + унших)",
+      "my": "စာမေးပွဲအပြည့် ဗီဒီယို (နားထောင် + ဖတ်)",
+      "vi": "Video thi đầy đủ (nghe + đọc)",
+      "bn": "পূর্ণ পরীক্ষার ভিডিও (শোনা + পড়া)",
+      "es": "Video del examen completo (audición + lectura)",
+      "si": "සම්පූර්ණ විභාග වීඩියෝව (සවන්දීම + කියවීම)",
+      "ar": "فيديو الاختبار كاملًا (استماع + قراءة)",
+      "ur": "مکمل امتحان کی ویڈیو (سننا + پڑھنا)",
+      "uz": "To‘liq test videosi (tinglash + o‘qish)",
+      "id": "Video ujian lengkap (menyimak + membaca)",
+      "ja": "通し受験動画（聞き取り＋読解）",
+      "zh-Hans": "完整考试视频（听力＋阅读）",
+      "km": "វីដេអូប្រឡងពេញ (ស្តាប់ + អាន)",
+      "tl": "Video ng buong test (pakikinig + pagbasa)",
+      "th": "วิดีโอสอบเต็มชุด (ฟัง + อ่าน)",
+      "pt": "Vídeo da prova completa (audição + leitura)",
+      "fr": "Vidéo de l'examen complet (écoute + lecture)"
+     }
+    },
+    {
+     "kind": "site",
+     "ref": "https://epic21korean.github.io/epic21/topik1/set01.html",
+     "icon": "📱✅",
+     "ko": "휴대폰으로 풀기 · 바로 점수",
+     "tr": {
+      "en": "Take it on your phone · instant score",
+      "ne": "मोबाइलमा हल गर्नुहोस् · तुरुन्त अंक",
+      "ru": "Решить на телефоне · сразу балл",
+      "mn": "Утсаараа бодох · шууд оноо",
+      "my": "ဖုန်းဖြင့် ဖြေ · ချက်ချင်း အမှတ်",
+      "vi": "Làm bài trên điện thoại · biết điểm ngay",
+      "bn": "মোবাইলে সমাধান · সঙ্গে সঙ্গে নম্বর",
+      "es": "Hazlo en el móvil · nota al instante",
+      "si": "දුරකථනයෙන් විසඳන්න · වහාම ලකුණු",
+      "ar": "حلّ على الهاتف · الدرجة فورًا",
+      "ur": "فون پر حل کریں · فوراً نمبر",
+      "uz": "Telefonda yeching · darhol ball",
+      "id": "Kerjakan di HP · nilai langsung",
+      "ja": "スマホで解く · すぐ点数",
+      "zh-Hans": "手机作答 · 立即出分",
+      "km": "ធ្វើលើទូរស័ព្ទ · ពិន្ទុភ្លាមៗ",
+      "tl": "Sagutan sa cellphone · iskor agad",
+      "th": "ทำบนมือถือ · รู้คะแนนทันที",
+      "pt": "Faça no celular · nota na hora",
+      "fr": "Sur votre téléphone · note immédiate"
+     }
+    },
+    {
+     "kind": "video",
+     "ref": "uSZIGGOCWV0",
+     "icon": "🎧",
+     "ko": "듣기 해설",
+     "tr": {
+      "en": "Listening explanations",
+      "ne": "सुनाइ व्याख्या",
+      "ru": "Разбор аудирования",
+      "mn": "Сонсголын тайлбар",
+      "my": "နားထောင်ခြင်း ရှင်းလင်းချက်",
+      "vi": "Giải đề Nghe",
+      "bn": "শোনার ব্যাখ্যা",
+      "es": "Explicación de audición",
+      "si": "සවන්දීම පැහැදිලි කිරීම",
+      "ar": "شرح الاستماع",
+      "ur": "سننے کی وضاحت",
+      "uz": "Tinglash izohi",
+      "id": "Pembahasan menyimak",
+      "ja": "聞き取り解説",
+      "zh-Hans": "听力解析",
+      "km": "ពន្យល់ការស្តាប់",
+      "tl": "Paliwanag sa pakikinig",
+      "th": "เฉลยการฟัง",
+      "pt": "Explicação de audição",
+      "fr": "Corrigé de l'écoute"
+     }
+    },
+    {
+     "kind": "video",
+     "ref": "h8CkLDEDMGw",
+     "icon": "📖",
+     "ko": "읽기 해설",
+     "tr": {
+      "en": "Reading explanations",
+      "ne": "पढाइ व्याख्या",
+      "ru": "Разбор чтения",
+      "mn": "Уншлагын тайлбар",
+      "my": "ဖတ်ခြင်း ရှင်းလင်းချက်",
+      "vi": "Giải đề Đọc",
+      "bn": "পড়ার ব্যাখ্যা",
+      "es": "Explicación de lectura",
+      "si": "කියවීම පැහැදිලි කිරීම",
+      "ar": "شرح القراءة",
+      "ur": "پڑھنے کی وضاحت",
+      "uz": "O‘qish izohi",
+      "id": "Pembahasan membaca",
+      "ja": "読解解説",
+      "zh-Hans": "阅读解析",
+      "km": "ពន្យល់ការអាន",
+      "tl": "Paliwanag sa pagbasa",
+      "th": "เฉลยการอ่าน",
+      "pt": "Explicação de leitura",
+      "fr": "Corrigé de la lecture"
+     }
+    }
+   ]
+  },
+  {
    "id": "epic21-topik2-mock01",
    "group": "topik2",
    "level": "중급",
@@ -7055,6 +7290,29 @@
    "EPIC21_TOPIK2_MockTest_02_Urdu_Free.pdf",
    "EPIC21_TOPIK2_MockTest_02_Uzbek_Free.pdf",
    "EPIC21_TOPIK2_MockTest_02_Vietnamese_Free.pdf"
+  ],
+  "epic21-topik1-mock01": [
+   "EPIC21_TOPIK1_MockTest_01_Arabic_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Bengali_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Burmese_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Chinese-Simplified_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_English_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_French_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Indonesian_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Japanese_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Khmer_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Korean_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Mongolian_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Nepali_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Portuguese_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Russian_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Sinhala_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Spanish_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Tagalog_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Thai_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Urdu_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Uzbek_Free.pdf",
+   "EPIC21_TOPIK1_MockTest_01_Vietnamese_Free.pdf"
   ]
  },
  "sizes": {
@@ -8003,6 +8261,29 @@
    "EPIC21_TOPIK2_MockTest_02_Urdu_Free.pdf": 4538455,
    "EPIC21_TOPIK2_MockTest_02_Uzbek_Free.pdf": 4447846,
    "EPIC21_TOPIK2_MockTest_02_Vietnamese_Free.pdf": 4655680
+  },
+  "epic21-topik1-mock01": {
+   "EPIC21_TOPIK1_MockTest_01_Arabic_Free.pdf": 3667026,
+   "EPIC21_TOPIK1_MockTest_01_Bengali_Free.pdf": 3655611,
+   "EPIC21_TOPIK1_MockTest_01_Burmese_Free.pdf": 3651823,
+   "EPIC21_TOPIK1_MockTest_01_Chinese-Simplified_Free.pdf": 3756255,
+   "EPIC21_TOPIK1_MockTest_01_English_Free.pdf": 3572549,
+   "EPIC21_TOPIK1_MockTest_01_French_Free.pdf": 3575065,
+   "EPIC21_TOPIK1_MockTest_01_Indonesian_Free.pdf": 3572291,
+   "EPIC21_TOPIK1_MockTest_01_Japanese_Free.pdf": 3741677,
+   "EPIC21_TOPIK1_MockTest_01_Khmer_Free.pdf": 3607870,
+   "EPIC21_TOPIK1_MockTest_01_Korean_Free.pdf": 3569163,
+   "EPIC21_TOPIK1_MockTest_01_Mongolian_Free.pdf": 3594535,
+   "EPIC21_TOPIK1_MockTest_01_Nepali_Free.pdf": 3665969,
+   "EPIC21_TOPIK1_MockTest_01_Portuguese_Free.pdf": 3575396,
+   "EPIC21_TOPIK1_MockTest_01_Russian_Free.pdf": 3574900,
+   "EPIC21_TOPIK1_MockTest_01_Sinhala_Free.pdf": 3629814,
+   "EPIC21_TOPIK1_MockTest_01_Spanish_Free.pdf": 3577581,
+   "EPIC21_TOPIK1_MockTest_01_Tagalog_Free.pdf": 3572265,
+   "EPIC21_TOPIK1_MockTest_01_Thai_Free.pdf": 3591053,
+   "EPIC21_TOPIK1_MockTest_01_Urdu_Free.pdf": 3666047,
+   "EPIC21_TOPIK1_MockTest_01_Uzbek_Free.pdf": 3575933,
+   "EPIC21_TOPIK1_MockTest_01_Vietnamese_Free.pdf": 3783973
   }
  },
  "goatcounter": "epic21korean",
@@ -8053,7 +8334,8 @@
   "epic21-eps-mock04": "2026-11-24",
   "epic21-eps-mock05": "2026-11-24",
   "epic21-topik2-mock01": "2026-11-30",
-  "epic21-topik2-mock02": "2026-12-08"
+  "epic21-topik2-mock02": "2026-12-08",
+  "epic21-topik1-mock01": "2026-12-14"
  },
  "intro": [],
  "video_meta": {
