@@ -1,0 +1,7 @@
+{
+ "note": "300일 TOPIK 4급 완성 — 교재 QR·영상 설명·고정 댓글의 날짜별 고정 주소(d001 = 1일). 영상이 올라가면 video·shorts에 ID만 넣고 python3 make_go.py",
+ "soon": {"ko": "이 날의 영상을 곧 공개합니다.", "en": "The video for this day is coming soon."},
+ "links": {
+  "d001": {"title": "300일 TOPIK 4급 완성 · 1일 안녕하세요", "video": null, "shorts": []}
+ }
+}
