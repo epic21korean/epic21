@@ -1,0 +1,29 @@
+{
+ "note": "사회통합프로그램(KIIP) 100일 완성 — 영상 설명·고정 댓글·교재 QR의 날짜별 고정 주소(d001 = 1일). 영상이 올라가면 video·shorts에 ID와 from(공개 시각)을 넣고 python3 make_go.py",
+ "soon": {
+  "ko": "이 날의 영상을 곧 공개합니다.",
+  "en": "The video for this day is coming soon."
+ },
+ "links": {
+  "d001": {
+   "title": "사회통합프로그램 100일 완성 · 1일 1단계 1과 안녕하세요?",
+   "video": null,
+   "shorts": []
+  },
+  "d023": {
+   "title": "사회통합프로그램 100일 완성 · 23일 2단계 1과 제 고향은 경치가 아름다운 곳이에요",
+   "video": null,
+   "shorts": []
+  },
+  "d045": {
+   "title": "사회통합프로그램 100일 완성 · 45일 3단계 1과 대인 관계",
+   "video": null,
+   "shorts": []
+  },
+  "d065": {
+   "title": "사회통합프로그램 100일 완성 · 65일 4단계 1과 한국 생활 적응",
+   "video": null,
+   "shorts": []
+  }
+ }
+}
