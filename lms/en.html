@@ -1,0 +1,445 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>EPIC21 Korean LMS | EPIC21</title><meta name="description" content="Your agency's own online Korean learning management system">
+<meta property="og:title" content="EPIC21 Korean LMS | EPIC21"><meta property="og:description" content="Your agency's own online Korean learning management system">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>:root{--fb:'Pretendard Variable',Pretendard,'Manrope',system-ui,sans-serif;--fh:'Manrope','Pretendard Variable',Pretendard,sans-serif}
+:root{--bg:#060914;--bg2:#0B1024;--ink:#EEF1FA;--mute:#A8B1CC;--dim:#6F7899;--gold:#F6B968;--ora:#FF8A3D;--vio:#7B6CFF;--teal:#2DD4BF;--line:rgba(255,255,255,.10);--glass:rgba(255,255,255,.045)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--fb);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+nav.top{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(6,9,20,.62);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:10px}
+.logo{font-family:var(--fh);font-weight:800;letter-spacing:.5px;font-size:18px;text-decoration:none}
+.logo b{background:linear-gradient(90deg,var(--gold),var(--ora));-webkit-background-clip:text;background-clip:text;color:transparent}
+.langs{display:flex;gap:6px;flex-wrap:wrap}
+.langs a{font-size:12.5px;text-decoration:none;color:var(--mute);padding:5px 10px;border:1px solid var(--line);border-radius:999px}
+.langs a.on{color:#0B1024;background:var(--ink);border-color:var(--ink);font-weight:700}
+/* aurora */
+.aurora{position:relative;isolation:isolate;overflow:hidden}
+.aurora:before{content:"";position:absolute;inset:-30%;z-index:-2;background:
+ radial-gradient(38% 42% at 18% 28%,rgba(123,108,255,.55),transparent 70%),
+ radial-gradient(34% 38% at 82% 22%,rgba(45,212,191,.32),transparent 70%),
+ radial-gradient(40% 44% at 62% 86%,rgba(255,138,61,.38),transparent 70%);
+ filter:blur(30px);animation:drift 22s ease-in-out infinite alternate}
+.aurora:after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(70% 60% at 50% 40%,#000 30%,transparent 80%);mask-image:radial-gradient(70% 60% at 50% 40%,#000 30%,transparent 80%)}
+@keyframes drift{from{transform:translate3d(-3%,-2%,0) rotate(0deg)}to{transform:translate3d(3%,3%,0) rotate(8deg)}}
+.hero{padding:88px 0 72px}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.4px;color:var(--gold);padding:7px 14px;border-radius:999px;border:1px solid rgba(246,185,104,.35);background:rgba(246,185,104,.08)}
+.kick i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+h1{font-family:var(--fh);font-weight:800;font-size:clamp(38px,7vw,76px);line-height:1.05;letter-spacing:-1.5px;margin:22px 0 18px}
+h1 em,h2 em{font-style:normal;background:linear-gradient(100deg,#fff 10%,var(--gold) 55%,var(--ora));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:clamp(17px,2.2vw,21px);color:var(--mute);max-width:720px}
+.watermark{position:absolute;right:-2%;bottom:-6%;font-family:var(--fh);font-weight:800;font-size:clamp(120px,24vw,300px);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.08);z-index:-1;letter-spacing:-6px;user-select:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px}
+.stat{padding:20px 18px;border-radius:18px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.stat b{display:block;font-family:var(--fh);font-size:clamp(26px,3.4vw,38px);font-weight:800;letter-spacing:-1px;background:linear-gradient(90deg,#fff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:13.5px;color:var(--mute)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;padding:14px 22px;border-radius:14px;border:1px solid var(--line);background:var(--glass)}
+.btn.pri{background:linear-gradient(100deg,var(--gold),var(--ora));color:#1A1206;border:none;box-shadow:0 10px 30px -10px rgba(255,138,61,.7)}
+section.blk{padding:84px 0;position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+h2{font-family:var(--fh);font-weight:800;font-size:clamp(28px,4.4vw,46px);line-height:1.15;letter-spacing:-.8px;margin-bottom:14px}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--mute);max-width:760px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:38px}
+.card{position:relative;padding:28px;border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);overflow:hidden}
+.card .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.tag{font-size:12.5px;font-weight:700;color:var(--mute);letter-spacing:.5px;display:flex;align-items:center;gap:8px}
+.ic{width:22px;height:22px;color:var(--gold)}
+.big{font-family:var(--fh);font-weight:800;font-size:clamp(34px,4.6vw,48px);letter-spacing:-1.5px;line-height:1;background:linear-gradient(100deg,#fff,var(--gold) 70%);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:14px}
+.card h3{font-size:19px;font-weight:700;margin-bottom:8px;line-height:1.35}
+.card p{color:var(--mute);font-size:15.5px}
+.card:after{content:"";position:absolute;right:-60px;top:-60px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(246,185,104,.18),transparent 70%)}
+.chart{margin-top:16px;padding:28px;border-radius:22px;border:1px solid var(--line);background:var(--glass)}
+.chart h3{font-size:15px;color:var(--mute);font-weight:600;margin-bottom:22px}
+.bars{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;align-items:end;height:220px}
+.bar{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bar .v{font-family:var(--fh);font-weight:800;font-size:18px;margin-bottom:8px}
+.bar .col{width:100%;max-width:84px;border-radius:12px 12px 4px 4px;background:linear-gradient(180deg,var(--gold),rgba(255,138,61,.25));box-shadow:0 0 30px -8px rgba(246,185,104,.6);transform-origin:bottom;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) both}
+.bar:nth-child(1) .col{background:linear-gradient(180deg,#8A93B5,rgba(138,147,181,.2));box-shadow:none}
+.bar .y{font-size:13px;color:var(--dim);margin-top:10px}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.concl{margin-top:16px;padding:26px 28px;border-radius:22px;position:relative;background:linear-gradient(#0B1024,#0B1024) padding-box,linear-gradient(100deg,var(--vio),var(--teal),var(--gold)) border-box;border:1.5px solid transparent;font-size:clamp(18px,2.4vw,24px);font-weight:700;line-height:1.45}
+.concl small{display:block;font-size:13px;color:var(--dim);font-weight:400;margin-top:12px;line-height:1.6}
+.bridge{text-align:center;padding:70px 0 10px}
+.bridge p{font-family:var(--fh);font-weight:800;font-size:clamp(26px,4vw,40px);letter-spacing:-.6px}
+.bridge .arrow{display:block;margin:18px auto 0;width:2px;height:70px;background:linear-gradient(var(--gold),transparent)}
+.feat{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:34px}
+.f{padding:22px 18px;border-radius:18px;background:var(--glass);border:1px solid var(--line)}
+.f .ic{width:30px;height:30px;margin-bottom:14px}
+.f p{font-size:14.5px;color:var(--ink);line-height:1.5}
+.price{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin-top:34px}
+.items{padding:26px;border-radius:22px;background:var(--glass);border:1px solid var(--line)}
+.it{padding:12px 0;border-bottom:1px solid var(--line)}
+.it:last-child{border-bottom:none}
+.it .row{display:flex;justify-content:space-between;gap:14px;font-size:14.5px}
+.it .row b{white-space:nowrap;font-weight:700}
+.it .row small{color:var(--dim);font-weight:400}
+.it .track{height:5px;border-radius:9px;background:rgba(255,255,255,.06);margin-top:9px;overflow:hidden}
+.it .track i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--vio),var(--teal))}
+.zero{position:relative;padding:34px 28px;border-radius:22px;text-align:center;overflow:hidden;background:radial-gradient(80% 70% at 50% 0%,rgba(246,185,104,.22),transparent 70%),#0B1024;border:1px solid rgba(246,185,104,.35);display:flex;flex-direction:column;justify-content:center}
+.zero .was{font-size:18px;color:var(--dim);text-decoration:line-through}
+.zero .pct{display:inline-block;margin:16px auto;font-weight:800;font-size:15px;color:#1A1206;background:linear-gradient(100deg,var(--gold),var(--ora));padding:8px 16px;border-radius:999px}
+.zero .now{font-family:var(--fh);font-weight:800;font-size:clamp(64px,9vw,104px);line-height:1;letter-spacing:-3px;background:linear-gradient(180deg,#fff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 60px rgba(246,185,104,.25)}
+.zero small{display:block;margin-top:16px;color:var(--mute);font-size:13.5px}
+.models{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.m{position:relative;padding:26px 20px;border-radius:22px;background:var(--glass);border:1px solid var(--line);text-align:center}
+.m.best{background:linear-gradient(#0E1430,#0E1430) padding-box,linear-gradient(160deg,var(--gold),var(--ora),var(--vio)) border-box;border:1.5px solid transparent;box-shadow:0 20px 60px -24px rgba(246,185,104,.55)}
+.m .flag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12px;font-weight:800;color:#1A1206;background:linear-gradient(100deg,var(--gold),var(--ora));padding:5px 12px;border-radius:999px}
+.m .L{font-family:var(--fh);font-weight:800;font-size:28px;color:var(--mute)}
+.m .d{font-weight:700;margin:4px 0 12px}
+.m .fee{font-size:14px;color:var(--mute);min-height:40px}
+.m .fee small{display:block;color:var(--dim)}
+.donut{--p:50;width:120px;height:120px;border-radius:50%;margin:16px auto 12px;background:conic-gradient(var(--gold) calc(var(--p)*1%),rgba(255,255,255,.07) 0);display:grid;place-items:center;position:relative}
+.donut:before{content:"";position:absolute;inset:12px;border-radius:50%;background:#0B1024}
+.donut b{position:relative;font-family:var(--fh);font-weight:800;font-size:28px}
+.m .cap{font-size:12.5px;color:var(--mute);line-height:1.4}
+.notes{margin-top:18px;color:var(--dim);font-size:13.5px;line-height:1.7}
+.tiers{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 16px;margin-top:30px}
+.tier{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 18px;border-radius:14px;background:var(--glass);border:1px solid var(--line);font-size:15px}
+.tier b{font-family:var(--fh);font-weight:800;white-space:nowrap;text-align:right}
+.tier b small{display:block;font-family:var(--fb);font-weight:400;color:var(--dim);font-size:12px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+.duo .card p{font-size:16px}
+.cta{text-align:center;padding:90px 0}
+.cta h2{margin-bottom:12px}
+.cta .btns{justify-content:center}
+.kk{font-size:14px;color:var(--mute);margin-top:18px}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--dim);font-size:12.5px;line-height:1.7}
+.fade{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.d1{animation-delay:.08s}.d2{animation-delay:.16s}.d3{animation-delay:.24s}.d4{animation-delay:.32s}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.feat{grid-template-columns:repeat(2,1fr)}.models{grid-template-columns:repeat(2,1fr);row-gap:26px}.price{grid-template-columns:1fr}}
+@media (max-width:640px){.cards,.tiers,.duo{grid-template-columns:1fr}.hero{padding:60px 0 54px}section.blk{padding:62px 0}.bars{height:180px;gap:8px}}
+
+.hprice{margin-top:34px;display:flex;align-items:center;gap:28px;flex-wrap:wrap;padding:26px 30px;border-radius:26px;background:linear-gradient(#0B1024cc,#0B1024cc) padding-box,linear-gradient(110deg,var(--gold),var(--ora),var(--vio)) border-box;border:1.5px solid transparent;box-shadow:0 30px 80px -30px rgba(246,185,104,.45)}
+.hprice .lab{font-size:15px;font-weight:700;color:var(--mute);letter-spacing:.3px}
+.hprice .was{font-family:var(--fh);font-size:clamp(20px,2.6vw,28px);color:var(--dim);text-decoration:line-through;font-weight:700}
+.hprice .arr{font-size:30px;color:var(--gold)}
+.hprice .zero0{font-family:var(--fh);font-weight:800;font-size:clamp(88px,15vw,170px);line-height:.9;letter-spacing:-5px;background:linear-gradient(180deg,#fff 20%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 40px rgba(246,185,104,.35))}
+.hprice .pill{font-weight:800;font-size:15px;color:#1A1206;background:linear-gradient(100deg,var(--gold),var(--ora));padding:9px 18px;border-radius:999px}
+.m{text-align:left;display:flex;flex-direction:column}
+.m .L{font-size:24px}.m .nm{font-family:var(--fh);font-weight:800;font-size:21px;margin:2px 0 10px}
+.m .fl{font-size:12px;font-weight:700;color:var(--dim);letter-spacing:.3px}
+.m .fv{font-family:var(--fh);font-weight:800;font-size:20px;margin-bottom:4px}
+.m .fv small{display:block;font-family:var(--fb);font-weight:400;font-size:12px;color:var(--dim)}
+.m .dc{display:inline-block;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.08);color:var(--ink);margin:6px 0 2px}
+.m ul{list-style:none;margin:14px 0 0;padding:14px 0 0;border-top:1px solid var(--line);flex:1}
+.m li{font-size:13.5px;color:var(--mute);padding:4px 0 4px 20px;position:relative;line-height:1.45}
+.m li:before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+.m li:first-child.inh{color:var(--ink);font-weight:700}
+.m .donut{width:92px;height:92px;margin:16px 0 6px}.m .donut b{font-size:21px}.m .donut:before{inset:10px}
+.m.prem{background:linear-gradient(160deg,#2A1E08,#120D05 60%) padding-box,linear-gradient(160deg,#FFE2A8,var(--gold),var(--ora),#7A4A12) border-box;border:2px solid transparent;box-shadow:0 30px 90px -30px rgba(246,185,104,.75),inset 0 1px 0 rgba(255,255,255,.15)}
+.m.prem .L,.m.prem .nm{color:#FFE2A8}
+.m.prem li{color:#F1E3C6}.m.prem li:before{content:"★";color:var(--gold)}
+.m.prem .flag{background:linear-gradient(100deg,#FFE2A8,var(--gold));letter-spacing:1px}
+.m.best{border-color:transparent}
+.mcol{display:flex;flex-direction:column;gap:10px;min-width:0}.mcol .m{flex:1}
+.m .dc2{font-family:var(--fh);font-weight:800;font-size:24px;line-height:1.15;color:var(--gold);margin:6px 0 2px}
+.m.prem .dc2{color:#FFE2A8}
+.ms{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:18px;border:1px solid rgba(110,231,214,.35);background:rgba(110,231,214,.06)}
+.ms.prem{border-color:rgba(246,185,104,.6);background:rgba(246,185,104,.08)}
+.ms .donut{width:66px;height:66px;margin:0;flex:none}.ms .donut b{font-size:16px}.ms .donut:before{inset:8px}
+.ms .st{font-size:12px;color:var(--dim);line-height:1.35}.ms .sc{font-size:13px;color:var(--ink);line-height:1.4;font-weight:600}
+.incl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.inc{display:flex;gap:14px;align-items:flex-start;padding:20px;border-radius:18px;background:linear-gradient(180deg,rgba(45,212,191,.10),rgba(255,255,255,.02));border:1px solid rgba(45,212,191,.25)}
+.inc .ic{color:var(--teal);width:26px;height:26px;flex:none}
+.inc b{display:block;font-size:15.5px;margin-bottom:2px}.inc span{font-size:13.5px;color:var(--mute)}
+.perday{margin-top:16px;padding:22px 26px;border-radius:20px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:linear-gradient(100deg,rgba(123,108,255,.18),rgba(45,212,191,.12));border:1px solid var(--line)}
+.perday b{font-family:var(--fh);font-weight:800;font-size:clamp(30px,4vw,44px);background:linear-gradient(90deg,#fff,var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tier .ps{display:block;font-size:12px;color:var(--teal);font-weight:600;margin-top:2px}
+.univ{padding:34px;border-radius:24px;background:linear-gradient(#0B1024,#0B1024) padding-box,linear-gradient(110deg,var(--teal),var(--vio)) border-box;border:1.5px solid transparent;display:flex;gap:22px;align-items:flex-start}
+.univ .ic{width:44px;height:44px;color:var(--teal);flex:none}
+.univ h3{font-family:var(--fh);font-size:clamp(22px,3vw,30px);font-weight:800;margin-bottom:8px}
+.univ p{color:var(--mute);font-size:17px}
+@media (max-width:900px){.incl{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.incl{grid-template-columns:1fr}.hprice{gap:14px}.univ{flex-direction:column}}
+
+html:lang(km) .eyebrow,html:lang(km) .kick,html:lang(ko) .eyebrow{letter-spacing:0;text-transform:none}
+.logo{white-space:nowrap}
+@media (max-width:640px){nav.top .wrap{height:auto;padding:10px 16px;flex-direction:column;align-items:flex-start;gap:8px}.langs{flex-wrap:nowrap;overflow-x:auto;max-width:100%}.langs a{white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.hpay{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin:30px 0 8px;padding:22px 26px;border-radius:24px;background:linear-gradient(135deg,rgba(246,185,104,.16),rgba(124,92,255,.10));border:1px solid rgba(246,185,104,.45);max-width:860px}
+.hpay .lab{font-size:14px;font-weight:700;color:var(--mute)}
+.hpay .z{font-family:var(--fh);font-weight:800;font-size:clamp(54px,9vw,88px);line-height:1;background:linear-gradient(100deg,#FFE2A8,var(--gold),var(--ora));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hpay .pill{font-size:15px;font-weight:800;color:#1A1206;background:linear-gradient(100deg,var(--gold),var(--ora));padding:8px 16px;border-radius:999px}
+.hpay small{flex-basis:100%;font-size:14px;color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
+.step{position:relative;padding:22px 20px;border-radius:20px;background:var(--glass);border:1px solid var(--line)}
+.step .n{font-family:var(--fh);font-weight:800;font-size:15px;color:#1A1206;background:linear-gradient(100deg,var(--gold),var(--ora));width:30px;height:30px;border-radius:50%;display:grid;place-items:center}
+.step h3{margin:12px 0 6px;font-size:19px}.step p{margin:0;font-size:14.5px;color:var(--mute);line-height:1.55}.step p b{color:var(--ink)}
+.paybox{padding:26px;border-radius:24px;border:1px solid rgba(246,185,104,.5);background:linear-gradient(160deg,rgba(246,185,104,.12),rgba(255,255,255,.02));display:flex;flex-direction:column;justify-content:center;text-align:center}
+.paybox .k{font-size:14px;color:var(--mute);font-weight:700}.paybox .z{font-family:var(--fh);font-weight:800;font-size:86px;line-height:1.05;color:var(--gold)}
+.paybox small{color:var(--mute);font-size:13.5px;line-height:1.5}
+.m .pay{font-size:12.5px;font-weight:800;color:var(--gold);margin:6px 0 2px;line-height:1.4}.m.prem .pay{color:#FFE2A8}
+
+.why{margin-top:18px;padding:22px 24px;border-radius:20px;border:1px dashed rgba(246,185,104,.55);background:rgba(246,185,104,.06)}
+.why h3{margin:0 0 10px;font-size:18px;color:var(--gold)}.why p{margin:6px 0;font-size:15px;color:var(--mute);line-height:1.6}.why p b{color:var(--ink)}
+
+.faq{display:grid;gap:10px;margin-top:8px}.faq details{border-radius:18px;background:var(--glass);border:1px solid var(--line);padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 30px 18px 0;font-weight:700;font-size:16.5px;position:relative}.faq summary::-webkit-details-marker{display:none}
+.faq summary:before{content:"Q";font-family:var(--fh);font-weight:800;color:var(--gold);margin-right:10px}
+.faq summary:after{content:"+";position:absolute;right:0;top:14px;font-size:22px;color:var(--gold)}.faq details[open] summary:after{content:"−"}
+.faq details p{margin:0 0 18px;color:var(--mute);font-size:15px;line-height:1.65;padding-left:24px}
+.hero h1.hook{font-size:clamp(30px,5.2vw,62px);word-break:keep-all;line-height:1.12;letter-spacing:-.02em}.hero .brand{font-size:15px;font-weight:800;color:var(--mute);letter-spacing:.04em;margin-top:4px}
+.stat span{line-height:1.4}
+.mt{width:100%;border-collapse:separate;border-spacing:0;margin-top:10px;font-size:15px;overflow:hidden;border-radius:18px;border:1px solid var(--line)}
+.mt th,.mt td{padding:12px 14px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}.mt th:first-child,.mt td:first-child{text-align:left}
+.mt thead th{background:rgba(255,255,255,.05);font-size:13.5px;color:var(--mute);font-weight:700}.mt tbody tr:last-child td{border-bottom:0}
+.mt td b{color:var(--ink)}.mt .g{color:var(--gold);font-weight:800}.mt .t{color:#6EE7D6;font-weight:800}
+.tw{display:grid;grid-template-columns:1fr 1fr;gap:18px}.tw h3{margin:0 0 4px;font-size:18px}.tw .s{font-size:13.5px;color:var(--mute)}
+.why .noai{margin-top:14px;padding-top:14px;border-top:1px dashed rgba(246,185,104,.4)}
+.tw>div{min-width:0}.pt{table-layout:fixed;width:100%}.pt th:first-child,.pt td:first-child{width:17%}.pt td{vertical-align:top;white-space:normal}.pt .pm{display:block;font-weight:800;color:var(--gold);font-size:16px}.pt .pn{display:block;font-size:12.5px;color:var(--mute);margin-top:2px}.pt .dcol .pm{color:#6EE7D6}
+.payhero{margin:6px 0 26px;padding:26px 30px;border-radius:24px;border:1px solid rgba(246,185,104,.55);background:linear-gradient(120deg,rgba(246,185,104,.18),rgba(124,92,255,.10))}
+.payhero .k{font-size:14px;color:var(--mute);font-weight:700}.payhero .big{font-family:var(--fh);font-weight:800;font-size:clamp(34px,5vw,56px);line-height:1.15;margin:6px 0}.payhero .big em{font-style:normal;color:var(--gold)}
+.payhero .k2{font-size:16px;color:var(--ink)}.payhero .k2 b{color:var(--gold)}
+@media (max-width:900px){.pt .pm{font-size:13px}.pt .pn{font-size:10px;line-height:1.3}.pt th,.pt td{padding:9px 4px;white-space:normal}}
+.cat{margin-top:26px}.cat h3{font-size:22px;margin:0 0 10px}.cat h3 span{font-size:14px;color:var(--mute);font-weight:600;margin-left:10px}
+.ct{table-layout:fixed}.ct th:first-child,.ct td:first-child{width:13%}.ct td{white-space:normal;vertical-align:top;padding:16px 16px}.ct th{text-align:right}
+.ct .cg{display:block;font-size:14px;color:var(--ink);font-weight:700}.ct .cm{display:block;margin:6px 0 4px;font-family:var(--fh);font-weight:800;font-size:22px;color:var(--gold)}.ct .cn{display:block;font-size:13.5px;color:#6EE7D6;font-weight:700}
+.ct .dcol .cm{color:#6EE7D6}.ct .nn b{font-size:18px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:13.5px;color:var(--mute)}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}.lg1{background:var(--ink)}.lg2{background:var(--gold)}.lg3{background:#6EE7D6}
+.swipe{display:none}
+@media (max-width:900px){.cat h3 span{display:block;margin:4px 0 0}.scrollx{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -20px;padding:0 20px}.scrollx .ct{min-width:680px}.swipe{display:block;font-size:12px;color:var(--gold);margin:0 0 8px;font-weight:700}
+.ct th,.ct td{padding:12px 10px}.ct .cg{font-size:12.5px}.ct .cm{font-size:17px}.ct .cn{font-size:12px}.ct th{font-size:12px}}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:10px 0 12px}.flow div{padding:16px;border-radius:16px;background:var(--glass);border:1px solid var(--line);font-size:14.5px;line-height:1.5}
+.flow b{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;margin-right:8px;background:linear-gradient(100deg,var(--gold),var(--ora));color:#1A1206;font-size:13px}
+.fnote{font-size:15px;color:var(--mute);margin:0 0 6px}.fnote b{color:var(--ink)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}.tb{cursor:pointer;font:700 14px/1 inherit;font-family:inherit;padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--mute)}
+.tb.on{background:linear-gradient(100deg,var(--gold),var(--ora));color:#1A1206;border-color:transparent}
+.pane{display:none}.pane.on{display:block}.tl{font-size:12.5px;color:var(--mute);font-weight:700;align-self:center;min-width:60px}
+.basis{margin:4px 0 12px;padding:14px 18px;border-radius:14px;background:rgba(246,185,104,.12);border:1px solid rgba(246,185,104,.5);font-size:16px}.basis b{color:var(--gold)}
+.pd2{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;align-items:center;margin:18px 0 6px;padding:22px 26px;border-radius:22px;border:1px solid rgba(110,231,214,.35);background:linear-gradient(120deg,rgba(124,92,255,.14),rgba(110,231,214,.08))}
+.pd2 .pl{font-size:16px;color:var(--mute);line-height:1.5}.pd2 .pv span{display:block;font-size:13px;color:var(--mute)}.pd2 .pv b{font-family:var(--fh);font-weight:800;font-size:clamp(30px,4.6vw,48px);line-height:1.1}.pd2 .t{color:#6EE7D6}.pd2 .g{color:var(--gold)}
+.pn2{font-size:12.5px;color:var(--mute);margin:8px 0 0}
+.sum{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}.sum div{padding:14px 16px;border-radius:16px;background:var(--glass);border:1px solid var(--line)}.sum span{display:block;font-size:12.5px;color:var(--mute)}.sum b{font-size:20px}.sum .g{color:var(--gold)}.sum .t{color:#6EE7D6}
+.lg th small{display:block;font-weight:500;font-size:11.5px;margin-top:3px;opacity:.8}.lg td small{display:block;font-size:11.5px;color:var(--mute);font-weight:500;line-height:1.4;margin-top:2px}
+.lg .neg{color:#FF9A8A}.lg .pay{color:#6EE7D6;font-weight:800;font-size:16px}.lg .rem{color:var(--gold);font-weight:700}.lg tr.last td{background:rgba(246,185,104,.08)}.lg tr.fin .rem{color:#6EE7D6}
+.dnote{margin-top:20px;padding:18px 22px;border-radius:18px;border:1px solid rgba(110,231,214,.4);background:rgba(110,231,214,.06);font-size:15px;color:var(--mute)}.dnote b{color:#6EE7D6}
+@media (max-width:900px){.flow{grid-template-columns:1fr 1fr}.sum{gap:6px}.sum div{padding:10px}.sum span{font-size:10.5px}.sum b{font-size:14px}.tb{font-size:12.5px;padding:9px 12px}.scrollx .lg{min-width:640px}}
+@media (max-width:900px){.tw{grid-template-columns:1fr}.mt{font-size:12px}.mt th,.mt td{padding:9px 6px}.mt thead th{font-size:11.5px;white-space:normal}}
+
+.sumx{padding-top:10px!important;padding-bottom:10px!important}
+.sum3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.s3{padding:24px;border-radius:22px;background:var(--glass);border:1px solid var(--line);position:relative;overflow:hidden}
+.s3:before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--gold),var(--ora))}
+.s3 .ic{font-size:26px}.s3 .h{font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--gold);margin:8px 0 6px}.s3 p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.6}.s3 p b{color:var(--ink);font-size:17px}
+/* screens */
+.scr .stage{position:relative;display:grid;grid-template-columns:1.9fr .8fr .8fr;gap:26px;align-items:end;margin:26px 0 10px;padding:40px 10px 10px;
+ background:radial-gradient(60% 70% at 50% 60%,rgba(124,92,255,.25),transparent 70%)}
+.dev{position:relative}.dev .cap{text-align:center;font-size:13px;color:var(--mute);margin-top:12px;font-weight:700}
+.laptop .scr-in{border-radius:16px 16px 4px 4px;border:10px solid #1d2233;background:#0b0f1c;aspect-ratio:16/10;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.06)}
+.laptop .base{height:14px;margin:0 -4%;border-radius:0 0 16px 16px;background:linear-gradient(#2a3045,#151a29)}
+.phone .scr-in{border-radius:34px;border:9px solid #1d2233;background:#0b0f1c;aspect-ratio:9/19;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+.p1{transform:translateY(-18px)}.p2{transform:translateY(10px)}
+.ad{display:grid;grid-template-columns:22% 1fr;height:100%;font-size:10px}
+.ad aside{background:#0f1526;padding:10px 8px;display:flex;flex-direction:column;gap:6px}.ad aside .lg{font-weight:800;font-size:9px;letter-spacing:.1em;color:#1A1206;background:linear-gradient(100deg,var(--gold),var(--ora));border-radius:8px;padding:8px;margin-bottom:6px;line-height:1.2}
+.ad aside i{font-style:normal;color:#8b93ad;padding:5px 6px;border-radius:6px}.ad aside i.on{background:rgba(246,185,104,.14);color:var(--gold)}
+.ad main{padding:10px 12px;display:flex;flex-direction:column;gap:8px}.adh{display:flex;justify-content:space-between;align-items:center}.adh b{font-size:11.5px}.adh span{color:#8b93ad;font-size:9px}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.kpi div{background:#141b2f;border-radius:8px;padding:7px}.kpi span{display:block;color:#8b93ad;font-size:8px}.kpi b{font-size:14px}.kpi .g{color:var(--gold)}.kpi .t{color:#6EE7D6}
+.adb{display:grid;grid-template-columns:1.5fr 1fr;gap:8px;flex:1}
+.tbl{background:#141b2f;border-radius:8px;padding:6px 8px;display:flex;flex-direction:column;gap:4px}.tr{display:grid;grid-template-columns:1.1fr 1.2fr .7fr;gap:6px;align-items:center;font-size:9px}
+.tr.th{color:#8b93ad;font-size:8px}.tr i{display:block;height:5px;border-radius:9px;background:rgba(255,255,255,.08);position:relative;overflow:hidden}
+.tr i:after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:linear-gradient(90deg,#6EE7D6,#7C5CFF);border-radius:9px}.tr i.lo:after{background:#FF9A8A}
+.tr .t{color:#6EE7D6;font-weight:700}.tr .r{color:#FF9A8A;font-size:8px}
+.chart{background:#141b2f;border-radius:8px;padding:6px 8px;display:flex;flex-direction:column}.chart span{color:#8b93ad;font-size:8px}
+.bars{flex:1;display:flex;align-items:flex-end;gap:5px;padding-top:6px}.bars i{flex:1;height:var(--h);border-radius:4px 4px 1px 1px;background:linear-gradient(#F6B968,#ff8a3d)}
+.ph{height:100%;padding:12px 11px;display:flex;flex-direction:column;gap:8px;font-size:10px;background:linear-gradient(180deg,#121a33,#0b0f1c)}
+.pt{display:flex;justify-content:space-between;align-items:center;color:#8b93ad}.plg{font-weight:800;font-size:9px;letter-spacing:.08em;color:var(--gold)}
+.hi{font-size:12px;font-weight:800}
+.ring{display:flex;align-items:center;gap:10px;background:#141b2f;border-radius:12px;padding:8px}.ring svg{width:46px;height:46px;transform:rotate(-90deg)}.ring circle{fill:none;stroke-width:3.5}
+.ring .bg{stroke:rgba(255,255,255,.08)}.ring .fg{stroke:url(#none);stroke:#6EE7D6;stroke-linecap:round}.ring b{font-size:15px;display:block}.ring span{color:#8b93ad;font-size:8.5px}
+.vid{display:flex;gap:8px;align-items:center;background:#141b2f;border-radius:12px;padding:7px}.vid .th{width:54px;height:34px;border-radius:8px;display:grid;place-items:center;font-size:12px;color:#fff;background:linear-gradient(135deg,#ff4d4d,#ff8a3d)}
+.vid b{display:block;font-size:10px}.vid span{color:#8b93ad;font-size:8.5px}
+.li{background:#141b2f;border-radius:10px;padding:7px 9px;color:#c9d1e6}.li.ok{color:#6EE7D6}
+.nav{margin-top:auto;display:flex;justify-content:space-around;background:#141b2f;border-radius:12px;padding:7px 0;color:#8b93ad}.nav i{font-style:normal}.nav .on{color:var(--gold)}
+.score{display:flex;align-items:baseline;gap:4px;justify-content:center;padding:6px 0}.score b{font-size:34px;font-weight:800;background:linear-gradient(100deg,#FFE2A8,var(--gold),var(--ora));-webkit-background-clip:text;background-clip:text;color:transparent}.score span{color:#8b93ad}
+.essay{background:#141b2f;border-radius:10px;padding:8px;line-height:1.6}.essay mark{background:rgba(255,154,138,.25);color:#FFB3A6;border-bottom:2px wavy #FF9A8A;border-radius:3px;padding:0 2px}
+.fix{background:rgba(110,231,214,.08);border:1px solid rgba(110,231,214,.35);border-radius:10px;padding:8px;line-height:1.6}.fix span,.fb span{display:block;color:#8b93ad;font-size:8.5px;margin-bottom:2px}.fix b{color:#6EE7D6}
+.fb{background:#141b2f;border-radius:10px;padding:8px;line-height:1.5}.fb b{color:var(--gold)}
+.tags{display:flex;flex-wrap:wrap;gap:5px}.tags i{font-style:normal;font-size:8.5px;padding:3px 7px;border-radius:99px;background:rgba(255,154,138,.15);color:#FFB3A6}.tags i.g{background:rgba(110,231,214,.15);color:#6EE7D6}
+/* maker */
+.mk{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:34px;border-radius:28px;background:linear-gradient(140deg,rgba(246,185,104,.10),rgba(124,92,255,.08));border:1px solid rgba(246,185,104,.35)}
+.mk h2 em{font-style:normal;color:var(--gold)}.mk-r{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.mk-r li{padding:14px 16px;border-radius:16px;background:var(--glass);border:1px solid var(--line)}.mk-r b{display:block;font-size:15.5px}.mk-r span{font-size:13.5px;color:var(--mute)}
+/* together */
+.tg{display:grid;grid-template-columns:1fr auto 1.4fr;gap:18px;align-items:center;margin-top:10px}
+.tg-c{padding:24px;border-radius:22px;background:var(--glass);border:1px solid var(--line)}.tg-c.hi{border-color:rgba(246,185,104,.6);background:linear-gradient(140deg,rgba(246,185,104,.14),rgba(124,92,255,.08))}
+.tg-c .k{font-size:13px;font-weight:800;color:var(--mute)}.tg-c b{font-size:20px}.tg-c.hi b{color:var(--gold)}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0;min-height:30px}.dots i{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6EE7D6,#7C5CFF)}
+.tbar{height:12px;border-radius:9px;background:rgba(255,255,255,.07);overflow:hidden;margin-bottom:10px;display:flex}.tbar span{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--gold),var(--ora))}
+.tg-arrow{font-size:34px;color:var(--gold);font-weight:800}
+.tg-ex{margin-top:18px;padding:18px 22px;border-radius:18px;background:rgba(246,185,104,.12);border:1px solid rgba(246,185,104,.5);font-size:17px}.tg-ex span{display:inline-block;font-size:12px;font-weight:800;color:#1A1206;background:var(--gold);border-radius:99px;padding:3px 10px;margin-right:10px;vertical-align:middle}.tg-ex b{color:var(--gold)}
+.tg-note{margin-top:14px;font-size:15px;color:var(--mute);line-height:1.8}.tg-note b{color:var(--ink)}
+.bperiod{font-size:12.5px;font-weight:700;color:#6EE7D6;margin:2px 0 4px}
+.ctamain{font-size:19px!important;padding:18px 34px!important}
+@media (max-width:900px){.sum3{grid-template-columns:1fr}.scr .stage{grid-template-columns:1fr 1fr;gap:16px;padding:20px 0}.laptop{grid-column:1/-1;width:760px;zoom:.455}.laptop .cap{font-size:28px}.p1,.p2{transform:none}
+ .mk{grid-template-columns:1fr;padding:22px}.tg{grid-template-columns:1fr}.tg-arrow{transform:rotate(90deg);text-align:center}}
+
+@media (max-width:900px){.steps{grid-template-columns:1fr}}
+.nm3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.nm3>div{padding:22px;border-radius:20px;background:var(--glass);border:1px solid var(--line)}.nm3 .v{display:block;font-size:30px;font-weight:800;color:var(--gold);font-family:var(--fh)}.nm3 h3{margin:6px 0 8px;font-size:18px}.nm3 p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.7}.nmlist{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}.nmlist li{padding:14px 18px;border-radius:14px;background:var(--glass);border:1px solid var(--line);font-size:15px;line-height:1.7}.tier small{white-space:nowrap}@media (max-width:900px){.nm3{grid-template-columns:1fr}}
+</style></head><body><nav class="top"><div class="wrap"><a class="logo" href="ko.html">EPIC<b>21</b> · LMS</a><div class="langs"><a href="id.html">Bahasa Indonesia</a><a href="km.html">ភាសាខ្មែរ</a><a href="mn.html">Монгол</a><a href="en.html" class=on>English</a><a href="ko.html">한국어</a></div></div></nav>
+<header class="aurora hero"><div class="wrap">
+<span class="kick fade"><i></i>Starts March 2027 · Built in order of signed contracts</span>
+<h1 class="fade d1 hook">With no setup cost,<br>get your own<br><em>online Korean learning system</em> for your agency.</h1>
+<p class="sub fade d2">Student management, progress tracking and AI grading in one place. EPIC21 takes care of Korean education.</p>
+<div class="brand fade d2">EPIC21 Korean LMS · Korean learning management system (LMS)</div>
+<div class="hprice fade d2"><div><div class="lab">Setup & development</div><div class="was">KRW 20,000,000 <small>(≈ US$13,790)</small></div></div><span class="arr">→</span><div class="zero0">₩0</div><span class="pill">Free for every agency</span></div>
+<div class="stats"><div class="stat fade d1"><b>100%</b><span>of the placement commission goes to your agency</span></div><div class="stat fade d2"><b>20</b><span> languages supported</span></div><div class="stat fade d3"><b>AI</b><span> writing auto-grading</span></div><div class="stat fade d4"><b>2027.03</b><span>Service launch</span></div></div>
+<div class="btns fade d4"><a class="btn pri" href="#contact">Apply / ask →</a><a class="btn" href="#policy">Korea's study-abroad policy changes at a glance</a></div>
+</div><div class="watermark">2027</div></header>
+
+<section class="blk sumx"><div class="wrap">
+<div class="sum3">
+<div class="s3 fade d1"><div class="ic">🎁</div><div class="h">What you get</div><p><b>Your agency's own online Korean learning system</b><br>EPIC21 lessons and textbooks, AI writing grading, student management screen</p></div>
+<div class="s3 fade d2"><div class="ic">💳</div><div class="h">What you pay</div><p><b>Only a monthly fee</b><br>US$150 (KRW 200,000) a month for up to 50 students, setup free</p></div>
+<div class="s3 fade d3"><div class="ic">💰</div><div class="h">What you earn</div><p><b>100% of placement commission</b><br>Every commission universities pay goes to your agency</p></div>
+</div>
+</div></section>
+
+
+<section class="blk scr"><div class="wrap">
+<div class="eyebrow">PREVIEW</div><h2>This is what it looks like</h2>
+<p class="lead">Students study on their phones, and your agency sees every student on one management screen.</p>
+<div class="stage">
+
+<div class="dev laptop fade d1"><div class="scr-in">
+ <div class="ad">
+  <aside><div class="lg">YOUR<br>AGENCY</div><i class="on">▦ Dashboard</i><i>👥 Students</i><i>📊 Reports</i><i>✍ AI grading</i><i>⚙ Settings</i></aside>
+  <main>
+   <div class="adh"><b>Agency management screen</b><span>April 2027 · Class 1</span></div>
+   <div class="kpi"><div><span>Students</span><b>48</b></div><div><span>Average progress</span><b class="g">72%</b></div><div><span>Study this week</span><b>312 h</b></div><div><span>Expected TOPIK 3+</span><b class="t">31</b></div></div>
+   <div class="adb">
+    <div class="tbl"><div class="tr th"><span>Students</span><span>Progress</span><span>Expected level</span></div>
+     <div class="tr"><span>Siti A.</span><span><i style="--w:92%"></i></span><span class="t">Level 4</span></div>
+     <div class="tr"><span>Bat-Erdene</span><span><i style="--w:81%"></i></span><span class="t">Level 3</span></div>
+     <div class="tr"><span>Sokha P.</span><span><i style="--w:67%"></i></span><span>Level 3</span></div>
+     <div class="tr"><span>Rahim K.</span><span><i style="--w:45%"></i></span><span>Level 2</span></div>
+     <div class="tr"><span>Nguyen T.</span><span><i style="--w:28%" class="lo"></i></span><span class="r">Absent 5 days</span></div>
+    </div>
+    <div class="chart"><span>Weekly study time</span><div class="bars"><i style="--h:40%"></i><i style="--h:55%"></i><i style="--h:48%"></i><i style="--h:70%"></i><i style="--h:62%"></i><i style="--h:86%"></i><i style="--h:92%"></i></div></div>
+   </div>
+  </main>
+ </div>
+</div><div class="base"></div><div class="cap">Agency management screen</div></div>
+
+<div class="dev phone p1 fade d2"><div class="scr-in">
+ <div class="ph">
+  <div class="pt"><span class="plg">YOUR AGENCY</span><span>🔔</span></div>
+  <div class="hi">Hello, Siti 👋</div>
+  <div class="ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="bg"/><circle cx="18" cy="18" r="15.5" class="fg" stroke-dasharray="68 100"/></svg><div><b>68%</b><span>Goal: TOPIK I</span></div></div>
+  <div class="vid"><div class="th">▶</div><div><b>Today's lessons</b><span>Listening 12 · 8 min</span></div></div>
+  <div class="li ok">✔ Vocabulary quiz · 20</div>
+  <div class="li ok">✔ Reading practice · 3</div>
+  <div class="li">○ Writing · 1 (AI grading)</div>
+  <div class="nav"><i class="on">⌂</i><i>▶</i><i>✍</i><i>☰</i></div>
+ </div>
+</div><div class="cap">Student screen</div></div>
+
+<div class="dev phone p2 fade d3"><div class="scr-in">
+ <div class="ph">
+  <div class="pt"><span class="plg">AI writing grading</span><span>✍</span></div>
+  <div class="score"><b>42</b><span>/ 50 points</span></div>
+  <div class="essay">저는 한국에 가서 <mark>대학교에</mark> 공부하고 싶습니다.</div>
+  <div class="fix"><span>Corrected</span>저는 한국에 가서 <b>대학교에서</b> 공부하고 싶습니다.</div>
+  <div class="fb"><span>🇮🇩 Penjelasan</span>Gunakan <b>'에서'</b> untuk tempat melakukan kegiatan.</div>
+  <div class="tags"><i>Grammar −3</i><i>Vocabulary −2</i><i class="g">Content full marks</i></div>
+ </div>
+</div><div class="cap">AI writing grading · explained in the student's language</div></div>
+
+</div>
+<p class="notes" style="text-align:center">※ Sample screens. The real screens carry your agency's name and logo.</p>
+</div></section>
+
+
+<section class="blk" id="policy"><div class="wrap">
+<div class="eyebrow">Korea's study-abroad policy · 2026–2030</div>
+<h2>In 2027, the rules of studying in Korea change</h2><p class="lead">The standard is no longer the bank balance but Korean ability.</p>
+<div class="cards"><div class="card fade d1"><div class="top"><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6z"/><circle cx="12" cy="10" r="3"/><path d="M9 16h6"/></svg>Visa</span></div><div class="big">TOPIK 4</div><h3>No proof of funds</h3><p>With TOPIK level 4 (or KIIP level 4), students no longer need to prove their finances for a student visa.</p></div><div class="card fade d2"><div class="top"><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg>Part-time work</span></div><div class="big">KIIP 3</div><h3>Part-time work needs Korean too</h3><p>Permission for part-time work will require Korean at KIIP level 3.</p></div><div class="card fade d3"><div class="top"><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5M21 9v6"/></svg>Universities</span></div><div class="big">40→60%</div><h3>Universities must admit students who can speak Korean</h3><p>The share of international students above the official language standard rises from 40% (2026) to 60% (2030).</p></div><div class="card fade d4"><div class="top"><span class="tag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg>Agencies</span></div><div class="big">Registration</div><h3>Registration of overseas agencies</h3><p>Korea is moving to register overseas agencies with its embassies, and admission letters must name the recruiting agency.</p></div></div>
+<div class="chart fade"><h3>Share of international students who must meet the language standard (university evaluation)</h3><div class="bars"><div class="bar"><span class="v">40%</span><span class="col" style="height:67%;animation-delay:0.00s"></span><span class="y">2026</span></div><div class="bar"><span class="v">45%</span><span class="col" style="height:75%;animation-delay:0.15s"></span><span class="y">2027</span></div><div class="bar"><span class="v">50%</span><span class="col" style="height:83%;animation-delay:0.30s"></span><span class="y">2028</span></div><div class="bar"><span class="v">55%</span><span class="col" style="height:92%;animation-delay:0.45s"></span><span class="y">2029</span></div><div class="bar"><span class="v">60%</span><span class="col" style="height:100%;animation-delay:0.60s"></span><span class="y">2030</span></div></div></div>
+<div class="concl fade">From now on, agencies that take responsibility for their students' Korean will be chosen.<small>Sources: Ministry of Education, 'Innovation Strategy for International Student Talent' (8 Sep 2026); Ministry of Justice, 'Tasks for Improving the Student Visa System' (7 Oct 2026). Some measures are still being prepared, and dates may change.</small></div>
+</div></section>
+
+<div class="bridge wrap"><p>So EPIC21 has prepared</p><span class="arrow"></span></div>
+
+<section class="blk maker"><div class="wrap">
+<div class="mk fade">
+ <div class="mk-l"><div class="eyebrow">WHO MAKES IT</div><h2>A Korean university professor<br><em>designs and builds it</em></h2>
+ <p class="lead">Built by a Korean language education expert who teaches international students at Korean universities and knows exactly where they get stuck.</p>
+ <a class="btn" href="https://www.youtube.com/@EPIC21korean" target="_blank" rel="noopener">▶ Visit the EPIC21 YouTube channel</a></div>
+ <ul class="mk-r">
+  <li><b>Visiting professor at a Korean university</b><span>Teaches Korean courses to international students in an international faculty</span></li>
+  <li><b>Teaches major-related Korean to international graduate students</b><span>Guides degree students in academic Korean</span></li>
+  <li><b>M.A. in Teaching Korean as a Foreign Language · Certified Korean teacher</b></li>
+  <li><b>More than 10 years of teaching Korean</b><span>Has taught language-course, undergraduate and graduate students, migrant workers and marriage migrants</span></li>
+  <li><b>Author of many Korean textbooks</b><span>'Learning Korean through Dialogues', 'Learning Korean through Songs', TOPIK I·II prep books, and a core theory book for the Korean Teacher Qualification Exam</span></li>
+ </ul>
+</div>
+</div></section>
+
+
+<section class="blk aurora tog"><div class="wrap">
+<div class="eyebrow">WHY TOGETHER</div><h2>When we come together, <span style="color:var(--gold)">commissions go up</span></h2>
+<p class="lead">Universities pay much higher commissions to partners who send many students steadily. One agency alone finds it hard to raise the terms, but when students from agencies in many countries come together through EPIC21, we can agree much better terms with universities.</p>
+<div class="tg">
+ <div class="tg-c fade d1"><span class="k">Sending alone</span><div class="dots"><i></i></div><div class="tbar"><span style="width:35%"></span></div><b>Basic commission</b></div>
+ <div class="tg-arrow">→</div>
+ <div class="tg-c hi fade d2"><span class="k">Sending together through EPIC21</span><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="tbar"><span style="width:100%"></span></div><b>Much higher commission</b></div>
+</div>
+<div class="tg-ex fade"><span>Real example</span>One partner university has agreed to pay, as results build up in its bachelor's programs, <b>up to 20% of tuition</b> as commission.</div>
+<div class="tg-note">✔ This commission is <b>100% yours</b>. EPIC21 does not share it.<br>✔ Keep working with the universities you already have.<br>✔ We connect your students to many partner universities in Korea for language courses (Korean or English), bachelor's and master's programs.</div>
+</div></section>
+
+
+<section class="blk aurora" style="padding-top:40px"><div class="wrap">
+<div class="eyebrow">EPIC21 Korean LMS</div><h2>What do you get?</h2>
+<div class="feat"><div class="f fade"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M17 11a3 3 0 0 0 0-6M21 20c0-2-1.5-3.6-3.5-4.4"/></svg><p>Your own classes and management screen — see each student's progress and scores at a glance, teacher accounts included</p></div><div class="f fade"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg><p>TOPIK I, TOPIK II and EPS-TOPIK courses linked to EPIC21 YouTube lessons and textbooks (you can also build courses from your own materials)</p></div><div class="f fade"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3M18 2l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></svg><p>AI writing auto-grading — feedback in the student's language</p></div><div class="f fade"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><p>20 languages, ready to use on any phone</p></div><div class="f fade"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-3-6.2M20 4v5h-5"/></svg><p>Continuous content and feature updates</p></div></div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+<div class="eyebrow">Pricing</div><h2>LMS setup & development costs</h2>
+<div class="price"><div class="items"><div class="it"><div class="row"><span>Learning platform (login, class management, progress records)</span><b>KRW 5,000,000 <small>(≈ US$3,450)</small></b></div><div class="track"><i style="width:100%"></i></div></div><div class="it"><div class="row"><span>Agency management screen (student progress and score reports)</span><b>KRW 2,000,000 <small>(≈ US$1,380)</small></b></div><div class="track"><i style="width:40%"></i></div></div><div class="it"><div class="row"><span>AI writing auto-grading system</span><b>KRW 2,000,000 <small>(≈ US$1,380)</small></b></div><div class="track"><i style="width:40%"></i></div></div><div class="it"><div class="row"><span>TOPIK and EPS-TOPIK courses (YouTube lessons and textbooks)</span><b>KRW 2,000,000 <small>(≈ US$1,380)</small></b></div><div class="track"><i style="width:40%"></i></div></div><div class="it"><div class="row"><span>20-language screens and guides</span><b>KRW 1,000,000 <small>(≈ US$690)</small></b></div><div class="track"><i style="width:20%"></i></div></div><div class="it"><div class="row"><span>Continuous content updates (new lessons and questions)</span><b>KRW 4,000,000 <small>(≈ US$2,760)</small></b></div><div class="track"><i style="width:80%"></i></div></div><div class="it"><div class="row"><span>New features and updates</span><b>KRW 4,000,000 <small>(≈ US$2,760)</small></b></div><div class="track"><i style="width:80%"></i></div></div><div class="it"><div class="row" style="font-weight:800;font-size:16px"><span>Total</span><b>KRW 20,000,000 <small>(≈ US$13,790)</small></b></div></div></div>
+<div class="paybox"><div class="k">Every agency · Setup & development</div><div class="z">₩0</div><small>An LMS worth KRW 20,000,000<br>built for you for free.</small></div></div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+<h2>How we work together</h2><p class="lead">Setup is free, and all placement commission is yours. EPIC21 charges only a monthly fee.</p>
+<div class="nm3"><div class="fade d1"><span class="v">₩0</span><h3>Free LMS setup</h3><p>After signing, we build your own LMS with your agency's name and logo in about one month.</p></div><div class="fade d2"><span class="v">100%</span><h3>All placement commission is yours</h3><p>When your student enters an EPIC21 partner university, the full commission goes to your agency. EPIC21 also helps with document checks, university contact and visa guidance for free.</p></div><div class="fade d3"><span class="v">US$150~</span><h3>Only a monthly fee</h3><p>From US$150 (KRW 200,000) a month, depending on the number of students. Prepaid every month.</p></div></div>
+</div></section>
+
+<section class="blk aurora"><div class="wrap">
+<h2>Monthly fee — up to 50 students <span style="color:var(--gold)">US$150 (KRW 200,000) / month</span></h2>
+<p class="lead">An LMS is not finished once it is built; it has to run every day. The monthly fee pays for the server, AI writing grading, new videos and questions, and new features.</p>
+<h3 style="margin:26px 0 14px">Included in the monthly fee</h3>
+<div class="incl"><div class="inc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg><div><b>Server, security, backups</b><span>Safe 24 hours a day</span></div></div><div class="inc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3M18 2l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></svg><div><b>AI writing grading</b><span>10 per student per month</span></div></div><div class="inc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg><div><b>Content updates</b><span>New videos and questions all the time</span></div></div><div class="inc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-3-6.2M20 4v5h-5"/></svg><div><b>Feature updates</b><span>New features all the time</span></div></div><div class="inc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><b>Score reports</b><span>Agency management screen</span></div></div><div class="inc"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2" y="14" width="5" height="6" rx="2"/><rect x="17" y="14" width="5" height="6" rx="2"/></svg><div><b>Technical support</b><span>Right away when something goes wrong</span></div></div></div>
+<h3 style="margin:30px 0 0">Monthly fee by number of students</h3>
+<div class="tiers"><div class="tier"><span>Up to 50</span><b>KRW 200,000 <small>US$150</small></b></div><div class="tier"><span>51</span><b>KRW 202,000 <small>US$152</small></b></div><div class="tier"><span>60</span><b>KRW 220,000 <small>US$165</small></b></div><div class="tier"><span>80</span><b>KRW 260,000 <small>US$195</small></b></div><div class="tier"><span>100</span><b>KRW 300,000 <small>US$225</small></b></div><div class="tier"><span>150</span><b>KRW 375,000 <small>US$280</small></b></div><div class="tier"><span>200</span><b>KRW 450,000 <small>US$335</small></b></div><div class="tier"><span>300</span><b>KRW 600,000 <small>US$445</small></b></div><div class="tier"><span>500</span><b>KRW 800,000 <small>US$595</small></b></div><div class="tier"><span>1,000</span><b>KRW 1,300,000 <small>US$970</small></b></div></div>
+<p class="notes">How it is calculated: up to 50 students, US$150 (KRW 200,000) a month. Above that, each student adds US$1.50 (KRW 2,000) for students 51–100, US$1.10 (KRW 1,500) for 101–300, and US$0.75 (KRW 1,000) from the 301st — the more students, the lower the price per student. The LMS counts students who logged in at least once that month. You can pay in won or dollars.</p>
+</div></section>
+
+<section class="blk"><div class="wrap">
+<h2>Payment and terms</h2>
+<ul class="nmlist"><li><b>Prepaid every month · PayPal invoice</b> — At the end of each month EPIC21 sends next month's invoice by PayPal; just click the link to pay. You can pay by card even without a PayPal account.</li><li><b>EPIC21 checks the student count</b> — Every month we check the number of students and send the invoice for that amount.</li><li><b>If payment is missed</b> — Access is paused from the 1st of the next month and reopens as soon as you pay.</li><li><b>Device limit</b> — You choose how many devices one student account can use: 1, 2 or no limit. If a student changes phones, the teacher just taps "Reset device".</li><li><b>Contract</b> — One year, renewed automatically. To stop, tell us one month in advance.</li><li><b>Privacy and learning records</b> — Only your agency and EPIC21 can see student information, and learning records belong to your agency.</li><li><b>Paid extras</b> — Custom courses for your agency (e.g. 100-day TOPIK) or a branded app are discussed separately.</li></ul>
+</div></section>
+
+
+
+<section class="blk"><div class="wrap">
+<div class="eyebrow">FAQ</div><h2>Questions and answers</h2>
+<div class="faq"><details><summary>Is setup really free?</summary><p>Yes. We build your agency's own LMS for free. The only thing you pay is the monthly fee.</p></details><details><summary>How much is the monthly fee?</summary><p>US$150 (KRW 200,000) a month for up to 50 students. Above that, each student adds US$1.50 (KRW 2,000) for students 51–100, US$1.10 (KRW 1,500) for 101–300, and US$0.75 (KRW 1,000) from the 301st. We count students who logged in at least once that month.</p></details><details><summary>How do we pay?</summary><p>Prepaid every month. At the end of each month EPIC21 checks the number of students and sends next month's invoice by PayPal; just click the link to pay. You can pay by card without a PayPal account, in won or dollars.</p></details><details><summary>When can we start?</summary><p>The service starts in March 2027. We build in the order contracts are signed, and it takes about one month.</p></details><details><summary>Who receives the placement commission?</summary><p>When your student enters an EPIC21 partner university, 100% of the commission goes to your agency. EPIC21 does not share it.</p></details><details><summary>We already work with some universities.</summary><p>Keep working with them. EPIC21 partner universities simply give you more choices.</p></details><details><summary>What do students study with?</summary><p>EPIC21 YouTube videos, textbooks and questions for TOPIK I, TOPIK II and EPS-TOPIK. It supports 20 languages and works right away on a phone.</p></details><details><summary>How does AI writing grading work?</summary><p>When a student writes, the AI scores it right away and explains what to fix in the student's language. Up to 10 pieces per student per month are included in the monthly fee.</p></details><details><summary>Can several students share one account?</summary><p>No. You set each student account to 1 or 2 devices, so students cannot share one account. If a student changes phones, the teacher taps "Reset device".</p></details><details><summary>What if we cannot pay the monthly fee?</summary><p>Access is paused from the 1st of the next month and reopens as soon as you pay. Learning records stay as they are.</p></details><details><summary>How long is the contract? Can we stop midway?</summary><p>The contract is for one year and renews automatically unless you tell us otherwise. To stop, let us know one month in advance.</p></details><details><summary>Is student data safe? Who owns the records?</summary><p>Only your agency and EPIC21 can see student information; we never give it to other agencies or outsiders. Learning records belong to your agency, and when the contract ends we hand them over as a file on request.</p></details><details><summary>Can our teachers use it too?</summary><p>Yes. Every agency gets teacher accounts. Teachers see their students' progress, scores and AI-graded writing and can use them in class.</p></details><details><summary>Which universities do you connect to?</summary><p>Many universities in Korea that have confirmed partnership with EPIC21 — language courses (Korean or English), bachelor's and master's programs.</p></details><details><summary>Can you build a course just for our agency?</summary><p>Yes. Custom courses (e.g. 100-day TOPIK) or a branded app can be discussed and built separately (paid).</p></details></div>
+</div></section>
+
+<section class="cta aurora" id="contact"><div class="wrap">
+<div class="eyebrow">Let's start together</div><h2>Apply / contact</h2><p class="lead" style="margin:0 auto">Tell us your agency name, country and number of students, and we will tell you the expected monthly fee.</p>
+<div class="btns"><a class="btn pri ctamain" href="mailto:gjh5093@naver.com?subject=EPIC21%20LMS%20%EC%83%81%EB%8B%B4%20%EC%8B%A0%EC%B2%AD">Request a free consultation →</a></div>
+<div class="btns"><a class="btn wa" href="https://wa.me/821086455563?text=EPIC21%20LMS">🟢 WhatsApp</a><a class="btn ms" href="https://m.me/1478028085393952">💬 Messenger</a></div>
+<div class="btns"><a class="btn" href="mailto:gjh5093@naver.com">✉ gjh5093@naver.com</a><a class="btn" href="https://www.youtube.com/@EPIC21korean">▶ Free YouTube channel</a><a class="btn" href="https://epic21korean.github.io/epic21/">📘 Free textbooks (20 languages)</a></div>
+<p class="kk">💬 KakaoTalk ID: <b>gjh2554</b></p>
+</div></section>
+<footer><div class="wrap">Prices and terms in this guide are as of December 2026; final terms are set in the contract. Won and dollar prices are each fixed amounts.<br>Sources: Ministry of Education, 'Innovation Strategy for International Student Talent' (8 Sep 2026); Ministry of Justice, 'Tasks for Improving the Student Visa System' (7 Oct 2026). Some measures are still being prepared, and dates may change.</div></footer>
+
+</body></html>
