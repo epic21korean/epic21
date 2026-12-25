@@ -53,9 +53,10 @@ def main():
                     body += emb(vid + (f'?start={int(v["t"])}' if v.get('t') else ''), 'v')
                 body += f'<a class="b y" href="{CH}">▶ 구독 · Subscribe</a><a class="b h" href="{HUB}">교재 허브 · Hub</a>'
                 page = PAGE.format(title=t, redirect='', body=body)
-            elif shorts:
+            elif shorts or (vid and isinstance(v, dict) and v.get('pdf')):      # 쇼츠가 없어도 교재 PDF가 있으면 영상 + PDF 단추(300일 과정, 2026-12-25)
                 body = emb(vid, 'v') if vid else ''          # 본편 없이 쇼츠만 있는 단원은 '곧 공개' 문구 없이 쇼츠만
-                body += '<h2>쇼츠 · Shorts</h2><div class="g">' + ''.join(emb(i, 's') for i in shorts) + '</div>'
+                if shorts:
+                    body += '<h2>쇼츠 · Shorts</h2><div class="g">' + ''.join(emb(i, 's') for i in shorts) + '</div>'
                 if v.get('pdf'):
                     body += f'<a class="b y" href="{HUB}{v["pdf"]}">📘 교재 PDF · Textbook</a>'
                 body += f'<a class="b y" href="{CH}">▶ 구독 · Subscribe</a><a class="b h" href="{HUB}">교재 허브 · Hub</a>'
