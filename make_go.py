@@ -66,8 +66,13 @@ def main():
                             f'e.innerHTML=\'<iframe src="https://www.youtube-nocookie.com/embed/{vid}" allowfullscreen></iframe>\'}}</script>')
                 if shorts:
                     body += '<h2>쇼츠 · Shorts</h2><div class="g">' + ''.join(emb(i, 's') for i in shorts) + '</div>'
+                phone = os.path.exists(os.path.join(HERE, 'go', series, 'm', key, 'index.html'))      # 폰용 교재(300일 과정, 2026-12-26)
+                if phone:
+                    body += f'<a class="b y" href="../m/{key}/">📱 교재 · Textbook</a>'
+                elif series == 't300':
+                    print('⚠ 폰용 교재 없음:', key, '→ epic21-tools generators/topik300/make_day_phone.py')
                 if v.get('pdf'):
-                    body += f'<a class="b y" href="{HUB}{v["pdf"]}">📘 교재 PDF · Textbook</a>'
+                    body += (f'<a class="b h" href="{HUB}{v["pdf"]}">🖨️ 인쇄용 PDF · Print</a>' if phone else f'<a class="b y" href="{HUB}{v["pdf"]}">📘 교재 PDF · Textbook</a>')
                 body += f'<a class="b y" href="{CH}">▶ 구독 · Subscribe</a><a class="b h" href="{HUB}">교재 허브 · Hub</a>'
                 page = PAGE.format(title=t, redirect='', body=body)
                 if series == 't300':                         # 폰에서 제목이 낱말 가운데서 끊기지 않게: 과정 이름은 작게, 날짜·제목은 크게 (2026-12-26)
