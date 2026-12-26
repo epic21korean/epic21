@@ -3067,7 +3067,7 @@ details.ax>*:not(summary){margin-inline:14px}
     reveal(el);el.open=true;setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'start'})},30);return true}
   $$('[data-ax]').forEach(function(a){if(a.tagName!=='A')return;a.addEventListener('click',function(e){e.preventDefault();openTarget('ax-'+a.dataset.ax);track('map/'+a.dataset.ax,'지도 '+a.dataset.ax);
     try{history.replaceState(null,'','#ax-'+a.dataset.ax)}catch(_){}})});
-  function hashOpen(){var h=(location.hash||'').slice(1);if(/^(ax|g)-/.test(h))openTarget(h)}
+  function hashOpen(){var h=(location.hash||'').slice(1);if(/^(ax|g)-/.test(h)&&!openTarget(h)&&/^g-/.test(h))openTarget('g-'+h.slice(2).split('-')[0])}
   paintNew(); paintDone();
   paintFav(); paintRecent(); apply(); show(); hashOpen();
   window.addEventListener('hashchange',function(){show();hashOpen()});
