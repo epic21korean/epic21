@@ -55,12 +55,24 @@ def main():
                 page = PAGE.format(title=t, redirect='', body=body)
             elif shorts or (vid and isinstance(v, dict) and v.get('pdf')):      # 쇼츠가 없어도 교재 PDF가 있으면 영상 + PDF 단추(300일 과정, 2026-12-25)
                 body = emb(vid, 'v') if vid else ''          # 본편 없이 쇼츠만 있는 단원은 '곧 공개' 문구 없이 쇼츠만
+                frm = v.get('from')
+                if vid and v.get('pdf') and frm and datetime.datetime.fromisoformat(frm) > datetime.datetime.now(datetime.timezone.utc):
+                    # 예약 영상은 공개 전에 넣으면 '볼 수 없는 영상'이 보임 → 공개 시각까지 안내, 지나면 저절로 영상 (2026-12-26)
+                    f = datetime.datetime.fromisoformat(frm)
+                    body = (f'<div class="v" id="v" style="display:flex;flex-direction:column;align-items:center;justify-content:center;background:#1a2547">'
+                            f'<div style="font-size:34px">⏰</div><p style="font-size:20px;font-weight:700;color:#f5f0e3">{f.month}/{f.day} {f:%H:%M} 🇰🇷</p>'
+                            f'<p style="font-size:14px;padding:0 12px">{soon["ko"]}<br>{soon["en"]}</p></div>'
+                            f'<script>if(Date.now()>=Date.parse("{frm}")){{var e=document.getElementById("v");e.removeAttribute("style");'
+                            f'e.innerHTML=\'<iframe src="https://www.youtube-nocookie.com/embed/{vid}" allowfullscreen></iframe>\'}}</script>')
                 if shorts:
                     body += '<h2>쇼츠 · Shorts</h2><div class="g">' + ''.join(emb(i, 's') for i in shorts) + '</div>'
                 if v.get('pdf'):
                     body += f'<a class="b y" href="{HUB}{v["pdf"]}">📘 교재 PDF · Textbook</a>'
                 body += f'<a class="b y" href="{CH}">▶ 구독 · Subscribe</a><a class="b h" href="{HUB}">교재 허브 · Hub</a>'
                 page = PAGE.format(title=t, redirect='', body=body)
+                if series == 't300':                         # 폰에서 제목이 낱말 가운데서 끊기지 않게: 과정 이름은 작게, 날짜·제목은 크게 (2026-12-26)
+                    a, _, z = t.partition(' · ')
+                    page = page.replace(f'<h1>{t}</h1>', f'<h1 style="word-break:keep-all;font-size:24px;line-height:1.35"><span style="display:block;font-size:15px;color:#e8913c;margin-bottom:4px">{a}</span>{z}</h1>')
             elif vid:
                 url = f'https://www.youtube.com/watch?v={vid}'
                 if isinstance(v, dict) and v.get('t'):      # 모음 영상의 해당 챕터 시각(초)으로 바로
