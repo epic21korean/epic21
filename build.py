@@ -387,7 +387,9 @@ def build_page(site, env, lang, is_root, collect=None, preview=False, map_out=No
         A['guide'] = bool(_gt) and A['key'] in _G['order']
     tpl = env.get_template('template.html')
     import howto_tool
-    ctx = dict(guides=guides, guide_base=('en/' if is_root else ''), howto_title=howto_tool.title('en' if is_root else code),
+    _lc = 'en' if is_root else code   # 유학원·한국어 학원 안내 한 줄 (2026-12-29) — 글은 lms_line.json, 소개 페이지가 없는 언어는 영어로
+    lms_line = json.load(open(os.path.join(HERE, 'lms_line.json'), encoding='utf-8')); lms_page = _lc if os.path.exists(os.path.join(HERE, 'lms', _lc + '.html')) else 'en'
+    ctx = dict(lms_line=lms_line[_lc], lms_href=('' if is_root else '../') + 'lms/' + lms_page + '.html', guides=guides, guide_base=('en/' if is_root else ''), howto_title=howto_tool.title('en' if is_root else code),
         lang=lang, t=t, is_root=is_root, base=base, page_url=page_url, site_url=site_url,
         og_image=og_image, og_locale=OG_LOCALE.get(code, 'en_US'),
         level_names={L['key']: L['ko'] + ('' if code == 'ko' else ' ' + L['word']) for L in levels}, goatcounter=site.get('goatcounter', ''), qrname=('root' if is_root else lang['code']), youtube_sub=site['youtube'].rstrip('/') + '?sub_confirmation=1', alternates=alternates, langs=site['langs'], groups=groups, tiers=tiers, axes=axes, book_count=count, preview=preview,
@@ -585,6 +587,9 @@ def main():
             for fn in sorted(os.listdir(sd)):
                 if fn.endswith('.html'):
                     urls.append(f"{site_url}/{sub}/" + ('' if fn == 'index.html' else fn))
+
+    # LMS 소개 페이지(정책 쪽은 뺌)도 구글에 알린다 (2026-12-29)
+    urls += [f"{site_url}/lms/{n}.html" for n in ('en', 'ko', 'id', 'mn', 'km', 'univ') if os.path.exists(os.path.join(HERE, 'lms', n + '.html'))]
 
     today = datetime.date.today().isoformat()
     with open(os.path.join(HERE, 'sitemap.txt'), 'w', encoding='utf-8') as f:
