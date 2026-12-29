@@ -1,8 +1,9 @@
 /* 자막이 없는 영상에 21개 언어 자막을 새로 넣는다 (유튜브 스튜디오 「언어」 화면, 내장 브라우저에 붙여 넣기). 설명은 studio_caption_add.md
    DIR='폴더'; QU([['영상ID',A]]) → 약 45초마다 s2(). 자막 파일: epic21 저장소 cap/<DIR>/<영상ID>/<언어>.vtt */
 (()=>{
-window.NM={ne:['네팔어'],ru:['러시아어'],mn:['몽골어'],my:['버마어'],vi:['베트남어'],bn:['벵골어'],es:['스페인어'],si:['싱할라어'],ar:['아랍어'],en:['영어'],ur:['우르두어'],uz:['우즈베크어'],id:['인도네시아어'],ja:['일본어'],'zh-Hans':['중국어(간체)','중국어(중국)'],km:['크메르어'],fil:['타갈로그어','필리핀어'],th:['태국어'],pt:['포르투갈어'],fr:['프랑스어']};
-window.A=['ko',...Object.keys(NM)];
+window.MAIN=window.MAIN||'ko';   // 영상에서 말하는 언어(「동영상 언어」). 영어로 말하는 영상은 붙여 넣기 전에 MAIN='en' (2026-12-30)
+window.NM={ko:['한국어(제목 및 설명 언어)','한국어'],ne:['네팔어'],ru:['러시아어'],mn:['몽골어'],my:['버마어'],vi:['베트남어'],bn:['벵골어'],es:['스페인어'],si:['싱할라어'],ar:['아랍어'],en:['영어'],ur:['우르두어'],uz:['우즈베크어'],id:['인도네시아어'],ja:['일본어'],'zh-Hans':['중국어(간체)','중국어(중국)'],km:['크메르어'],fil:['타갈로그어','필리핀어'],th:['태국어'],pt:['포르투갈어'],fr:['프랑스어']};
+window.A=Object.keys(NM);
 window.W=ms=>new Promise(r=>setTimeout(r,ms));
 window.wt=async(f,ms=10000)=>{const t=Date.now();while(Date.now()-t<ms){const v=f();if(v)return v;await W(100)}return null};
 window.V=s=>[...document.querySelectorAll(s)].filter(e=>e.getClientRects().length);
@@ -24,7 +25,7 @@ window.getv=async(id,c)=>{const r=await fetch(`https://epic21korean.github.io/ep
 window.sendf=async(vt,want,fail)=>{const go=await wt(()=>V('ytcp-button').find(e=>e.innerText.trim()==='계속'),6000);if(!go)return fail('계속');await W(250);clk(go);if(!await wt(()=>FI,6000))return fail('파일칸');const dt=new DataTransfer();dt.items.add(new File([vt],'a.vtt',{type:'text/vtt'}));FI.files=dt.files;FI.dispatchEvent(new Event('change',{bubbles:true}));await W(1800);
  await wt(()=>txt().slice(0,60)===want.slice(0,60),12000);const now=txt(),k=Math.min(150,now.length);if(k<9||now.slice(0,k)!==want.slice(0,k))return fail('올린 뒤 글이 다름 '+now.slice(0,30));const p=await wt(()=>V('#publish-button').find(b=>b.getAttribute('aria-disabled')!=='true'),8000);if(!p)return fail('게시');clk(p);if(!await wt(()=>!V('#publish-button').length,25000))return fail('게시 뒤 안 닫힘');await W(700);const x=V('ytcp-icon-button[aria-label="취소"]')[0];if(x)clk(x);await W(700);return 1};
 window.add=async(id,c)=>{const fail=m=>c+'!'+m;if(!location.pathname.includes(id))return fail('다른 영상');if(V('#publish-button').length||V('#more-actions-menu').length)return fail('편집기가 열려 있음');const vt=await getv(id,c),want=body(vt);
- if(c==='ko'){const b=V('#m2-editor-button')[0]||V('ytcp-button').find(e=>/자막 수정|수동 업로드/.test(e.innerText));if(!b)return fail('자막 수정');clk(b)}
+ if(c===MAIN){const b=V('#m2-editor-button')[0]||V('ytcp-button').find(e=>/자막 수정|수동 업로드/.test(e.innerText));if(!b)return fail('자막 수정');clk(b)}
  else{const b=rowOf(c);if(!b)return fail('줄');b.click();const a=await wt(()=>V('#language-details-text-button-subtitles')[0],6000);if(!a||a.innerText.trim()!=='추가')return fail('추가 '+(a?.innerText||''));await W(500);clk(a)}
  const w=await wt(()=>V('#choose-upload-file').length?1:(V('#more-actions-menu').length&&txt().length>1?2:0),18000);if(!w)return fail('편집기');await W(600);FI=null;
  if(w===2){V('#more-actions-menu')[0].click();const u=await wt(()=>item('파일 업로드'),5000);if(!u)return fail('업로드 메뉴');await W(200);clk(u)}else clk(V('#choose-upload-file')[0]);
