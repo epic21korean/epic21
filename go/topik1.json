@@ -1,105 +1,120 @@
 {
-  "note": "TOPIK I 모의고사 — 영상 설명·고정 댓글·문제지 QR의 고정 주소. 영상이 올라가면 video에 ID만 넣고 python3 make_go.py",
-  "soon": {
-    "ko": "영상을 곧 공개합니다.",
-    "en": "The video is coming soon."
+ "note": "TOPIK I 모의고사 — 영상 설명·고정 댓글·문제지 QR의 고정 주소. 영상이 올라가면 video에 ID만 넣고 python3 make_go.py",
+ "soon": {
+  "ko": "영상을 곧 공개합니다.",
+  "en": "The video is coming soon."
+ },
+ "links": {
+  "1-listen": {
+   "title": "TOPIK I 실전 모의고사 1회 실전 (듣기+읽기)",
+   "video": "TUxJRdolJMg"
   },
-  "links": {
-    "1-listen": {
-      "title": "TOPIK I 실전 모의고사 1회 실전 (듣기+읽기)",
-      "video": "TUxJRdolJMg"
-    },
-    "1-explain-L": {
-      "title": "TOPIK I 실전 모의고사 1회 듣기 해설",
-      "video": "uSZIGGOCWV0"
-    },
-    "1-explain-R": {
-      "title": "TOPIK I 실전 모의고사 1회 읽기 해설",
-      "video": "h8CkLDEDMGw"
-    },
-    "2-listen": {
-      "title": "TOPIK I 실전 모의고사 2회 실전 (듣기+읽기)",
-      "video": "X2PHa8kcpIQ"
-    },
-    "2-explain-L": {
-      "title": "TOPIK I 실전 모의고사 2회 듣기 해설",
-      "video": "gFieQoW_66w"
-    },
-    "2-explain-R": {
-      "title": "TOPIK I 실전 모의고사 2회 읽기 해설",
-      "video": "1K2ROVGHLGk"
-    },
-    "3-listen": {
-      "title": "TOPIK I 실전 모의고사 3회 실전 (듣기+읽기)",
-      "video": "cWNf_SNfIS4"
-    },
-    "3-explain-L": {
-      "title": "TOPIK I 실전 모의고사 3회 듣기 해설",
-      "video": "P6nV49zUJjQ"
-    },
-    "3-explain-R": {
-      "title": "TOPIK I 실전 모의고사 3회 읽기 해설",
-      "video": "clb4RSZqiN4"
-    },
-    "4-listen": {
-      "title": "TOPIK I 실전 모의고사 4회 실전 (듣기+읽기)",
-      "video": "4pvyuJG9ihY",
-      "from": "2026-12-28T19:00:00+09:00"
-    },
-    "4-explain-L": {
-      "title": "TOPIK I 실전 모의고사 4회 듣기 해설",
-      "video": "stc00IZCAPA",
-      "from": "2026-12-29T19:00:00+09:00"
-    },
-    "4-explain-R": {
-      "title": "TOPIK I 실전 모의고사 4회 읽기 해설",
-      "video": "JPP83bmAy0A",
-      "from": "2026-12-30T19:00:00+09:00"
-    },
-    "5-listen": {
-      "title": "TOPIK I 실전 모의고사 5회 실전 (듣기+읽기)",
-      "video": "8qHXbwy0uNw",
-      "from": "2027-01-02T19:00:00+09:00"
-    },
-    "5-explain-L": {
-      "title": "TOPIK I 실전 모의고사 5회 듣기 해설",
-      "video": "B_oTUdPBliw",
-      "from": "2027-01-03T19:00:00+09:00"
-    },
-    "5-explain-R": {
-      "title": "TOPIK I 실전 모의고사 5회 읽기 해설",
-      "video": "h9ARfP_5jTo",
-      "from": "2027-01-04T19:00:00+09:00"
-    },
-    "6-listen": {
-      "title": "TOPIK I 실전 모의고사 6회 실전 (듣기+읽기)",
-      "video": "0_xXgCDZkWU",
-      "from": "2027-01-05T19:00:00+09:00"
-    },
-    "6-explain-L": {
-      "title": "TOPIK I 실전 모의고사 6회 듣기 해설",
-      "video": "Gn7wHOfDDo4",
-      "from": "2027-01-06T19:00:00+09:00"
-    },
-    "6-explain-R": {
-      "title": "TOPIK I 실전 모의고사 6회 읽기 해설",
-      "video": "AyCAuWtNgDU",
-      "from": "2027-01-07T19:00:00+09:00"
-    },
-    "7-listen": {
-      "title": "TOPIK I 실전 모의고사 7회 실전 (듣기+읽기)",
-      "video": "i1KY7lMDjTY",
-      "from": "2027-01-12T19:00:00+09:00"
-    },
-    "7-explain-L": {
-      "title": "TOPIK I 실전 모의고사 7회 듣기 해설",
-      "video": "dSG7njvd6Hc",
-      "from": "2027-01-13T19:00:00+09:00"
-    },
-    "7-explain-R": {
-      "title": "TOPIK I 실전 모의고사 7회 읽기 해설",
-      "video": "Jc7dk5JVAJ8",
-      "from": "2027-01-14T19:00:00+09:00"
-    }
+  "1-explain-L": {
+   "title": "TOPIK I 실전 모의고사 1회 듣기 해설",
+   "video": "uSZIGGOCWV0"
+  },
+  "1-explain-R": {
+   "title": "TOPIK I 실전 모의고사 1회 읽기 해설",
+   "video": "h8CkLDEDMGw"
+  },
+  "2-listen": {
+   "title": "TOPIK I 실전 모의고사 2회 실전 (듣기+읽기)",
+   "video": "X2PHa8kcpIQ"
+  },
+  "2-explain-L": {
+   "title": "TOPIK I 실전 모의고사 2회 듣기 해설",
+   "video": "gFieQoW_66w"
+  },
+  "2-explain-R": {
+   "title": "TOPIK I 실전 모의고사 2회 읽기 해설",
+   "video": "1K2ROVGHLGk"
+  },
+  "3-listen": {
+   "title": "TOPIK I 실전 모의고사 3회 실전 (듣기+읽기)",
+   "video": "cWNf_SNfIS4"
+  },
+  "3-explain-L": {
+   "title": "TOPIK I 실전 모의고사 3회 듣기 해설",
+   "video": "P6nV49zUJjQ"
+  },
+  "3-explain-R": {
+   "title": "TOPIK I 실전 모의고사 3회 읽기 해설",
+   "video": "clb4RSZqiN4"
+  },
+  "4-listen": {
+   "title": "TOPIK I 실전 모의고사 4회 실전 (듣기+읽기)",
+   "video": "4pvyuJG9ihY",
+   "from": "2026-12-28T19:00:00+09:00"
+  },
+  "4-explain-L": {
+   "title": "TOPIK I 실전 모의고사 4회 듣기 해설",
+   "video": "stc00IZCAPA",
+   "from": "2026-12-29T19:00:00+09:00"
+  },
+  "4-explain-R": {
+   "title": "TOPIK I 실전 모의고사 4회 읽기 해설",
+   "video": "JPP83bmAy0A",
+   "from": "2026-12-30T19:00:00+09:00"
+  },
+  "5-listen": {
+   "title": "TOPIK I 실전 모의고사 5회 실전 (듣기+읽기)",
+   "video": "8qHXbwy0uNw",
+   "from": "2027-01-02T19:00:00+09:00"
+  },
+  "5-explain-L": {
+   "title": "TOPIK I 실전 모의고사 5회 듣기 해설",
+   "video": "B_oTUdPBliw",
+   "from": "2027-01-03T19:00:00+09:00"
+  },
+  "5-explain-R": {
+   "title": "TOPIK I 실전 모의고사 5회 읽기 해설",
+   "video": "h9ARfP_5jTo",
+   "from": "2027-01-04T19:00:00+09:00"
+  },
+  "6-listen": {
+   "title": "TOPIK I 실전 모의고사 6회 실전 (듣기+읽기)",
+   "video": "0_xXgCDZkWU",
+   "from": "2027-01-05T19:00:00+09:00"
+  },
+  "6-explain-L": {
+   "title": "TOPIK I 실전 모의고사 6회 듣기 해설",
+   "video": "Gn7wHOfDDo4",
+   "from": "2027-01-06T19:00:00+09:00"
+  },
+  "6-explain-R": {
+   "title": "TOPIK I 실전 모의고사 6회 읽기 해설",
+   "video": "AyCAuWtNgDU",
+   "from": "2027-01-07T19:00:00+09:00"
+  },
+  "7-listen": {
+   "title": "TOPIK I 실전 모의고사 7회 실전 (듣기+읽기)",
+   "video": "i1KY7lMDjTY",
+   "from": "2027-01-12T19:00:00+09:00"
+  },
+  "7-explain-L": {
+   "title": "TOPIK I 실전 모의고사 7회 듣기 해설",
+   "video": "dSG7njvd6Hc",
+   "from": "2027-01-13T19:00:00+09:00"
+  },
+  "7-explain-R": {
+   "title": "TOPIK I 실전 모의고사 7회 읽기 해설",
+   "video": "Jc7dk5JVAJ8",
+   "from": "2027-01-14T19:00:00+09:00"
+  },
+  "8-listen": {
+   "title": "TOPIK I 실전 모의고사 8회 실전 (듣기+읽기)",
+   "video": "PK0bao-WL48",
+   "from": "2027-01-19T19:00:00+09:00"
+  },
+  "8-explain-L": {
+   "title": "TOPIK I 실전 모의고사 8회 듣기 해설",
+   "video": "U48FrwLMHDo",
+   "from": "2027-01-20T19:00:00+09:00"
+  },
+  "8-explain-R": {
+   "title": "TOPIK I 실전 모의고사 8회 읽기 해설",
+   "video": "zT19xYWp-88",
+   "from": "2027-01-21T19:00:00+09:00"
   }
+ }
 }
