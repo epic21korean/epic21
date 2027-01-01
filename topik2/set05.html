@@ -301,7 +301,7 @@ function result(){
    h+=`<div class="lbl" style="margin-top:14px">${PH[k].name} 문제별 결과</div><div class="nums">`+PH[k].items.map(q=>`<button class="${S.ans[k][q.n]===q.answer?'ok':'ng'}" disabled>${q.n}</button>`).join('')+`</div>`;
    if(W.length) h+=`<div class="lbl">틀린 ${PH[k].name} 문제 ${W.length}개 — 해설 영상에서 풀이를 보세요</div>`+
      W.map(q=>{const ex=vlink(k,q.n);return `<div class="wrong"><span class="qno">${q.n}</span><span class="t">${esc(q.stem||groupOf(k,q).replace(/^\[[^\]]*\]\s*/,'').replace(/\s*\([^)]*점\)$/,''))}</span><a class="${ex?'':'wait'}" href="${ex}" target="_blank" rel="noopener">${ex?'▶ 해설':'영상 준비 중'}</a></div>`}).join('')}
- h+=`<a class="sub-cta" href="https://www.youtube.com/@EPIC21korean?sub_confirmation=1" target="_blank" rel="noopener">▶ 다음 회 모의고사 알림 받기 (유튜브 구독)</a>
+ h+=`<a class="sub-cta" href="https://www.youtube.com/@EPIC21korean?sub_confirmation=1" target="_blank" rel="noopener">▶ ${D.set>=5?"새 한국어 시험 영상":"다음 회 모의고사"} 알림 받기 (유튜브 구독)</a>
  <button class="big navy" id="home">처음 화면으로</button></div>`;
  app.innerHTML=h; scrollTo(0,0);
  if($('ws')) $('ws').onchange=()=>{try{localStorage.setItem(KEY+'-w',$('ws').value)}catch(e){} result()};
