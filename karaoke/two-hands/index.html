@@ -143,7 +143,7 @@ function paint(){
  const i=open()?cur:mode==='gap'&&!doneGap?QL[qi]:mode==='me'&&!vs?cur:at(t);if(i!==cur)line(i);
  const l=D.L[cur];
  if(asking()&&!open()&&playing()&&!stopAt&&t>=endOf(cur)){p.pauseVideo();ask(true)}
- if(mode==='sing'&&!doneSing&&!open()&&t>=D.L.at(-1).b-.1){doneSing=true;p.pauseVideo()}
+ if(mode==='sing'&&!doneSing&&!open()&&(t>=Math.min(D.L.at(-1).b-.1,D.L.at(-1).w.at(-1).s.at(-1)+1.3)||begun&&p.getPlayerState()===0)){doneSing=true;p.pauseVideo()}
  for(const e of line.S)e.style.setProperty('--p',Math.max(0,Math.min(1,(t-e.t)/e.d))*100+'%');
  let k=null;l.w.forEach((w,j)=>{if(t>=w.s[0]-.05)k=w.k});if(k&&t>1)show(k);
  const wait=l.w[0].s[0]-t,d=$('#dots'),n=playing()&&wait>0&&wait<3.2?Math.ceil(wait):0;if(d.childElementCount!==n)d.innerHTML='<i></i>'.repeat(n);
