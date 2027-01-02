@@ -90,9 +90,9 @@ const KEY='epic21-write-1';let st={cur:'51',it:{}};try{st=Object.assign(st,JSON.
 const it=n=>st.it[n]??={step:0,text:n<53?['','']:'',hist:[],res:null,picks:null};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
 let W,ready=false,fail=false,seq=0;const wait=new Map();
-try{W=new Worker('worker.js',{type:'module'});W.onmessage=({data})=>{if(data.ready){ready=true;btn();return}wait.get(data.id)?.(data.r);wait.delete(data.id)};W.onerror=()=>{fail=true;btn()}}catch{fail=true}
+try{W=new Worker('worker.js',{type:'module'});W.onmessage=({data})=>{if(data.ready){ready=true;fail=false;btn();return}wait.get(data.id)?.(data.r);wait.delete(data.id)};W.onerror=()=>{if(!ready){fail=true;btn()}};setTimeout(()=>{if(!ready){fail=true;btn()}},90000)}catch{fail=true}
 const ask=m=>new Promise(r=>{const id=++seq;wait.set(id,r);W.postMessage({...m,id})});
-const btn=()=>{const b=$('#chk');if(!b)return;if(fail){b.disabled=true;b.textContent='이 기기에서는 채점할 수 없습니다';return}const n=st.cur,x=it(n);const has=n<53?x.text.some(t=>t.trim()):x.text.trim();b.disabled=!ready||!has;b.textContent=ready?(x.hist.length?'다시 채점하기':'채점하기'):'채점 준비 중…'};
+const btn=()=>{const b=$('#chk');if(!b)return;if(fail){b.disabled=false;b.textContent=typeof DecompressionStream=='undefined'?'휴대폰 프로그램을 새로 바꿔 주세요':'다시 불러오기';return}const n=st.cur,x=it(n);const has=n<53?x.text.some(t=>t.trim()):x.text.trim();b.disabled=!ready||!has;b.textContent=ready?(x.hist.length?'다시 채점하기':'채점하기'):'채점 준비 중…'};
 const tabs=()=>{$('#tabs').innerHTML=[51,52,53,54].map(n=>{const h=it(n).hist;return`<button data-n="${n}" aria-current="${n==st.cur}">${n}<small>${h.length?Math.max(...h)+'점':'/'+MAX[n]}</small></button>`}).join('')};
 const stage=s=>`<ol class="stage">${[['✍️','쓰기'],['🔎','고치기'],['📖','비교하기']].map((x,i)=>`<li class="${i==s?'on':''}"><span aria-hidden="true">${x[0]}</span>${x[1]}</li>`).join('')}</ol>`;
 const score=(n,x)=>{const h=x.hist,l=h.at(-1),p=h.at(-2);return`<div class="score"><strong>${l}<small>/ ${MAX[n]}</small></strong><p>${h.length>1?(l>p?`${l-p}점 올랐습니다!`:l==p?'지난번과 같습니다.':'지난번보다 낮습니다.<br>가장 높은 점수는 그대로 남습니다.'):l==MAX[n]?'만점입니다!':'첫 점수입니다.<br>고쳐서 다시 쓰면 올라갑니다.'}</p></div>${h.length>1?`<div class="path" aria-label="점수 변화">${h.slice(-6).map(v=>`<span class="${v==Math.max(...h)?'top':''}">${v}</span>`).join('→')}</div>`:''}`};
@@ -136,6 +136,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button');i
  else if(d.go){const g=+d.go;if(g==0&&n<53)x.text=x.text.map((t,i)=>x.res[i].s==5?t:'');if(g==2){x.qi=0;x.seen=1}x.step=g;draw(1)}
  else if(d.qi){x.qi=+d.qi;draw();$('.sheet.plain h2')?.scrollIntoView({block:'center'})}
  else if(d.s){x.picks??={};x.picks[x.qi||0]=d.s=='-1'?'':x.res.S[d.s];const y=scrollY;draw();scrollTo(0,y)}
+ else if(b.id=='chk'&&fail)location.reload();
  else if(b.id=='chk'){b.disabled=true;b.textContent='채점하는 중…';const T=n<53?x.text:x.text.replace(/\r/g,'');let tags;
   if(n==54&&x.picks&&Object.keys(x.picks).length==3){const near=(a,S)=>{if(!a)return'';if(S.includes(a))return a;const g=s=>new Set([...s.replace(/\s/g,'')].map((c,i,z)=>c+(z[i+1]||'')));const A=g(a);let m=0,o=null;for(const s of S){const B=g(s);let k=0;for(const c of A)if(B.has(c))k++;const v=k/Math.max(A.size,B.size);if(v>m){m=v;o=s}}return m>.5?o:null};const r0=await ask({k:'54',t:T});if(r0.S){const pk=[0,1,2].map(i=>near(x.picks[i],r0.S));tags=pk.map((p,i)=>p?[p]:r0.tags[i])}}
   const r=await ask({k:String(n),t:T,tags});if(r.err){console.error(r.err);b.disabled=false;b.textContent='다시 눌러 주세요';return}
