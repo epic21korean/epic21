@@ -306,7 +306,7 @@ let tts=null;self.claude?.use?.('tts').then(t=>tts=t).catch(()=>{});
 const wait=ms=>{const g=run;return new Promise(r=>setTimeout(()=>g===run&&r(),ms))};let hush=()=>{};
 // 녹음한 고급 음성(28줄, 초급 빠르기). 못 불러오면 기기 음성으로 대신한다
 const VO={"여권 주세요.":"a01","네, 여기요.":"a02","무슨 일로 오셨어요?":"a04","유학이요.":"a05","어느 학교요?":"a06","한빛대학교요.":"a07","네, 됐습니다.":"a10","감사합니다.":"a12","어서 오세요.":"s01","이거요.":"s03","원 플러스 원이에요. 하나 더 가져오세요.":"s04","네?":"s05","하나 더요.":"s06","아, 잠시만요!":"s07","봉투 필요하세요?":"s10","아니요, 괜찮아요.":"s11","이천백 원이요.":"s12","어? 두 개인데요?":"s13","원 플러스 원이라서요.":"s14","아!":"s15","단말기에 카드 꽂아 주세요.":"s17","여기요?":"s18","네.":"s19","영수증 필요하세요?":"s21","괜찮아요.":"s22","감사합니다. 안녕히 계세요.":"s23","안녕히 가세요.":"s24","원 플러스 원!":"z01"},raw={},buf={};
-const need=k=>raw[k]??=fetch('v/'+k+'.mp3').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).catch(()=>{delete raw[k];return null});
+const need=k=>raw[k]??=fetch('v/'+k+'.mp3?2').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).catch(()=>{delete raw[k];return null});
 async function voice(k){if(buf[k])return buf[k];const a=await Promise.race([need(k),wait(3500)]);if(!a)return null;try{return buf[k]=await ac.decodeAudioData(a.slice(0))}catch{return null}}
 let turn=0;
 async function speak(who,text,slow){hush();lv();if(typeof playStop==='function')playStop();const mt=++turn,id=VO[text];
