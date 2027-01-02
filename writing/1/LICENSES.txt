@@ -1,0 +1,11 @@
+쓰기 연습에 쓴 공개 도구
+
+1. garu-ko — Copyright 2026 Yongjin Cho, Apache License 2.0
+   https://github.com/ongjin/garu
+   안에 든 사전 자료는 원래 자료의 조건(Apache 2.0, CC BY-SA 2.0 KR 등)을 따름:
+   https://github.com/ongjin/garu (models/NOTICE.md)
+2. 한국어 맞춤법 사전 hunspell-dict-ko — spellcheck-ko contributors, MPL 1.1 · GPL 2+ · LGPL 2.1+, 일부 자료 CC BY-SA 4.0 · GPL 3+
+   https://github.com/spellcheck-ko/hunspell-dict-ko  (ko.aff, ko.dic를 고치지 않고 압축만 함)
+3. hunspell-asm — MIT, https://github.com/kwonoj/hunspell-asm
+4. 낱말 순서 표 — UD_Korean-KSL(CC BY-SA 4.0)의 문장으로 만든 통계, 이 표도 같은 조건
+   https://github.com/UniversalDependencies/UD_Korean-KSL
