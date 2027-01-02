@@ -304,7 +304,16 @@ const snd={door(){[784,659,523].forEach((f,i)=>tone(f,i*.2,.5))},beep(){tone(190
 const syn=self.speechSynthesis;let voices=[];const lv=()=>voices=(syn?.getVoices()||[]).filter(v=>/^ko/i.test(v.lang));lv();syn?.addEventListener?.('voiceschanged',lv);
 let tts=null;self.claude?.use?.('tts').then(t=>tts=t).catch(()=>{});
 const wait=ms=>{const g=run;return new Promise(r=>setTimeout(()=>g===run&&r(),ms))};let hush=()=>{};
-async function speak(who,text,slow){hush();lv();const p=who==='c'?other():maya,est=text.length*190/(slow?.6:1)+700;let done=false;p.talk=1;
+// 녹음한 고급 음성(28줄, 초급 빠르기). 못 불러오면 기기 음성으로 대신한다
+const VO={"여권 주세요.":"a01","네, 여기요.":"a02","무슨 일로 오셨어요?":"a04","유학이요.":"a05","어느 학교요?":"a06","한빛대학교요.":"a07","네, 됐습니다.":"a10","감사합니다.":"a12","어서 오세요.":"s01","이거요.":"s03","원 플러스 원이에요. 하나 더 가져오세요.":"s04","네?":"s05","하나 더요.":"s06","아, 잠시만요!":"s07","봉투 필요하세요?":"s10","아니요, 괜찮아요.":"s11","이천백 원이요.":"s12","어? 두 개인데요?":"s13","원 플러스 원이라서요.":"s14","아!":"s15","단말기에 카드 꽂아 주세요.":"s17","여기요?":"s18","네.":"s19","영수증 필요하세요?":"s21","괜찮아요.":"s22","감사합니다. 안녕히 계세요.":"s23","안녕히 가세요.":"s24","원 플러스 원!":"z01"},raw={},buf={};
+const need=k=>raw[k]??=fetch('v/'+k+'.mp3').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).catch(()=>{delete raw[k];return null});
+async function voice(k){if(buf[k])return buf[k];const a=await Promise.race([need(k),wait(3500)]);if(!a)return null;try{return buf[k]=await ac.decodeAudioData(a.slice(0))}catch{return null}}
+let turn=0;
+async function speak(who,text,slow){hush();lv();if(typeof playStop==='function')playStop();const mt=++turn,id=VO[text];
+ if(id&&ac){const b=await voice(id+(slow&&who==='m'?'_s':''));if(mt!==turn)return;if(b){const q=who==='c'?other():maya;
+  return new Promise(res=>{const s=ac.createBufferSource(),an=ac.createAnalyser(),d=new Uint8Array(256);an.fftSize=256;s.buffer=b;s.connect(an).connect(ac.destination);ac.resume();let ok=0;
+   const iv=setInterval(()=>{an.getByteTimeDomainData(d);let p=0;for(const v of d)p=Math.max(p,Math.abs(v-128));q.talk=p>5?1:0},60);
+   const fin=()=>{if(ok)return;ok=1;clearInterval(iv);clearTimeout(to);q.talk=0;try{s.stop()}catch{}res()},to=setTimeout(fin,b.duration*1000+1500);s.onended=fin;hush=()=>{turn++;fin()};s.start()})}}const p=who==='c'?other():maya,est=text.length*190/(slow?.6:1)+700;let done=false;p.talk=1;
  const end=()=>{done=true;p.talk=0};
  await new Promise(res=>{const fin=()=>{if(!done){end();clearTimeout(to);res()}};let to=setTimeout(fin,est+(syn&&voices.length?2500:0));
   hush=()=>{try{syn?.cancel();tts?.stop()}catch{}fin()};
@@ -385,8 +394,8 @@ const SR=self.SpeechRecognition||self.webkitSpeechRecognition;let mic=!!SR;
 const norm=s=>s.replace(/2\s*개/g,'두개').replace(/1\s*개/g,'한개').replace(/[^가-힣]/g,'');
 function near(a,b){a=norm(a).normalize('NFD');b=norm(b).normalize('NFD');if(!a||!b)return 0;let d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const q=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]!==b[j-1]));p=q}}return 1-d[b.length]/Math.max(a.length,b.length)}
 let rec=null;
-function listen(){return new Promise(res=>{const got=[];let err='';rec=new SR;rec.lang='ko-KR';rec.interimResults=true;rec.maxAlternatives=5;const to=setTimeout(()=>{try{rec.stop()}catch{}},8000);
- rec.onresult=e=>{for(const r of e.results)for(const a of r)got.push(a.transcript);got.push([...e.results].map(r=>r[0].transcript).join(''))};rec.onerror=e=>err=e.error;rec.onend=()=>{clearTimeout(to);rec=null;res({got,err})};
+function listen(){route('auto');return new Promise(res=>{const got=[];let err='';rec=new SR;rec.lang='ko-KR';rec.interimResults=true;rec.maxAlternatives=5;const to=setTimeout(()=>{try{rec.stop()}catch{}},8000);
+ rec.onresult=e=>{for(const r of e.results)for(const a of r)got.push(a.transcript);got.push([...e.results].map(r=>r[0].transcript).join(''))};rec.onerror=e=>err=e.error;rec.onend=()=>{clearTimeout(to);rec=null;route('playback');res({got,err})};
  try{rec.start()}catch{clearTimeout(to);rec=null;res({got,err:'not-allowed'})}})}
 
 /* ---------- 내 목소리 녹음 (이 화면 안에만 있고 어디에도 저장·전송하지 않음) ---------- */
@@ -417,7 +426,7 @@ function btns(list){return new Promise(r=>{$('btns').innerHTML=list.map((b,i)=>`
 function gate(pt){tapAt=pt;$('tap').hidden=false;return new Promise(r=>$('tap').onclick=()=>{$('tap').hidden=true;tapAt=null;r()})}
 const act=(p,b,on)=>{p.bow=on&&b.bow?1:0;p.nod=on&&b.nod?1:0;p.tilt=on&&b.tilt?1:0;p.pose.R=on?(b.pose||b.p||'idle'):'idle'};
 const keep=()=>{try{sessionStorage.epiAt=JSON.stringify([mode,idx,Date.now()])}catch{}};
-async function start(md,from){recStop();playStop();const me=++run,dead=()=>me!==run;mode=md;watch=md===0;hush();try{rec?.abort()}catch{}tw.clear();$('home').hidden=true;$('play').hidden=false;$('tap').hidden=true;tapAt=null;$('fade').className='';if(from>=KS)reset();else{reset();seat()}maya.g.visible=watch;
+async function start(md,from){tone(1,0,.01,.0001);route('playback');for(const t in VO)need(VO[t]);recStop();playStop();const me=++run,dead=()=>me!==run;mode=md;watch=md===0;hush();try{rec?.abort()}catch{}tw.clear();$('home').hidden=true;$('play').hidden=false;$('tap').hidden=true;tapAt=null;$('fade').className='';if(from>=KS)reset();else{reset();seat()}maya.g.visible=watch;
  if(from===0||from===KS){show('c','');note();$('btns').innerHTML='';if(from===KS){snd.door();go('Fridge',0)}else go('Clerk',0)}
  else{for(let i=from>=KS?KS:0;i<from;i++)if(B[i].a){await fx[B[i].a](1);if(dead())return}go(from<KS||B.slice(0,from).some(b=>b.a==='pick2')||(from>KS+1&&from<KS+8)?'Clerk':'Fridge',0)}
  for(idx=from;idx<B.length;idx++){const b=B[idx],i=idx;$('prog').firstChild.style.width=(i<KS?(i+1)/KS:(i+1-KS)/(B.length-KS))*100+'%';note();$('btns').innerHTML='';
@@ -458,12 +467,12 @@ async function start(md,from){recStop();playStop();const me=++run,dead=()=>me!==
  if(dead())return;
  // 끝
  if(!done.includes(mode))done.push(mode);try{localStorage.epiStore=JSON.stringify(done);sessionStorage.removeItem('epiAt')}catch{}
- $('prog').firstChild.style.width='100%';show('m','원 플러스 원!');$('who').textContent='마야';note();const nx=mode<3?ST[mode+1]:null;const k=await btns([['rep','다시'],...(nx?[[nx[0],nx[1],'big']]:[['check','끝','big']])]);if(dead())return;
+ $('prog').firstChild.style.width='100%';show('m','원 플러스 원!');speak('m','원 플러스 원!');$('who').textContent='마야';note();const nx=mode<3?ST[mode+1]:null;const k=await btns([['rep','다시'],...(nx?[[nx[0],nx[1],'big']]:[['check','끝','big']])]);if(dead())return;
  pick='a';if(k==='다시')start(mode,0);else if(nx)start(mode+1,0);else home()}
 $('exit').onclick=home;
 $('back').onclick=()=>{let j=idx-1;const lo=idx>=KS?KS:0;while(j>lo&&(B[j].a==='toFridge'||!(B[j].c||B[j].tap)))j--;start(mode,Math.max(lo,j))};
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hush()});
-home();$('bar').style.width='100%';
+home();$('bar').style.width='100%';setTimeout(()=>{for(const t in VO)need(VO[t])},1500);
 // 마이크 허용으로 화면이 새로 열렸을 때 이어서
 try{const a=JSON.parse(sessionStorage.epiAt||'null');if(a&&Date.now()-a[2]<90000){const b=document.createElement('button');b.id='resume';b.textContent='이어서 하기';b.style.cssText='display:block;width:100%;margin-bottom:10px;border-radius:18px;background:#1d2433;color:#fff;font-size:20px;min-height:60px';b.onclick=()=>{b.remove();start(a[0],a[1])};$('scenes').before(b)}}catch{}
 </script>
