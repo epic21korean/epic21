@@ -76,7 +76,7 @@ import {RoundedBoxGeometry as RB} from 'three/addons/geometries/RoundedBoxGeomet
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 $('bar').style.width='60%';
-await Promise.race([Promise.all([document.fonts.load('40px "Black Han Sans"','편의점바나나우유'),document.fonts.load('700 40px "IBM Plex Sans KR"','편의점바나나우유')]),new Promise(r=>setTimeout(r,3500))]).catch(()=>{});
+await Promise.race([Promise.all([document.fonts.load('40px "Black Han Sans"','에피편의점 바나나우유 음료 직원 카드 꽂아 주세요 결제 완료 통과! 1+1 2,100원 ×2·'),document.fonts.load('700 40px "IBM Plex Sans KR"','에피편의점 바나나우유 음료 직원 카드 꽂아 주세요 결제 완료 통과! 1+1 2,100원 ×2·')]),new Promise(r=>setTimeout(r,3500))]).catch(()=>{});
 
 /* ---------- 3D 기본 ---------- */
 const R=new T.WebGLRenderer({canvas:$('c'),antialias:true});
