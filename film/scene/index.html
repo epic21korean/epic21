@@ -135,7 +135,7 @@ body[data-m=gap] #top,body[data-m=me] #top{grid-template-columns:minmax(0,max(38
 <script>
 (async()=>{
 let D;try{let k=location.hash.slice(1);try{k=k||localStorage.film_key||'';localStorage.film_key=k}catch(e){}
- const h=Uint8Array.from(atob(k.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),b=new Uint8Array(await(await fetch('scene.bin')).arrayBuffer()),K=await crypto.subtle.importKey('raw',h,'AES-GCM',false,['decrypt']);
+ const h=Uint8Array.from(atob(k.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),b=new Uint8Array(await(await fetch('scene.bin?ea96ae8b')).arrayBuffer()),K=await crypto.subtle.importKey('raw',h,'AES-GCM',false,['decrypt']);
  D=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},K,b.slice(12))))}catch(e){document.body.innerHTML='<p style="padding:40px 20px;text-align:center;font-weight:700">아직 공개 전인 영화입니다. 받은 주소를 끝까지 눌러 주세요.</p>';return}
 const blob=(x,t)=>new Blob([Uint8Array.from(atob(x),c=>c.charCodeAt(0))],{type:t}),$=q=>document.querySelector(q),NAMES={ko:'한국어',en:'English',vi:'Tiếng Việt',ru:'Русский',uz:'O‘zbekcha',mn:'Монгол',id:'Bahasa Indonesia'};
 let lang=0,mode='sing',p=null,ready=false,cur=-1,stopAt=0,wasPlaying=false,slow=false,nowKey='',begun=false;
