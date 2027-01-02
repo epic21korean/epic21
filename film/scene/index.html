@@ -117,7 +117,14 @@ body[data-m=gap] #top,body[data-m=me] #top{grid-template-columns:minmax(0,max(38
 @media(max-width:820px){#card .big{font-size:30px}#card .d{font-size:38px}h1{gap:7px;font-size:25px}h1 small{font-size:13px;padding:6px 7px;white-space:nowrap}#lang{max-width:42vw}#steps button{gap:5px;padding:4px 5px}#line{min-height:2.6em}}@media(max-width:360px){#card{gap:4px 12px}#card .big{font-size:25px}#card .d{font-size:32px}#steps button{font-size:14px;letter-spacing:-.03em}#steps b{width:22px;height:22px;line-height:22px;font-size:14px}}
 #ans,#stage #ans{flex-direction:column;align-items:center;gap:8px}#ans button,#stage #ans button{flex:none;width:min(460px,100%);min-height:54px;display:flex;align-items:center;justify-content:center;gap:10px;font-size:19px;padding:6px 12px;word-break:keep-all}#ans i,#ans i:not(.d){font-size:24px;line-height:1;flex:none}#ans .ok{background:var(--deep);color:#fff}
 @media(max-height:700px) and (max-width:820px){header .w{padding-block:5px}#steps{padding-bottom:6px}#steps button{min-height:44px}#line{font-size:26px;line-height:1.25}#song{padding:5px 0 4px}#clues{margin-bottom:3px}#clues span{width:44px;height:28px;font-size:16px}#who{font-size:13px;padding:1px 10px;margin:0}#mean{min-height:0;margin:0;font-size:16px;line-height:1.3}#how{font-size:14px;margin-bottom:2px}#how span{padding:3px 9px}#act{padding:8px 0}#guide{margin-bottom:6px;font-size:18px}#ans,#stage #ans{margin-bottom:6px;gap:5px}#ans button,#stage #ans button{min-height:44px;font-size:16px;padding:3px 8px}#ans i:not(.d){font-size:18px}#small{margin-top:7px}#small button{min-height:44px;padding:4px 14px}#big{min-height:54px;font-size:21px}#note{margin-top:5px;font-size:14px}#note.why{font-size:17px!important;line-height:1.3}}
-#note.why{font-size:20px;font-weight:900;color:#b3261e}</style>
+#note.why{font-size:20px;font-weight:900;color:#b3261e}
+#top3{display:flex;align-items:center;justify-content:center;gap:8px}#who{margin:0}#fav{min-height:44px;min-width:48px;font-size:28px;line-height:1;color:#a79f8c;padding:0 6px}#fav.on{color:#d4145f}#fav.on:active,#fav.pop{animation:pop .45s}
+#plus{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--low)}#plus button{background:#f6e3d3;font-weight:700;font-size:19px;min-height:60px;padding:8px;line-height:1.25}#plus button+button{background:#f3d9d6}
+#sheet{position:fixed;inset:0;z-index:20;background:#101412;color:#f0e7d0;overflow:auto;padding:14px 16px 40px}#sheet .in{width:min(760px,100%);margin:auto}#sheet header{background:none;display:flex;align-items:center;gap:12px;margin-bottom:14px}#sheet h2{margin-right:auto;font:700 clamp(24px,6vw,34px)/1.3 'Gowun Batang','Noto Serif KR',serif}#sheet .x{background:#2b322f;color:#fff;border-radius:24px;font-weight:700;padding:6px 18px}
+#sheet figure{margin:0 0 20px;background:#1b211e;border-radius:14px;overflow:hidden}#sheet figure img{display:block;width:100%;aspect-ratio:4/3}#sheet .r{display:flex;gap:8px;padding:10px;flex-wrap:wrap}#sheet .r button{flex:1 1 auto;background:#f0e7d0;color:#1d211f;border-radius:24px;font-weight:700;min-height:48px;padding:6px 14px}#sheet .r .h{flex:0 0 56px;background:none;color:#ff5f98;font-size:28px;padding:0}
+#sheet .q{font:700 clamp(25px,7vw,40px)/1.35 'Gowun Batang','Noto Serif KR',serif;text-align:center;margin:10px 0 20px;word-break:keep-all}#sheet .c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#sheet .c button{background:#f0e7d0;color:#1d211f;border-radius:16px;font-weight:900;font-size:clamp(16px,4.6vw,24px);padding:16px 4px;line-height:1.25;overflow-wrap:anywhere}#sheet .c i{display:block;font:normal clamp(52px,16vw,84px)/1.15 'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif}
+#sheet .b{display:grid;grid-template-columns:minmax(96px,auto) minmax(0,1fr) 52px;gap:8px 10px;align-items:center;font-weight:700;font-size:18px}#sheet .b u{text-decoration:none;display:block;height:30px;border-radius:6px;background:#56645c;min-width:4px}#sheet .b .me u{background:#d4145f}#sheet .b>div{display:contents}#sheet .n{margin-top:18px;font-size:19px;font-weight:900;text-align:center;color:#ffd9a0}#sheet .s{font-size:15px;color:#b9c2bc;text-align:center;margin:6px 0 0}#sheet h3{font-size:19px;margin:22px 0 10px}#sheet .k{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}#sheet .v{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;max-height:38vh;object-position:50% 20%}#sheet .k div{background:#1b211e;border-radius:10px;padding:10px 12px;font-weight:700}#sheet .k b{font-size:22px;display:block}
+</style>
 </head>
 <body>
 <header><div class="w"><h1>회자정리<small>1편</small></h1><select id="lang" aria-label="언어"></select></div></header>
@@ -125,17 +132,19 @@ body[data-m=gap] #top,body[data-m=me] #top{grid-template-columns:minmax(0,max(38
 <div class="band"><div id="steps" class="w"></div></div>
 <button id="now" hidden></button>
 <div id="stage"><div id="top" class="w"><div id="tv"><div id="credit" hidden></div></div></div>
-<section id="song"><div class="w"><div id="how" hidden></div><div id="dots" hidden></div><span id="who"></span><div id="line"></div><p id="mean"></p></div></section>
+<section id="song"><div class="w"><div id="how" hidden></div><div id="dots" hidden></div><div id="top3"><span id="who"></span><button id="fav" aria-pressed="false">♡</button></div><div id="line"></div><p id="mean"></p></div></section>
 <section id="act"><div class="w"><p id="guide"></p><button id="gnow" hidden></button><div id="ans" hidden></div><div id="lv" hidden><i></i></div><button id="big"></button><div id="small"></div><p id="note"></p></div></section></div>
 <details id="gram"><summary></summary><section id="gl"><div class="w"></div></section></details>
+<div id="plus"><button data-s="fav"></button><button data-s="vote"></button></div>
 <details id="more"><summary></summary><section id="words"><div class="w"><div id="grid"></div></div></section><section id="lyr"><div class="w"><ol></ol></div></section></details>
 </main>
 <footer><div class="w">에픽21 시네마 · 영화로 배우는 한국어 · 시험 화면</div></footer>
+<div id="sheet" role="dialog" aria-modal="true" hidden></div>
 <div id="card" role="dialog" aria-modal="false" hidden></div>
 <script>
 (async()=>{
 let D;try{let k=location.hash.slice(1);try{k=k||localStorage.film_key||'';localStorage.film_key=k}catch(e){}
- const h=Uint8Array.from(atob(k.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),b=new Uint8Array(await(await fetch('scene.bin?ea96ae8b')).arrayBuffer()),K=await crypto.subtle.importKey('raw',h,'AES-GCM',false,['decrypt']);
+ const h=Uint8Array.from(atob(k.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),b=new Uint8Array(await(await fetch('scene.bin?4498d874')).arrayBuffer()),K=await crypto.subtle.importKey('raw',h,'AES-GCM',false,['decrypt']);
  D=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},K,b.slice(12))))}catch(e){document.body.innerHTML='<p style="padding:40px 20px;text-align:center;font-weight:700">아직 공개 전인 영화입니다. 받은 주소를 끝까지 눌러 주세요.</p>';return}
 const blob=(x,t)=>new Blob([Uint8Array.from(atob(x),c=>c.charCodeAt(0))],{type:t}),$=q=>document.querySelector(q),NAMES={ko:'한국어',en:'English',vi:'Tiếng Việt',ru:'Русский',uz:'O‘zbekcha',mn:'Монгол',id:'Bahasa Indonesia'};
 let lang=0,mode='sing',p=null,ready=false,cur=-1,stopAt=0,wasPlaying=false,slow=false,nowKey='',begun=false;
@@ -168,7 +177,7 @@ function line(i){
   return`<button data-j="${j}" class="${hide?'q':''}">`+[...w.w].map(c=>{if(!/[가-힣]/.test(c))return`<span>${c}</span>`;const g=n>=W.v.length,t=w.s[n++];return`<s data-t="${t}" style="--c:var(--${g?'gra':'voc'})">${c}</s>`}).join('')+'</button>'}).join('');
  const S=[...$('#line').querySelectorAll('s')];S.forEach((e,k)=>{e.t=+e.dataset.t;const nx=S[k+1]?+S[k+1].dataset.t:l.b;e.d=Math.max(.08,Math.min(nx-e.t,.42))});line.S=S;
  $('#mean').textContent=M(l.m);const w=$('#who');w.className=l.who;w.textContent=(l.who==='me'?'🪖 ':'🕵️ ')+u(l.who==='me'?'do':'det')+(mode==='me'&&l.who==='me'?' = '+u('me'):'');
- document.querySelectorAll('#lyr button').forEach((b,k)=>b.classList.toggle('on',k===i))}
+ heart();document.querySelectorAll('#lyr button').forEach((b,k)=>b.classList.toggle('on',k===i))}
 function ask(on){const q=Q[QL[qi]],b=$('#ans');b.hidden=!on;if(on)b.innerHTML=q.o.map(n=>{const[e,w]=q.c[n];return`<button data-k="${n}" ${bad.has(n)?'disabled':''} lang="ko">${bad.size?`<i>${e}</i>`:''}<span>${w}</span></button>`}).join('')}
 const endOf=i=>Math.min(D.L[i].b+.35,(D.L[i+1]?.w[0].s[0]??999)-.15);
 function show(k){if(k===nowKey)return;nowKey=k;const W=D.W[k];$('#now').innerHTML=`${em(k)}<div><b>${sp(k)}</b><br><span>${M(W.m)}</span></div>`}
@@ -186,6 +195,33 @@ function paint(){
  ui();
  voice(t)}
 (function f(){try{paint()}catch(e){console.error(e)}requestAnimationFrame(f)})();
+
+/* 명대사 모음: 고른 줄 번호만 이 휴대폰에 적어 둔다(LMS에서는 학생 계정에) */
+let fav=[],pick=null;try{fav=JSON.parse(localStorage.film_fav||'[]').filter(i=>D.L[i]);const v=localStorage.film_vote;pick=v&&D.V.o[v]?+v:null}catch(e){}
+const keep=()=>{try{localStorage.film_fav=JSON.stringify(fav);pick===null?localStorage.removeItem('film_vote'):localStorage.film_vote=pick}catch(e){}};
+function heart(){const on=fav.includes(cur),b=$('#fav');b.textContent=on?'♥':'♡';b.className=on?'on':'';b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',u('fav'));$('#plus [data-s=fav]').textContent='💬 '+u('fav')+(fav.length?' '+fav.length:'');$('#plus [data-s=vote]').textContent='🔎 '+u('vote')}
+$('#fav').onclick=()=>{fav=fav.includes(cur)?fav.filter(i=>i!==cur):[...fav,cur];keep();heart();if(fav.includes(cur))$('#fav').classList.add('pop')};
+const plain=i=>D.L[i].w.map(w=>w.w).join(' ');
+function picture(i){   // 장면 + 대사 + 번역 한 장
+ const l=D.L[i],m=(l.a+l.b)/2,k=D.SH.findIndex(h=>m<h[1]),h=D.SH[k<0?D.SH.length-1:k],e=im[D.SH.indexOf(h)],C=document.createElement('canvas'),x=C.getContext('2d'),W=C.width=1200,H=C.height=900,z=Math.max(1,(h[3][2]+h[4][2])/2),sh=e.naturalHeight/z,sw=sh*W/H,cx=(h[3][0]+h[4][0])/2*e.naturalWidth,cy=(h[3][1]+h[4][1])/2*e.naturalHeight,cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+ x.drawImage(e,cl(cx-sw/2,0,e.naturalWidth-sw),cl(cy-sh/2,0,e.naturalHeight-sh),sw,sh,0,0,W,H);const g=x.createLinearGradient(0,H*.38,0,H);g.addColorStop(0,'#0b0d0c00');g.addColorStop(.55,'#0b0d0cd9');g.addColorStop(1,'#0b0d0c');x.fillStyle=g;x.fillRect(0,H*.38,W,H);
+ const S="'Gowun Batang','Noto Serif KR',serif",N="'Noto Sans KR','Noto Sans',sans-serif",wrap=(t,f,w)=>{x.font=f;const o=[''];for(const q of t.split(' ')){const s=(o.at(-1)+' '+q).trim();if(x.measureText(s).width>w&&o.at(-1))o.push(q);else o[o.length-1]=s}return o};
+ const a=wrap(plain(i),'700 76px '+S,W-120),b=lang<0?[]:wrap(M(l.m),'500 38px '+N,W-140);let y=H-70-b.length*50-a.length*96+40;x.textAlign='center';x.fillStyle='#fff8e6';x.font='700 76px '+S;for(const t of a){x.fillText(t,W/2,y);y+=96}x.fillStyle='#e3d8bd';x.font='500 38px '+N;y-=26;for(const t of b){x.fillText(t,W/2,y);y+=50}
+ x.textAlign='left';x.font='700 34px '+S;x.fillStyle='#f0e7d0';x.shadowColor='#000';x.shadowBlur=12;x.fillText('회자정리 1편',40,62);x.textAlign='right';x.font='700 26px '+N;x.fillText('에픽21 시네마',W-40,58);return C}
+const shown=()=>!$('#sheet').hidden;let kind2='';
+async function sheet(k){kind2=k;if(ready){quit();p.pauseVideo()}const s=$('#sheet');s.hidden=false;const head=`<header><h2>${k==='fav'?'💬 '+u('fav'):'🔎 '+u('vote')}</h2><button class="x" data-x="1">✕ ${u('x')}</button></header>`;
+ if(k==='fav'){s.innerHTML=`<div class="in">${head}${fav.length?'':`<p class="n">${u('favh')}</p>`}<div id="fl"></div></div>`;try{await Promise.all([document.fonts.load("700 76px 'Gowun Batang'",plain(0)),document.fonts.load("500 38px 'Noto Sans KR'")])}catch(e){}
+  if(kind2!=='fav'||!shown())return;$('#fl').innerHTML=fav.map(i=>`<figure><img alt="${plain(i)}" src="${picture(i).toDataURL('image/jpeg',.9)}"><div class="r"><button data-at="${i}">▶ ${u('see')}</button><button data-dl="${i}">⬇ ${u('save')}</button><button class="h" data-un="${i}" aria-label="${u('fav')}">♥</button></div></figure>`).join('')}
+ else if(pick===null)s.innerHTML=`<div class="in">${head}<img class="v" alt="" src="data:image/jpeg;base64,${D.img.bench}"><p class="q">${u('vq')}</p><div class="c">${D.V.o.map(([e,n],i)=>`<button data-v="${i}"><i>${e}</i>${u(n)}</button>`).join('')}</div></div>`;
+ else{const nm=c=>{try{return new Intl.DisplayNames([LS[lang+1]],{type:'region'}).of(c)}catch(e){return c}};
+  s.innerHTML=`<div class="in">${head}<img class="v" alt="" src="data:image/jpeg;base64,${D.img.bench}"><p class="q">${u('vq')}</p><p class="n" style="margin:0 0 6px">${u('vm')}: ${D.V.o[pick][0]} ${u(D.V.o[pick][1])}</p><h3>${u('vr')}</h3><p class="s" style="text-align:left;margin:-6px 0 10px">${u('vx')}</p><div class="b">${D.V.o.map(([e,n],i)=>`<div class="${i===pick?'me':''}"><span>${e} ${u(n)}</span><u style="width:${D.V.r[i]}%"></u><span>${D.V.r[i]}%</span></div>`).join('')}</div><h3>🌏</h3><div class="k">${D.V.c.map(([c,o,v])=>`<div>${nm(c)}<b>${D.V.o[o][0]} ${v}%</b></div>`).join('')}</div><p class="n">🎬 ${u('vn')}</p><div class="r" style="justify-content:center"><button data-re="1" style="flex:0 1 auto">${u('va')}</button></div></div>`}
+ s.scrollTop=0;s.querySelector('.x').focus({preventScroll:true});ui(true)}
+$('#sheet').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.x)$('#sheet').hidden=true;else if(d.v){pick=+d.v;keep();sheet('vote')}else if(d.re){pick=null;keep();sheet('vote')}else if(d.un){fav=fav.filter(i=>i!==+d.un);keep();heart();sheet('fav')}
+ else if(d.at){$('#sheet').hidden=true;jump(+d.at);scrollTo({top:0})}
+ else if(d.dl)picture(+d.dl).toBlob(async B=>{const f=new File([B],`회자정리_명대사_${+d.dl+1}.jpg`,{type:'image/jpeg'});if(matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]})}catch(x){}return}const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)},'image/jpeg',.92)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&shown())$('#sheet').hidden=true});
+$('#plus').onclick=e=>{const b=e.target.closest('button');if(b)sheet(b.dataset.s)};
 
 /* 문법 */
 const hi=t=>t.replace(/\{(.+?)\}/g,'<u>$1</u>');
@@ -230,13 +266,14 @@ function ui(force){const on=playing(),me=vs||(snd?'have':'');const st=[mode,on,m
   else if(me==='rec'){g='🎤 '+u('sing');b='■ '+u('stop');a='rec';cls='on'}
   else if(me==='mix'){g='🎧';b='…'}
   else if(me==='watch'){g='🎧 '+u('play');b='⏸ '+u('pause');a='quit';cls='on';s=[['late','◀ '+u('late')],['early',u('early')+' ▶']]}
+  else if(snd&&seen){g='👏 '+u('good');b='🔎 '+u('vote')+' ➜';a='vote';s=[['watch','▶ '+u('mine')],['rec','🎤 '+u('redo')]]}
   else if(snd){g='👏 '+u('good');b='▶ '+u('play');a='watch';s=[['rec','🎤 '+u('redo')]]}
   else if(heard){g=u('g4');b='🎤 '+u('rec');a='rec';s=[['pre','▶ '+u('pre')]];n=u('ear')}
   else{g=u('g3');b='▶ '+u('pre');a='pre';s=[['rec','🎤 '+u('rec')]];n=u('priv')}}
  const H=$('#how');H.hidden=mode!=='me';if(mode==='me'){const k=micErr?1:me==='arm'||me==='rec'?1:['watch','have','mix'].includes(me)?2:me==='pre'?0:heard?1:0;H.innerHTML=[['👀','s1'],['🎤','s3'],['🎬','mine']].map(([e,x],i)=>`<span class="${i===k?'on':''}">${e} ${u(x)}</span>`).join('<b>›</b>')}
  $('#guide').textContent=g;$('#guide').hidden=mode==='sing'&&begun&&!doneSing;$('#gnow').hidden=!$('#guide').hidden;$('#guide').className=/^🎤 \d$/.test(g)?'n':'';const B=$('#big');B.hidden=!b;B.textContent=ready?b:'…';B.disabled=!ready;B.dataset.a=a;B.className=cls||(a==='rec'&&mode==='me'&&!vs?'go':'');$('#note').className=doneGap&&mode==='gap'?'why':'';const C=$('#credit');C.hidden=!(seen&&mode==='me'&&!vs);if(!C.hidden)C.innerHTML=`<p><span>${u('do')}</span><b>🎤 ${u('me')}</b></p><p><span>${u('det')}</span><span>EPIC21</span></p>`;$('#lv').hidden=me!=='rec';
  $('#small').innerHTML=s.map(([a,t,x])=>`<button data-a="${a}" ${x===undefined?'':`aria-pressed="${x}"`}>${t}</button>`).join('');$('#note').textContent=n}
-const ACT={start(){line(0);begun=true;seek(0)},pp(){playing()?p.pauseVideo():p.playVideo()},re(){play(cur)},slow(){T();slow=!slow;rate(slow?.75:1)},startq(){line(0);play(0)},gap(){go('gap')},me(){go('me')},again1(){go('sing')},again2(){go('gap')},rec,watch,pre(){quit();micErr=false;begun=true;rate(1);line(D.cho[0]);pressT=performance.now();vs='pre';seek(V0-1)},quit(){p.pauseVideo();quit()},late(){shift(.1)},early(){shift(-.1)}};
+const ACT={vote(){sheet('vote')},start(){line(0);begun=true;seek(0)},pp(){playing()?p.pauseVideo():p.playVideo()},re(){play(cur)},slow(){T();slow=!slow;rate(slow?.75:1)},startq(){line(0);play(0)},gap(){go('gap')},me(){go('me')},again1(){go('sing')},again2(){go('gap')},rec,watch,pre(){quit();micErr=false;begun=true;rate(1);line(D.cho[0]);pressT=performance.now();vs='pre';seek(V0-1)},quit(){p.pauseVideo();quit()},late(){shift(.1)},early(){shift(-.1)}};
 $('#act').onclick=e=>{const b=e.target.closest('button');if(!b||!ready||!b.dataset.a)return;if(open())close();ACT[b.dataset.a]();ui()};
 $('#steps').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.m)};
 $('#grid').onclick=e=>{const b=e.target.closest('button');if(b){const[l,j]=first(b.dataset.k);card(b.dataset.k,...span(l,j))}};
@@ -281,7 +318,7 @@ function draw(){document.body.dataset.m=mode;
  $('#gram summary').textContent='📘 '+u('gt')+' '+Object.keys(D.GL).length;$('#gl .w').innerHTML=Object.keys(D.GL).map(k=>les(k)).join('');$('#more summary').textContent='📖 '+u('more');$('#grid').innerHTML=ks.map(k=>`<button data-k="${k}">${em(k)}<b>${D.W[k].b}</b>${wd(M(D.W[k].m))}</button>`).join('');
  $('#lyr ol').innerHTML=D.L.map((l,i)=>`<li><button data-i="${i}"><b>${l.w.map(w=>w.w).join(' ')}</b><span>${M(l.m)}</span></button></li>`).join('');
  line(Math.max(0,cur));if(!$('#ans').hidden)ask(true);{const g=gk||D.L.flatMap(l=>l.w).find(w=>D.W[w.k].k).k;gk='';gnow(g)}ui(true)}
-$('#lang').onchange=e=>{lang=+e.target.value;try{localStorage.kara_lang=LS[lang+1]}catch(x){}draw()};
+$('#lang').onchange=e=>{$('#sheet').hidden=true;lang=+e.target.value;try{localStorage.kara_lang=LS[lang+1]}catch(x){}draw()};
 draw();
 p=film;const rdy=()=>{ready=true;lastV=-1};A.readyState>0?rdy():A.onloadedmetadata=rdy;A.load();
 window.K={T,D,Q,QL,get s(){return{vs,cur,mode,qi,begun,right,doneSing,doneGap,stopAt,t0,slow,ready,have:!!snd,inst:!!src,buf:!!buf,going,lat}},get au(){return au},clock};
