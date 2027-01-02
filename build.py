@@ -589,7 +589,7 @@ def main():
                     urls.append(f"{site_url}/{sub}/" + ('' if fn == 'index.html' else fn))
 
     # LMS 소개 페이지(정책 쪽은 뺌)도 구글에 알린다 (2026-12-29)
-    urls += [f"{site_url}/lms/{n}.html" for n in ('en', 'ko', 'id', 'mn', 'km', 'univ') if os.path.exists(os.path.join(HERE, 'lms', n + '.html'))]
+    urls += [f"{site_url}/lms/{n}.html" for n in ('en', 'ko', 'th', 'ja', 'vi', 'bn', 'ne', 'id', 'mn', 'km', 'my', 'uz', 'ru', 'si', 'ur', 'univ') if os.path.exists(os.path.join(HERE, 'lms', n + '.html'))]
 
     today = datetime.date.today().isoformat()
     with open(os.path.join(HERE, 'sitemap.txt'), 'w', encoding='utf-8') as f:

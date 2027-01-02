@@ -1233,3 +1233,13 @@ https://epic21korean.github.io/epic21/lms/id.html
 https://epic21korean.github.io/epic21/lms/mn.html
 https://epic21korean.github.io/epic21/lms/km.html
 https://epic21korean.github.io/epic21/lms/univ.html
+https://epic21korean.github.io/epic21/lms/th.html
+https://epic21korean.github.io/epic21/lms/ja.html
+https://epic21korean.github.io/epic21/lms/vi.html
+https://epic21korean.github.io/epic21/lms/bn.html
+https://epic21korean.github.io/epic21/lms/ne.html
+https://epic21korean.github.io/epic21/lms/my.html
+https://epic21korean.github.io/epic21/lms/uz.html
+https://epic21korean.github.io/epic21/lms/ru.html
+https://epic21korean.github.io/epic21/lms/si.html
+https://epic21korean.github.io/epic21/lms/ur.html

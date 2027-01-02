@@ -420,8 +420,7 @@ dialog.ldlg.appdlg{max-width:min(440px,calc(100vw - 24px))}
 /* ── 아래 ── */
 .about{margin-top:64px;padding-top:24px;border-top:1.5px solid var(--grid-soft);display:grid;gap:8px;color:var(--ink-soft);font-size:14px;max-width:48em}
 .about h2{font-size:15px;color:var(--ink)}
-.lmsln{display:flex;align-items:center;gap:12px;max-width:44em;margin-top:18px;padding:11px 14px;border:1.5px solid var(--grid-soft);border-radius:12px;color:var(--ink);text-decoration:none;line-height:1.4}
-.lmsln:hover{border-color:currentColor}.lmsln .i{font-size:22px;flex:none}.lmsln b{display:block;font-size:14.5px}.lmsln small{display:block;font-size:13px;color:var(--ink-soft)}.lmsln .g{margin-inline-start:auto;flex:none}[dir=rtl] .lmsln .g{transform:scaleX(-1)}
+.lmsln{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center;max-width:44em;margin-top:22px;padding:22px 22px 20px;border-radius:14px;background:#18202C;color:#fff;line-height:1.45}.lmsln .i{font-size:40px;line-height:1}.lmsln b{display:block;font-size:20px}.lmsln small{display:block;font-size:16px;color:#D9DFE8;margin-top:4px}.lmsln .go{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.lmsln a{display:inline-flex;align-items:center;min-height:48px;padding:10px 18px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none;background:#FFCB7D;color:#18202C}.lmsln a.r{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}.lmsln a:hover{background:#fff;color:#18202C}
 footer{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--ink-soft);font-size:13px}
 footer a{color:var(--ink-soft)}
 
@@ -602,7 +601,7 @@ details.ax>*:not(summary){margin-inline:14px}
     <span class="cg" aria-hidden="true">→</span>
   </a>
   </div>
-  <a class="lmsln" href="../lms/en.html" data-goatcounter-click="lms/hub"><span class="i" aria-hidden="true">🏫</span><span><b>Vous dirigez une agence d’études à l’étranger ou une école de coréen ?</b><small>Cours en ligne pour vos élèves : TOPIK 2 en 100 jours, TOPIK 4 en 300 jours</small></span><span class="g" aria-hidden="true">→</span></a>
+  <div class="lmsln"><span class="i" aria-hidden="true">🏫</span><span><b>Vous dirigez une agence d’études à l’étranger ou une école de coréen ?</b><small>Cours en ligne pour vos élèves : TOPIK 2 en 100 jours, TOPIK 4 en 300 jours</small></span><span class="go"><a href="../lms/en.html" data-goatcounter-click="lms/hub">Ask for the guide →</a><a class="r" href="../lms/en.html#recommend" data-goatcounter-click="lms/recommend">Recommend it to my teacher</a></span></div>
   
 </header>
 
