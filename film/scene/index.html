@@ -106,7 +106,8 @@ body[data-m=gap] #top,body[data-m=me] #top{grid-template-columns:minmax(0,max(38
 @media(min-width:821px){.band{padding-bottom:6px}#stage{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:1fr auto;width:min(1400px,100%);margin:auto;background:#fffdf6;min-height:min(560px,70vh)}#stage #top,body[data-m] #stage #top{grid-row:1/3;display:block;padding:0;align-self:center;background:none}#tv{border-radius:0}#stage{background:linear-gradient(90deg,#101412 56.52%,#fffdf6 0)}#song{display:flex;align-items:center;padding:14px 0}#act{position:static}#line{font-size:clamp(30px,3.3vw,46px)}#ans{flex-wrap:nowrap}#ans button{flex:1 1 0;width:auto;padding:8px 6px}#guide{font-size:clamp(19px,1.8vw,24px)}#small{flex-wrap:wrap}}
 @media(max-width:820px){#top,body[data-m] #top,body:not([data-m=sing]) #top{grid-template-columns:minmax(0,1fr);padding:0}.band{border-bottom-width:5px}#song{border-top:0}#line{font-size:clamp(28px,8.6vw,48px)}#clues span{width:50px;height:36px;font-size:18px}#ans i:not(.d){font-size:36px}#who{font-size:15px;padding:2px 12px}}
 @media(max-width:820px){#card .big{font-size:30px}#card .d{font-size:38px}h1{gap:7px;font-size:25px}h1 small{font-size:13px;padding:6px 7px;white-space:nowrap}#lang{max-width:42vw}#steps button{gap:5px;padding:4px 5px}#line{min-height:2.6em}}@media(max-width:360px){#card{gap:4px 12px}#card .big{font-size:25px}#card .d{font-size:32px}#steps button{font-size:14px;letter-spacing:-.03em}#steps b{width:22px;height:22px;line-height:22px;font-size:14px}}
-@media(max-height:700px) and (max-width:820px){header .w{padding-block:5px}#steps{padding-bottom:6px}#steps button{min-height:44px}#line{font-size:26px;line-height:1.25}#song{padding:5px 0 4px}#clues{margin-bottom:3px}#clues span{width:44px;height:28px;font-size:16px}#who{font-size:13px;padding:1px 10px;margin:0}#mean{min-height:0;margin:0;font-size:16px;line-height:1.3}#how{font-size:14px;margin-bottom:2px}#how span{padding:3px 9px}#act{padding:8px 0}#guide{margin-bottom:6px;font-size:18px}#ans{margin-bottom:6px}#ans button{font-size:13px;line-height:1.2;padding:4px}#ans i:not(.d){font-size:28px;line-height:1.15}#small{margin-top:7px}#small button{min-height:44px;padding:4px 14px}#big{min-height:54px;font-size:21px}#note{margin-top:5px;font-size:14px}#note.why{font-size:17px!important;line-height:1.3}}
+#ans,#stage #ans{flex-direction:column;align-items:center;gap:8px}#ans button,#stage #ans button{flex:none;width:min(460px,100%);min-height:54px;display:flex;align-items:center;justify-content:center;gap:10px;font-size:19px;padding:6px 12px;word-break:keep-all}#ans i,#ans i:not(.d){font-size:24px;line-height:1;flex:none}#ans .ok{background:var(--deep);color:#fff}
+@media(max-height:700px) and (max-width:820px){header .w{padding-block:5px}#steps{padding-bottom:6px}#steps button{min-height:44px}#line{font-size:26px;line-height:1.25}#song{padding:5px 0 4px}#clues{margin-bottom:3px}#clues span{width:44px;height:28px;font-size:16px}#who{font-size:13px;padding:1px 10px;margin:0}#mean{min-height:0;margin:0;font-size:16px;line-height:1.3}#how{font-size:14px;margin-bottom:2px}#how span{padding:3px 9px}#act{padding:8px 0}#guide{margin-bottom:6px;font-size:18px}#ans,#stage #ans{margin-bottom:6px;gap:5px}#ans button,#stage #ans button{min-height:44px;font-size:16px;padding:3px 8px}#ans i:not(.d){font-size:18px}#small{margin-top:7px}#small button{min-height:44px;padding:4px 14px}#big{min-height:54px;font-size:21px}#note{margin-top:5px;font-size:14px}#note.why{font-size:17px!important;line-height:1.3}}
 #note.why{font-size:20px;font-weight:900;color:#b3261e}</style>
 </head>
 <body>
@@ -115,7 +116,7 @@ body[data-m=gap] #top,body[data-m=me] #top{grid-template-columns:minmax(0,max(38
 <div class="band"><div id="steps" class="w"></div></div>
 <button id="now" hidden></button>
 <div id="stage"><div id="top" class="w"><div id="tv"><div id="credit" hidden></div></div></div>
-<section id="song"><div class="w"><div id="how" hidden></div><div id="clues" hidden></div><div id="dots" hidden></div><span id="who"></span><div id="line"></div><p id="mean"></p></div></section>
+<section id="song"><div class="w"><div id="how" hidden></div><div id="dots" hidden></div><span id="who"></span><div id="line"></div><p id="mean"></p></div></section>
 <section id="act"><div class="w"><p id="guide"></p><div id="ans" hidden></div><div id="lv" hidden><i></i></div><button id="big"></button><div id="small"></div><p id="note"></p></div></section></div>
 <details><summary></summary><section id="words"><div class="w"><div id="grid"></div></div></section><section id="lyr"><div class="w"><ol></ol></div></section></details>
 </main>
@@ -145,27 +146,28 @@ function T(){if(!ready)return 0;const v=p.getCurrentTime()||0,n=performance.now(
 const seek=(t,go=true)=>{if(!ready)return;t=Math.max(0,t);p.seekTo(t,true);bv=t;bt=performance.now();lastV=-1;if(go)p.playVideo()};
 D.L.forEach((l,k)=>{const q=D.L[k-1];l.in=q?Math.min(l.w[0].s[0]-.05,Math.max(l.a-.3,q.w.at(-1).s.at(-1)+.3)):0});   // 앞줄의 마지막 글자가 다 차오른 뒤에 줄을 바꾼다
 draw_film(D.F0);const at=t=>{let i=0;D.L.forEach((l,k)=>{if(t>=l.in)i=k});return i};
-const Q=D.L.map((l,i)=>{const q=D.Q[i],o=q.o.map((x,n)=>[(n*2+i*4+1)%7,n]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);return{j:q.j,a:0,o,c:q.o,t:q.t}});
-const QL=D.L.map((l,i)=>i);let qi=0,right=false,doneSing=false,doneGap=false,bad=new Set();
+/* 다음 말: 대사가 나오기 전에 멈추고 고르게 한다. 고르면 영화가 이어져 배우가 정답을 말한다 */
+const Q=D.L.map((l,i)=>{const c=D.Q[i];return c&&{c,o:[0,1,2].map(n=>[(n*2+i*3)%5,n]).sort((x,y)=>x[0]-y[0]).map(x=>x[1])}});
+const QL=[1,2,3,4];let qi=0,right=false,doneSing=false,doneGap=false,bad=new Set();
 const asking=()=>mode==='gap'&&!right&&!doneGap;
 const em=k=>{const e=D.W[k].e;return`<i${['🚗💥'].includes(e)?' class="d"':''}>${e}</i>`},wd=t=>`<span lang="${LS[lang+1]}"${t.split(/[ ,]/).some(x=>x.length>10)?' class="l"':''}>${t}</span>`;
 const sp=(k,cls=1)=>{const w=D.W[k];return`<span class="v">${w.v}</span>${w.g?`<span class="g">${w.g}</span>`:''}`};
 function line(i){
  cur=i;const l=D.L[i];
- $('#line').innerHTML=l.w.map((w,j)=>{const W=D.W[w.k];let n=0;const hide=asking()&&i===QL[qi]&&Q[i].j===j&&!$('#ans').hidden;
+ $('#line').innerHTML=l.w.map((w,j)=>{const W=D.W[w.k];let n=0;const hide=false;
   return`<button data-j="${j}" class="${hide?'q':''}">`+[...w.w].map(c=>{if(!/[가-힣]/.test(c))return`<span>${c}</span>`;const g=n>=W.v.length,t=w.s[n++];return`<s data-t="${t}" style="--c:var(--${g?'gra':'voc'})">${c}</s>`}).join('')+'</button>'}).join('');
  const S=[...$('#line').querySelectorAll('s')];S.forEach((e,k)=>{e.t=+e.dataset.t;const nx=S[k+1]?+S[k+1].dataset.t:l.b;e.d=Math.max(.08,Math.min(nx-e.t,.42))});line.S=S;
- $('#mean').textContent=mode==='gap'&&!right?'':M(l.m);const w=$('#who');w.className=l.who;w.textContent=(l.who==='me'?'🪖 ':'🕵️ ')+u(l.who==='me'?'do':'det')+(mode==='me'&&l.who==='me'?' = '+u('me'):'');
+ $('#mean').textContent=M(l.m);const w=$('#who');w.className=l.who;w.textContent=(l.who==='me'?'🪖 ':'🕵️ ')+u(l.who==='me'?'do':'det')+(mode==='me'&&l.who==='me'?' = '+u('me'):'');
  document.querySelectorAll('#lyr button').forEach((b,k)=>b.classList.toggle('on',k===i))}
-function ask(on){const q=Q[QL[qi]],b=$('#ans');b.hidden=!on;if(on)b.innerHTML=q.o.map(n=>{const[e,w]=q.c[n];return`<button data-k="${n}" ${bad.has(n)?'disabled':''}><i>${e}</i>${wd(w[lang+1])}</button>`}).join('')}
+function ask(on){const q=Q[QL[qi]],b=$('#ans');b.hidden=!on;if(on)b.innerHTML=q.o.map(n=>{const[e,w]=q.c[n];return`<button data-k="${n}" ${bad.has(n)?'disabled':''} lang="ko">${bad.size?`<i>${e}</i>`:''}<span>${w}</span></button>`}).join('')}
 const endOf=i=>Math.min(D.L[i].b+.35,(D.L[i+1]?.w[0].s[0]??999)-.15);
 function show(k){if(k===nowKey)return;nowKey=k;const W=D.W[k];$('#now').innerHTML=`${em(k)}<div><b>${sp(k)}</b><br><span>${M(W.m)}</span></div>`}
 function paint(){
  if(!ready)return;const t=clock()??T();draw_film(t);
  if(stopAt&&t>=stopAt){stopAt=0;p.pauseVideo()}
- const i=open()?cur:mode==='gap'&&!doneGap?QL[qi]:mode==='me'?(vs?Math.max(D.cho[0],Math.min(D.cho[1],at(t))):cur):at(t);if(i!==cur)line(i);
+ const i=open()?cur:mode==='gap'&&!doneGap?Math.min(at(t),QL[qi]):mode==='me'?(vs?Math.max(D.cho[0],Math.min(D.cho[1],at(t))):cur):at(t);if(i!==cur)line(i);
  const l=D.L[cur];
- if(asking()&&!open()&&playing()&&!stopAt&&t>=endOf(cur)){p.pauseVideo();ask(true);line(cur)}
+ if(asking()&&!open()&&playing()&&!stopAt&&cur===QL[qi]&&t>=endOf(cur)){p.pauseVideo();if(qi===QL.length-1)doneGap=true;else ask(true)}
  if(mode==='sing'&&!doneSing&&!open()&&(t>=Math.min(999,D.L.at(-1).b+1)||begun&&p.getPlayerState()===0)){doneSing=true;p.pauseVideo()}
  for(const e of line.S)e.style.setProperty('--p',Math.max(0,Math.min(1,(t-e.t)/e.d))*100+'%');
  let k=null;l.w.forEach((w,j)=>{if(t>=w.s[0]-.05)k=w.k});
@@ -189,23 +191,22 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#card').hidden)close()})
 $('#line').onclick=e=>{const b=e.target.closest('button');if(!b||b.classList.contains('q'))return;const j=+b.dataset.j,l=D.L[cur];card(l.w[j].k,...span(l,j))};
 $('#now').onclick=()=>{if(nowKey){const[l,j]=first(nowKey);card(nowKey,...span(l,j))}};
 $('#ans').onclick=e=>{const b=e.target.closest('button');if(!b||right)return;const q=Q[QL[qi]];
- if(+b.dataset.k!==q.a){bad.add(+b.dataset.k);b.disabled=true;play(QL[qi]);return}   // 틀리면 그 줄을 다시 들려준다
- right=true;ask(false);line(QL[qi]);$('#line').children[q.j].classList.add('pop');if(ready)p.pauseVideo();
- setTimeout(()=>{if(mode!=='gap'||!right)return;right=false;bad.clear();if(++qi>=QL.length){qi=QL.length-1;doneGap=true;return}line(QL[qi]);play(QL[qi])},1500)};
+ if(+b.dataset.k){bad.add(+b.dataset.k);ask(true);play(QL[qi]);return}   // 틀리면 앞 대사를 다시 들려주고 그림 도움을 보인다
+ right=true;b.classList.add('ok');setTimeout(()=>{if(mode!=='gap'||!right)return;right=false;bad.clear();ask(false);qi++;line(QL[qi]);play(QL[qi])},900)};
 const play=i=>{begun=true;seek(D.L[i].a-.15)};
 const jump=i=>{if(mode!=='sing')go('sing');if(open()){$('#card').hidden=true;stopAt=0;rate(slow?.75:1)}doneSing=false;line(i);play(i)};
 /* 세 걸음: 한 번에 할 일 하나, 큰 단추 하나 */
-function go(m){quit();if(open()){$('#card').hidden=true;stopAt=0;wasPlaying=false}mode=m;begun=false;ask(false);qi=0;right=false;bad.clear();doneSing=doneGap=heard=false;rate(slow&&m!=='me'?.75:1);if(ready&&playing())p.pauseVideo();draw();line(m==='sing'?0:m==='gap'?QL[0]:D.cho[0]);if(m==='sing'&&ready&&![5,-1].includes(p.getPlayerState()))seek(0,false);scrollTo({top:0,behavior:'smooth'})}
+function go(m){quit();if(open()){$('#card').hidden=true;stopAt=0;wasPlaying=false}mode=m;begun=false;ask(false);qi=0;right=false;bad.clear();doneSing=doneGap=heard=false;rate(slow&&m!=='me'?.75:1);if(ready&&playing())p.pauseVideo();draw();line(m==='me'?D.cho[0]:0);if(m==='sing'&&ready&&![5,-1].includes(p.getPlayerState()))seek(0,false);scrollTo({top:0,behavior:'smooth'})}
 let uk='',cd=0,my=false,heard=false,pressT=0;
 function ui(force){const on=playing(),me=vs||(snd?'have':'');const st=[mode,on,me,begun,doneSing,doneGap,right,qi,slow,$('#ans').hidden,ready,lang,micErr,cd,my,seen,heard,!!stream,vs==='arm'&&!stream&&performance.now()-pressT>700].join();if(st===uk&&!force)return;uk=st;
  let g='',b='',a='',s=[],n='',cls='';
  if(mode==='sing'){if(doneSing){g='👏 '+u('good');b='2 '+u('s2')+' ➜';a='gap';s=[['again1','🔁 '+u('s1')]]}
   else if(!begun){g=u('g1');b='▶ '+u('start');a='start'}
   else{g='👆 '+u('tap');b=on?'⏸ '+u('pause'):'▶ '+u('go');a='pp';cls=on?'on':'';s=[['re','🔁 '+u('line')],['slow','🐢 '+u('slow'),slow]]}}
- else if(mode==='gap'){if(doneGap){g='🔎 '+u('found');n=u('why');b='3 '+u('s3')+' ➜';a='me';s=[]}
+ else if(mode==='gap'){if(doneGap){g='👏 '+u('found');n=u('why');b='3 '+u('s3')+' ➜';a='me';s=[]}
   else if(!begun){g=u('g2');b='▶ '+u('start');a='startq'}
   else if(right)g='⭕ '+u('good');
-  else{g=`${qi+1}/${QL.length}　`+($('#ans').hidden?'👀 '+u('hear'):Q[QL[qi]].t[lang+1]);if(!on)s=[['re','🔁 '+u('line')]]}}
+  else{g=$('#ans').hidden?'👀 '+u('hear'):`${qi+1}/${QL.length-1}　`+u('a'+D.L[QL[qi]+1].who);if(!on)s=[['re','🔁 '+u('line')]]}}
  else{if(micErr){g='🎤 '+u('nomic');b='🎤 '+u('rec');a='rec'}
   else if(me==='pre'){g='👀 '+u('hear');b='⏸ '+u('pause');a='quit';cls='on'}
   else if(me==='arm'||me==='rec'&&!my){g=cd&&cd<4?'🎤 '+cd:vs==='rec'||stream&&playing()?'🤫 '+u('turn'):!stream&&performance.now()-pressT>700?'🎤 '+u('nomic'):u('wait');b='■ '+u('stop');a='rec';cls='on'}
@@ -216,9 +217,9 @@ function ui(force){const on=playing(),me=vs||(snd?'have':'');const st=[mode,on,m
   else if(heard){g=u('g4');b='🎤 '+u('rec');a='rec';s=[['pre','▶ '+u('pre')]];n=u('ear')}
   else{g=u('g3');b='▶ '+u('pre');a='pre';s=[['rec','🎤 '+u('rec')]];n=u('priv')}}
  const H=$('#how');H.hidden=mode!=='me';if(mode==='me'){const k=micErr?1:me==='arm'||me==='rec'?1:['watch','have','mix'].includes(me)?2:me==='pre'?0:heard?1:0;H.innerHTML=[['👀','s1'],['🎤','s3'],['🎬','mine']].map(([e,x],i)=>`<span class="${i===k?'on':''}">${e} ${u(x)}</span>`).join('<b>›</b>')}
- $('#guide').textContent=g;$('#guide').className=/^🎤 \d$/.test(g)?'n':'';const B=$('#big');B.hidden=!b;B.textContent=ready?b:'…';B.disabled=!ready;B.dataset.a=a;B.className=cls||(a==='rec'&&mode==='me'&&!vs?'go':'');$('#clues').hidden=mode!=='gap';if(mode==='gap')$('#clues').innerHTML=QL.map((x,k)=>{const ok=doneGap||k<qi||k===qi&&right;return`<span class="${ok?'got':''}">${ok?Q[k].c[0][0]:'?'}</span>`}).join('');$('#note').className=doneGap&&mode==='gap'?'why':'';const C=$('#credit');C.hidden=!(seen&&mode==='me'&&!vs);if(!C.hidden)C.innerHTML=`<p><span>${u('do')}</span><b>🎤 ${u('me')}</b></p><p><span>${u('det')}</span><span>EPIC21</span></p>`;$('#lv').hidden=me!=='rec';
+ $('#guide').textContent=g;$('#guide').className=/^🎤 \d$/.test(g)?'n':'';const B=$('#big');B.hidden=!b;B.textContent=ready?b:'…';B.disabled=!ready;B.dataset.a=a;B.className=cls||(a==='rec'&&mode==='me'&&!vs?'go':'');$('#note').className=doneGap&&mode==='gap'?'why':'';const C=$('#credit');C.hidden=!(seen&&mode==='me'&&!vs);if(!C.hidden)C.innerHTML=`<p><span>${u('do')}</span><b>🎤 ${u('me')}</b></p><p><span>${u('det')}</span><span>EPIC21</span></p>`;$('#lv').hidden=me!=='rec';
  $('#small').innerHTML=s.map(([a,t,x])=>`<button data-a="${a}" ${x===undefined?'':`aria-pressed="${x}"`}>${t}</button>`).join('');$('#note').textContent=n}
-const ACT={start(){line(0);begun=true;seek(0)},pp(){playing()?p.pauseVideo():p.playVideo()},re(){play(cur)},slow(){T();slow=!slow;rate(slow?.75:1)},startq(){line(QL[0]);play(QL[0])},gap(){go('gap')},me(){go('me')},again1(){go('sing')},again2(){go('gap')},rec,watch,pre(){quit();micErr=false;begun=true;rate(1);line(D.cho[0]);pressT=performance.now();vs='pre';seek(V0-1)},quit(){p.pauseVideo();quit()},late(){shift(.1)},early(){shift(-.1)}};
+const ACT={start(){line(0);begun=true;seek(0)},pp(){playing()?p.pauseVideo():p.playVideo()},re(){play(cur)},slow(){T();slow=!slow;rate(slow?.75:1)},startq(){line(0);play(0)},gap(){go('gap')},me(){go('me')},again1(){go('sing')},again2(){go('gap')},rec,watch,pre(){quit();micErr=false;begun=true;rate(1);line(D.cho[0]);pressT=performance.now();vs='pre';seek(V0-1)},quit(){p.pauseVideo();quit()},late(){shift(.1)},early(){shift(-.1)}};
 $('#act').onclick=e=>{const b=e.target.closest('button');if(!b||!ready||!b.dataset.a)return;if(open())close();ACT[b.dataset.a]();ui()};
 $('#steps').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.m)};
 $('#grid').onclick=e=>{const b=e.target.closest('button');if(b){const[l,j]=first(b.dataset.k);card(b.dataset.k,...span(l,j))}};
