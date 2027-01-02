@@ -3,126 +3,252 @@
   "t": "Run a study-abroad agency or Korean school?",
   "s": "Online course for your students: TOPIK 2 in 100 days, TOPIK 4 in 300 days",
   "go": "Ask for the guide",
-  "rec": "Recommend it to my teacher"
+  "rec": "Recommend it to my teacher",
+  "h": "<span>TOPIK Level 2</span><span>in <em>100</em> lessons</span>",
+  "p": "Watch a video, then answer questions. Learn again right where you missed.",
+  "try": "Try it now",
+  "sch": "For schools: ask for the guide",
+  "free": "Free, no sign-up",
+  "img": "en"
  },
  "es": {
   "t": "¿Tienes una agencia de estudios o una escuela de coreano?",
   "s": "Curso en línea para tus alumnos: TOPIK 2 en 100 días, TOPIK 4 en 300 días",
   "go": "Ask for the guide",
-  "rec": "Recommend it to my teacher"
+  "rec": "Recomendar a mi profesor",
+  "h": "<span>TOPIK nivel 2</span><span>en <em>100</em> lecciones</span>",
+  "p": "Mira un vídeo y responde las preguntas. Repasa justo donde fallaste.",
+  "try": "Probar ahora",
+  "sch": "Para escuelas: pedir la guía",
+  "free": "Gratis, sin registro",
+  "img": "en"
  },
  "fr": {
   "t": "Vous dirigez une agence d’études à l’étranger ou une école de coréen ?",
   "s": "Cours en ligne pour vos élèves : TOPIK 2 en 100 jours, TOPIK 4 en 300 jours",
   "go": "Ask for the guide",
-  "rec": "Recommend it to my teacher"
+  "rec": "Le recommander à mon professeur",
+  "h": "<span>TOPIK niveau 2</span><span>en <em>100</em> leçons</span>",
+  "p": "Regardez une vidéo, puis répondez aux questions. Révisez là où vous vous êtes trompé.",
+  "try": "Essayer maintenant",
+  "sch": "Écoles : demander le guide",
+  "free": "Gratuit, sans inscription",
+  "img": "en"
  },
  "pt": {
   "t": "Você tem uma agência de intercâmbio ou escola de coreano?",
   "s": "Curso online para seus alunos: TOPIK 2 em 100 dias, TOPIK 4 em 300 dias",
   "go": "Ask for the guide",
-  "rec": "Recommend it to my teacher"
+  "rec": "Recomendar ao meu professor",
+  "h": "<span>TOPIK nível 2</span><span>em <em>100</em> aulas</span>",
+  "p": "Veja um vídeo e responda às questões. Reveja exatamente onde errou.",
+  "try": "Experimentar agora",
+  "sch": "Para escolas: pedir o guia",
+  "free": "Grátis, sem cadastro",
+  "img": "en"
  },
  "id": {
   "t": "Anda mengelola agen studi luar negeri atau kursus bahasa Korea?",
   "s": "Kursus online untuk siswa Anda: TOPIK 2 dalam 100 hari, TOPIK 4 dalam 300 hari",
   "go": "Minta panduan",
-  "rec": "Rekomendasikan ke guru saya"
+  "rec": "Rekomendasikan ke guru saya",
+  "h": "<span>TOPIK level 2</span><span>dalam <em>100</em> pelajaran</span>",
+  "p": "Tonton video, lalu jawab soalnya. Belajar lagi tepat di bagian yang salah.",
+  "try": "Coba sekarang",
+  "sch": "Untuk sekolah: minta panduan",
+  "free": "Gratis, tanpa daftar",
+  "img": "id"
  },
  "vi": {
   "t": "Bạn là trung tâm du học hoặc trường dạy tiếng Hàn?",
   "s": "Khóa học trực tuyến cho học viên: TOPIK 2 trong 100 ngày, TOPIK 4 trong 300 ngày",
   "go": "Nhận tài liệu hướng dẫn",
-  "rec": "Giới thiệu cho thầy cô của em"
+  "rec": "Giới thiệu cho thầy cô của em",
+  "h": "<span>TOPIK cấp 2</span><span>trong <em>100</em> bài học</span>",
+  "p": "Xem video rồi làm bài ngay. Sai chỗ nào, học lại chỗ đó.",
+  "try": "Dùng thử ngay",
+  "sch": "Dành cho trường: nhận tài liệu",
+  "free": "Miễn phí, không cần đăng ký",
+  "img": "vi"
  },
  "tl": {
   "t": "May study-abroad agency o Korean school ka ba?",
   "s": "Online course para sa mga estudyante mo: TOPIK 2 sa 100 araw, TOPIK 4 sa 300 araw",
   "go": "Ask for the guide",
-  "rec": "Recommend it to my teacher"
+  "rec": "Irekomenda sa aking guro",
+  "h": "<span>TOPIK Level 2</span><span>sa <em>100</em> aralin</span>",
+  "p": "Manood ng video, saka sagutin ang mga tanong. Balikan kung saan ka nagkamali.",
+  "try": "Subukan ngayon",
+  "sch": "Para sa paaralan: humingi ng gabay",
+  "free": "Libre, walang sign-up",
+  "img": "en"
  },
  "uz": {
   "t": "Chet elda oʻqish agentligi yoki koreys tili maktabingiz bormi?",
   "s": "Oʻquvchilaringiz uchun onlayn kurs: 100 kunda TOPIK 2, 300 kunda TOPIK 4",
   "go": "Qo‘llanmani so‘rash",
-  "rec": "O‘qituvchimga tavsiya qilish"
+  "rec": "O‘qituvchimga tavsiya qilish",
+  "h": "<span>TOPIK 2-daraja</span><span><em>100</em> ta darsda</span>",
+  "p": "Videoni ko‘rib, darhol savollarga javob berasiz. Xato qilgan joyingizni qayta o‘rganasiz.",
+  "try": "Hozir sinab ko‘rish",
+  "sch": "Maktablar uchun: qo‘llanma so‘rash",
+  "free": "Bepul, ro‘yxatdan o‘tmasdan",
+  "img": "uz"
  },
  "ru": {
   "t": "У вас агентство по учёбе за рубежом или школа корейского?",
   "s": "Онлайн-курс для ваших учеников: TOPIK 2 за 100 дней, TOPIK 4 за 300 дней",
   "go": "Запросить описание",
-  "rec": "Посоветовать моему учителю"
+  "rec": "Посоветовать моему учителю",
+  "h": "<span>TOPIK 2</span><span>за <em>100</em> уроков</span>",
+  "p": "Смотрите видео и сразу отвечайте на вопросы. Где ошиблись — учите ещё раз.",
+  "try": "Попробовать сейчас",
+  "sch": "Для школ: запросить описание",
+  "free": "Бесплатно, без регистрации",
+  "img": "ru"
  },
  "mn": {
   "t": "Та гадаадад суралцуулах зууч эсвэл солонгос хэлний төв үү?",
   "s": "Сурагчдад тань онлайн сургалт: 100 хоногт TOPIK 2, 300 хоногт TOPIK 4",
   "go": "Танилцуулга авах",
-  "rec": "Багшдаа санал болгох"
+  "rec": "Багшдаа санал болгох",
+  "h": "<span>TOPIK 2‑р түвшин</span><span><em>100</em> хичээлээр</span>",
+  "p": "Видео үзээд шууд асуултад хариулна. Алдсан хэсгээ дахин сурна.",
+  "try": "Одоо туршиж үзэх",
+  "sch": "Сургуульд: танилцуулга авах",
+  "free": "Үнэгүй, бүртгэлгүй",
+  "img": "mn"
  },
  "ja": {
   "t": "留学エージェント・韓国語教室の方へ",
   "s": "生徒さん向けオンライン講座:100日でTOPIK 2級、300日でTOPIK 4級",
   "go": "資料を請求する",
-  "rec": "先生にすすめる"
+  "rec": "先生にすすめる",
+  "h": "<span>TOPIK2級まで、</span><span><em>100</em>回の授業</span>",
+  "p": "動画を見て、すぐ問題に挑戦。間違えたところを学び直せます。",
+  "try": "今すぐ試す",
+  "sch": "学校・機関向け資料請求",
+  "free": "無料・登録不要",
+  "img": "en"
  },
  "th": {
   "t": "คุณเปิดเอเจนซีเรียนต่อหรือโรงเรียนสอนภาษาเกาหลีใช่ไหม",
   "s": "คอร์สออนไลน์สำหรับนักเรียนของคุณ: TOPIK 2 ใน 100 วัน, TOPIK 4 ใน 300 วัน",
   "go": "ขอรับคู่มือ",
-  "rec": "แนะนำให้คุณครู"
+  "rec": "แนะนำให้คุณครู",
+  "h": "<span>TOPIK ระดับ 2</span><span>ใน <em>100</em> บทเรียน</span>",
+  "p": "ดูวิดีโอแล้วทำข้อสอบทันที ผิดตรงไหน เรียนซ้ำตรงนั้น",
+  "try": "ลองใช้เลย",
+  "sch": "สำหรับโรงเรียน: ขอรับคู่มือ",
+  "free": "ฟรี ไม่ต้องสมัคร",
+  "img": "en"
  },
  "km": {
   "t": "តើអ្នកមានភ្នាក់ងារសិក្សានៅបរទេស ឬសាលាភាសាកូរ៉េទេ?",
   "s": "វគ្គសិក្សាអនឡាញសម្រាប់សិស្សរបស់អ្នក៖ TOPIK 2 ក្នុង 100 ថ្ងៃ TOPIK 4 ក្នុង 300 ថ្ងៃ",
   "go": "ស្នើសុំសៀវភៅណែនាំ",
-  "rec": "ណែនាំដល់គ្រូរបស់ខ្ញុំ"
+  "rec": "ណែនាំដល់គ្រូរបស់ខ្ញុំ",
+  "h": "<span>TOPIK កម្រិត 2</span><span>ក្នុង <em>100</em> មេរៀន</span>",
+  "p": "មើលវីដេអូ រួចឆ្លើយសំណួរភ្លាម។ ខុសត្រង់ណា រៀនឡើងវិញត្រង់នោះ។",
+  "try": "សាកល្បងឥឡូវនេះ",
+  "sch": "សម្រាប់សាលា៖ ស្នើសុំសៀវភៅណែនាំ",
+  "free": "ឥតគិតថ្លៃ មិនបាច់ចុះឈ្មោះ",
+  "img": "km"
  },
  "my": {
   "t": "ပညာသင်အေဂျင်စီ သို့မဟုတ် ကိုရီးယားစာသင်ကျောင်း ဖွင့်ထားပါသလား။",
   "s": "သင့်ကျောင်းသားများအတွက် အွန်လိုင်းသင်တန်း - ရက် ၁၀၀ TOPIK ၂၊ ရက် ၃၀၀ TOPIK ၄",
   "go": "လမ်းညွှန်စာအုပ် တောင်းရန်",
-  "rec": "ဆရာ၊ ဆရာမထံ အကြံပြုရန်"
+  "rec": "ဆရာ၊ ဆရာမထံ အကြံပြုရန်",
+  "h": "<span>သင်ခန်းစာ <em>100</em> ဖြင့်</span><span>TOPIK အဆင့် 2</span>",
+  "p": "ဗီဒီယိုကြည့်ပြီး မေးခွန်းများကို ချက်ချင်းဖြေပါ။ မှားသည့်နေရာကို ပြန်လေ့လာပါ။",
+  "try": "ယခု စမ်းကြည့်ရန်",
+  "sch": "ကျောင်းများအတွက် လမ်းညွှန်စာအုပ်",
+  "free": "အခမဲ့၊ စာရင်းသွင်းစရာမလို",
+  "img": "my"
  },
  "ne": {
   "t": "तपाईं विदेश अध्ययन परामर्श संस्था वा कोरियाली भाषा केन्द्र चलाउनुहुन्छ?",
   "s": "तपाईंका विद्यार्थीका लागि अनलाइन कोर्स: १०० दिनमा TOPIK २, ३०० दिनमा TOPIK ४",
   "go": "जानकारी पुस्तिका माग्नुहोस्",
-  "rec": "मेरो शिक्षकलाई सिफारिस गर्नुहोस्"
+  "rec": "मेरो शिक्षकलाई सिफारिस गर्नुहोस्",
+  "h": "<span><em>100</em> पाठमा</span><span>TOPIK लेभल 2</span>",
+  "p": "भिडियो हेर्नुहोस् र तुरुन्तै प्रश्नको उत्तर दिनुहोस्। बिग्रेको ठाउँ फेरि सिक्नुहोस्।",
+  "try": "अहिले चलाएर हेर्नुहोस्",
+  "sch": "विद्यालयका लागि: पुस्तिका माग्नुहोस्",
+  "free": "निःशुल्क, दर्ता चाहिँदैन",
+  "img": "ne"
  },
  "bn": {
   "t": "আপনি কি স্টাডি-অ্যাব্রোড এজেন্সি বা কোরিয়ান ভাষা স্কুল চালান?",
   "s": "আপনার শিক্ষার্থীদের অনলাইন কোর্স: ১০০ দিনে TOPIK ২, ৩০০ দিনে TOPIK ৪",
   "go": "নির্দেশিকা চেয়ে নিন",
-  "rec": "আমার শিক্ষককে জানাই"
+  "rec": "আমার শিক্ষককে জানাই",
+  "h": "<span><em>100</em>টি পাঠে</span><span>TOPIK লেভেল 2</span>",
+  "p": "ভিডিও দেখুন, তারপরই প্রশ্নের উত্তর দিন। যেখানে ভুল, সেখানেই আবার শিখুন।",
+  "try": "এখনই ব্যবহার করে দেখুন",
+  "sch": "স্কুলের জন্য: নির্দেশিকা চান",
+  "free": "বিনামূল্যে, নিবন্ধন ছাড়াই",
+  "img": "bn"
  },
  "si": {
   "t": "ඔබ විදේශ අධ්‍යාපන ආයතනයක් හෝ කොරියානු භාෂා පාසලක් පවත්වාගෙන යනවාද?",
   "s": "ඔබේ සිසුන්ට මාර්ගගත පාඨමාලාවක්: දින 100කින් TOPIK 2, දින 300කින් TOPIK 4",
   "go": "මාර්ගෝපදේශය ඉල්ලන්න",
-  "rec": "මගේ ගුරුවරයාට නිර්දේශ කරන්න"
+  "rec": "මගේ ගුරුවරයාට නිර්දේශ කරන්න",
+  "h": "<span>පාඩම් <em>100</em>කින්</span><span>TOPIK 2 මට්ටම</span>",
+  "p": "වීඩියෝව බලා වහාම ප්‍රශ්නවලට පිළිතුරු දෙන්න. වැරදුණු තැන නැවත ඉගෙන ගන්න.",
+  "try": "දැන් උත්සාහ කරන්න",
+  "sch": "පාසල් සඳහා: මාර්ගෝපදේශය ඉල්ලන්න",
+  "free": "නොමිලේ, ලියාපදිංචිය අවශ්‍ය නැත",
+  "img": "si"
  },
  "ar": {
   "t": "هل لديك وكالة للدراسة في الخارج أو مدرسة لتعليم الكورية؟",
   "s": "دورة عبر الإنترنت لطلابك: TOPIK 2 في 100 يوم وTOPIK 4 في 300 يوم",
   "go": "Ask for the guide",
-  "rec": "Recommend it to my teacher"
+  "rec": "أوصِ به لمعلّمي",
+  "h": "<span>المستوى 2 في TOPIK</span><span>خلال <em>100</em> درس</span>",
+  "p": "شاهد الفيديو ثم أجب عن الأسئلة مباشرة، وراجع ما أخطأت فيه.",
+  "try": "جرّبه الآن",
+  "sch": "للمدارس: اطلب الدليل",
+  "free": "مجانًا وبدون تسجيل",
+  "img": "en"
  },
  "ur": {
   "t": "کیا آپ بیرونِ ملک تعلیم کی ایجنسی یا کورین زبان کا اسکول چلاتے ہیں؟",
   "s": "آپ کے طلبہ کے لیے آن لائن کورس: 100 دن میں TOPIK 2، 300 دن میں TOPIK 4",
   "go": "گائیڈ منگوائیں",
-  "rec": "اپنے استاد کو تجویز کریں"
+  "rec": "اپنے استاد کو تجویز کریں",
+  "h": "<span><em>100</em> اسباق میں</span><span>TOPIK لیول 2</span>",
+  "p": "ویڈیو دیکھیں اور فوراً سوالوں کے جواب دیں۔ جہاں غلطی ہو، وہیں دوبارہ سیکھیں۔",
+  "try": "ابھی آزمائیں",
+  "sch": "اسکولوں کے لیے: گائیڈ منگوائیں",
+  "free": "مفت، رجسٹریشن کے بغیر",
+  "img": "ur"
  },
  "ko": {
   "t": "유학원 · 한국어 학원 · 선생님이신가요?",
   "s": "100일 토픽 2급 · 300일 토픽 4급 온라인 수업 (LMS)",
   "go": "자료 신청하기",
-  "rec": "우리 선생님께 추천하기"
+  "rec": "선생님께 추천하기",
+  "h": "<span>토픽 2급까지,</span><span><em>100</em>번의 수업</span>",
+  "p": "날마다 영상을 보고 바로 문제를 풀어요. 틀린 곳은 다시 배워요.",
+  "try": "먼저 써 보기",
+  "sch": "학교·기관용 자료 신청",
+  "free": "가입 없이 무료",
+  "img": "ko"
  },
  "zh-Hans": {
   "t": "您是留学机构或韩语学校吗?",
   "s": "给学生的在线课程:100天TOPIK 2级,300天TOPIK 4级",
   "go": "Ask for the guide",
-  "rec": "Recommend it to my teacher"
+  "rec": "推荐给我的老师",
+  "h": "<span><em>100</em>节课，</span><span>达到TOPIK 2级</span>",
+  "p": "看完视频马上做题。哪里错了，就重新学哪里。",
+  "try": "立即试用",
+  "sch": "学校和机构：索取资料",
+  "free": "免费，无需注册",
+  "img": "en"
  }
 }
