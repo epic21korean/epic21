@@ -90,6 +90,15 @@ footer{padding:16px 0 26px;font-size:15px}
  #steps button{font-size:16px;gap:6px}#steps b{width:28px;height:28px;line-height:28px}#big{min-height:62px;font-size:23px}#grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#grid i:not(.d){font-size:42px}#grid b{font-size:18px}
  #lyr ol{columns:1}#ans{flex-wrap:wrap;gap:8px}#ans button{flex:1 1 0;min-width:0;padding:6px 4px}#ans i:not(.d){font-size:42px}body:not([data-m=sing]) #top{grid-template-columns:minmax(0,1fr)}
 }
+/* 문법: 지금 나온 문법 한 줄 + 만드는 법·예문 */
+#gnow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 10px;width:min(620px,100%);margin:0 auto 10px;padding:5px 14px;border-radius:12px;background:#e6f0ff;font-size:18px;line-height:1.3;min-height:46px}#gnow b{font-weight:900}#gnow .f{color:#fff;background:var(--gra);border-radius:14px;padding:2px 11px;font-size:16px}
+#gram summary{background:#cfe1ff}#gl{background:#e6f0ff;padding:18px 0 26px}#gl .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.les{background:#fff;border-radius:14px;padding:16px;text-align:left}.les h3{margin:0;color:var(--gra);font-size:30px;font-weight:900;line-height:1.2}.les h4{margin:12px 0 4px;font-size:15px;color:var(--dim)}.les p{font-weight:700;font-size:18px}
+.les dl{margin:0;display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:4px 12px;font-size:20px;align-items:baseline}.les dt{font-size:14px;color:var(--dim);white-space:nowrap}.les dd{margin:0}.les dd b{font-weight:900}.les u{text-decoration:none;color:var(--gra);font-weight:900}
+.les li{list-style:none;font-size:20px;font-weight:700;margin-bottom:6px;line-height:1.35}.les ul{margin:0;padding:0}.les li span{display:block;font-size:15px;font-weight:500;color:var(--dim)}.les button{margin-top:10px;background:var(--gra);color:#fff;border-radius:24px;font-weight:700;padding:6px 18px}
+#card .les{grid-column:1/-1;background:#e6f0ff;margin-top:8px}#card .les button{display:none}#card .b{position:sticky;bottom:-18px;background:#fff;padding:8px 0}
+@media(max-width:820px){#gnow{font-size:16px;padding:3px 8px;gap:0 8px;line-height:1.25}#gnow .f{font-size:15px}}@media(max-height:700px) and (max-width:820px){body[data-m=sing] #now{min-height:48px;padding:2px 14px}body[data-m=sing] #now i:not(.d){font-size:34px}body[data-m=sing] #song{padding:2px 0 4px}body[data-m=sing] #line{font-size:28px}body[data-m=sing] #act{padding-top:8px}body[data-m=sing] #small{margin-top:7px}body[data-m=sing] #mean{margin:0;line-height:1.3;font-size:16px}}
+@media(min-width:821px) and (max-height:720px){#top,body:not([data-m=sing]) #top{grid-template-columns:minmax(0,310px) minmax(0,1fr)}body:not([data-m=sing]) #top{grid-template-columns:minmax(0,310px)}#now{padding:6px}#now i:not(.d){font-size:72px}#song{margin-top:8px;padding:6px 0}#line{font-size:42px}#act{padding:8px 0}#big{min-height:56px}}
 
 body{background:var(--low)}header,#steps,#top{background:var(--sun)}header,.band{background:var(--sun)}
 h1{font-family:'Gowun Batang','Noto Serif KR',serif;font-weight:700;display:flex;align-items:center;gap:10px}h1 small{font:900 15px/1 'Noto Sans KR',sans-serif;background:#b3261e;color:#fff;padding:7px 9px;border-radius:4px}
@@ -101,7 +110,7 @@ body[data-m=gap] #top,body[data-m=me] #top{grid-template-columns:minmax(0,max(38
 #song{margin-top:0;border-top:0;background:#fffdf6}#who{display:inline-block;font-weight:900;font-size:17px;border-radius:18px;padding:3px 14px;background:#e4e0d3;margin-bottom:4px}#who.me{background:var(--deep);color:#fff}
 #clues{display:flex;gap:8px;justify-content:center;margin-bottom:8px}#clues span{width:56px;height:44px;border-radius:8px;border:2px dashed #b9b29c;display:grid;place-items:center;font:normal 21px/1 'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;white-space:nowrap}#clues .got{border:2px solid var(--wood);background:var(--sun)}
 #line{font-size:clamp(32px,4.8vw,62px)}#line s{--c:var(--voc)}
-#steps button{background:#fffdf6}#steps [aria-current=step]{background:var(--deep)}#act{background:var(--low)}#big{background:var(--deep)}#big.go{background:#c02626}#big.on{background:var(--ink)}summary{background:#dbe8de}#words{background:#e9f1eb}
+#steps button{background:#fffdf6}#steps [aria-current=step]{background:var(--deep)}#act{background:var(--low)}#big{background:var(--deep)}#big.go{background:#c02626}#big.on{background:var(--ink)}summary{background:#dbe8de}#act #gnow{background:#eef5ff}#words{background:#e9f1eb}
 #lyr button:hover,#lyr .on{background:var(--sun)}#line button:hover{background:#efe7d2}footer{background:var(--low)}#ans i{font-size:50px}
 @media(min-width:821px){.band{padding-bottom:6px}#stage{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:1fr auto;width:min(1400px,100%);margin:auto;background:#fffdf6;min-height:min(560px,70vh)}#stage #top,body[data-m] #stage #top{grid-row:1/3;display:block;padding:0;align-self:center;background:none}#tv{border-radius:0}#stage{background:linear-gradient(90deg,#101412 56.52%,#fffdf6 0)}#song{display:flex;align-items:center;padding:14px 0}#act{position:static}#line{font-size:clamp(30px,3.3vw,46px)}#ans{flex-wrap:nowrap}#ans button{flex:1 1 0;width:auto;padding:8px 6px}#guide{font-size:clamp(19px,1.8vw,24px)}#small{flex-wrap:wrap}}
 @media(max-width:820px){#top,body[data-m] #top,body:not([data-m=sing]) #top{grid-template-columns:minmax(0,1fr);padding:0}.band{border-bottom-width:5px}#song{border-top:0}#line{font-size:clamp(28px,8.6vw,48px)}#clues span{width:50px;height:36px;font-size:18px}#ans i:not(.d){font-size:36px}#who{font-size:15px;padding:2px 12px}}
@@ -117,8 +126,9 @@ body[data-m=gap] #top,body[data-m=me] #top{grid-template-columns:minmax(0,max(38
 <button id="now" hidden></button>
 <div id="stage"><div id="top" class="w"><div id="tv"><div id="credit" hidden></div></div></div>
 <section id="song"><div class="w"><div id="how" hidden></div><div id="dots" hidden></div><span id="who"></span><div id="line"></div><p id="mean"></p></div></section>
-<section id="act"><div class="w"><p id="guide"></p><div id="ans" hidden></div><div id="lv" hidden><i></i></div><button id="big"></button><div id="small"></div><p id="note"></p></div></section></div>
-<details><summary></summary><section id="words"><div class="w"><div id="grid"></div></div></section><section id="lyr"><div class="w"><ol></ol></div></section></details>
+<section id="act"><div class="w"><p id="guide"></p><button id="gnow" hidden></button><div id="ans" hidden></div><div id="lv" hidden><i></i></div><button id="big"></button><div id="small"></div><p id="note"></p></div></section></div>
+<details id="gram"><summary></summary><section id="gl"><div class="w"></div></section></details>
+<details id="more"><summary></summary><section id="words"><div class="w"><div id="grid"></div></div></section><section id="lyr"><div class="w"><ol></ol></div></section></details>
 </main>
 <footer><div class="w">에픽21 시네마 · 영화로 배우는 한국어 · 시험 화면</div></footer>
 <div id="card" role="dialog" aria-modal="false" hidden></div>
@@ -170,17 +180,24 @@ function paint(){
  if(asking()&&!open()&&playing()&&!stopAt&&cur===QL[qi]&&t>=endOf(cur)){p.pauseVideo();if(qi===QL.length-1)doneGap=true;else ask(true)}
  if(mode==='sing'&&!doneSing&&!open()&&(t>=Math.min(999,D.L.at(-1).b+1)||begun&&p.getPlayerState()===0)){doneSing=true;p.pauseVideo()}
  for(const e of line.S)e.style.setProperty('--p',Math.max(0,Math.min(1,(t-e.t)/e.d))*100+'%');
- let k=null;l.w.forEach((w,j)=>{if(t>=w.s[0]-.05)k=w.k});
+ let k=null;l.w.forEach((w,j)=>{if(t>=w.s[0]-.05)k=w.k});if(k&&t>1&&mode==='sing'&&!open())gnow(k);
  
  const nx=D.L.find(x=>x.who==='me'&&x.b+.3>t),c0=nx?nx.w[0].s[0]-.25-t:99;my=c0<=0;cd=(vs==='arm'&&stream||vs==='rec')&&playing()&&c0>0?Math.min(4,Math.ceil(c0)):0;
  ui();
  voice(t)}
 (function f(){try{paint()}catch(e){console.error(e)}requestAnimationFrame(f)})();
 
+/* 문법 */
+const hi=t=>t.replace(/\{(.+?)\}/g,'<u>$1</u>');
+function les(k){const g=D.GL[k];return`<div class="les"><h3>${g.f}</h3><p>${g.use[lang+1]}</p><h4>${u('mk')}</h4><dl>${g.mk.map(([c,a,b])=>`<dt>${c}</dt><dd>${a} →</dd><dd><b>${hi(b)}</b></dd>`).join('')}</dl><h4>${u('exs')}</h4><ul>${g.ex.map(e=>`<li>${hi(e[0])}<span>${lang<0?'':e[lang+1]}</span></li>`).join('')}</ul><button data-at="${g.at}">▶ ${u('src')}</button></div>`}
+let gk='';function gnow(k){if(k===gk||!D.W[k].k)return;gk=k;const W=D.W[k];$('#gnow').innerHTML=`<span class="f">📘 ${(D.GL[W.k]||{f:D.G[W.k][0]}).f}</span><b>${sp(k)}</b><span>${gm(W.k)}</span>`}
+$('#gnow').onclick=()=>{const[l,j]=D.L[cur].w.some(w=>w.k===gk)?[D.L[cur],D.L[cur].w.findIndex(w=>w.k===gk)]:first(gk);card(gk,...span(l,j))};
+$('#gl').onclick=e=>{const b=e.target.closest('button');if(b){jump(+b.dataset.at);scrollTo({top:0,behavior:'smooth'})}};
+
 /* 낱말 카드 */
 let word=null,back=0;const open=()=>!$('#card').hidden;
 function card(k,s0,s1){const W=D.W[k],g=D.G[W.k];word=s0==null?null:[s0,s1];if(!open())back=cur;wasPlaying=playing()||(wasPlaying&&!$('#card').hidden);if(ready)p.pauseVideo();
- $('#card').innerHTML=`${em(k)}<div class="big">${sp(k)}</div><div class="row vr"><em>${u('voc')}</em><span><b>${W.b}</b> ${M(W.m)}</span></div>`+(g?`<div class="row gr"><em>${u('gra')}</em><span><b>${g[0]}</b> ${gm(W.k)}${W.b===k?"":`<br><b class="ch">${W.b} → ${sp(k)}</b>`}</span></div>`:'')+`<div class="b">${word?`<button id="ag">🔊 ${u('again')}</button>`:''}<button id="go" class="p">${u('go')}</button></div>`;
+ $('#card').innerHTML=`${em(k)}<div class="big">${sp(k)}</div><div class="row vr"><em>${u('voc')}</em><span><b>${W.b}</b> ${M(W.m)}</span></div>`+(g&&D.GL[W.k]?les(W.k):g?`<div class="row gr"><em>${u('gra')}</em><span><b>${g[0]}</b> ${gm(W.k)}${W.b===k?"":`<br><b class="ch">${W.b} → ${sp(k)}</b>`}</span></div>`:'')+`<div class="b">${word?`<button id="ag">🔊 ${u('again')}</button>`:''}<button id="go" class="p">${u('go')}</button></div>`;
  $('#card').hidden=false;$('#go').focus({preventScroll:true})}
 function rate(r){if(ready)p.setPlaybackRate(r)}
 function close(){$('#card').hidden=true;stopAt=0;rate(slow?.75:1);const i=back;if(ready&&(wasPlaying||cur!==i||Math.abs(T()-D.L[i].a)>9)){line(i);if(p.getPlayerState()!==5||wasPlaying)seek(D.L[i].a-.15,wasPlaying)}wasPlaying=false}
@@ -201,7 +218,7 @@ let uk='',cd=0,my=false,heard=false,pressT=0;
 function ui(force){const on=playing(),me=vs||(snd?'have':'');const st=[mode,on,me,begun,doneSing,doneGap,right,qi,slow,$('#ans').hidden,ready,lang,micErr,cd,my,seen,heard,!!stream,vs==='arm'&&!stream&&performance.now()-pressT>700].join();if(st===uk&&!force)return;uk=st;
  let g='',b='',a='',s=[],n='',cls='';
  if(mode==='sing'){if(doneSing){g='👏 '+u('good');b='2 '+u('s2')+' ➜';a='gap';s=[['again1','🔁 '+u('s1')]]}
-  else if(!begun){g=u('g1');b='▶ '+u('start');a='start'}
+  else if(!begun){g=u('g1');b='▶ '+u('start');a='start';n='👆 '+u('tap')}
   else{g='👆 '+u('tap');b=on?'⏸ '+u('pause'):'▶ '+u('go');a='pp';cls=on?'on':'';s=[['re','🔁 '+u('line')],['slow','🐢 '+u('slow'),slow]]}}
  else if(mode==='gap'){if(doneGap){g='👏 '+u('found');n=u('why');b='3 '+u('s3')+' ➜';a='me';s=[]}
   else if(!begun){g=u('g2');b='▶ '+u('start');a='startq'}
@@ -217,7 +234,7 @@ function ui(force){const on=playing(),me=vs||(snd?'have':'');const st=[mode,on,m
   else if(heard){g=u('g4');b='🎤 '+u('rec');a='rec';s=[['pre','▶ '+u('pre')]];n=u('ear')}
   else{g=u('g3');b='▶ '+u('pre');a='pre';s=[['rec','🎤 '+u('rec')]];n=u('priv')}}
  const H=$('#how');H.hidden=mode!=='me';if(mode==='me'){const k=micErr?1:me==='arm'||me==='rec'?1:['watch','have','mix'].includes(me)?2:me==='pre'?0:heard?1:0;H.innerHTML=[['👀','s1'],['🎤','s3'],['🎬','mine']].map(([e,x],i)=>`<span class="${i===k?'on':''}">${e} ${u(x)}</span>`).join('<b>›</b>')}
- $('#guide').textContent=g;$('#guide').className=/^🎤 \d$/.test(g)?'n':'';const B=$('#big');B.hidden=!b;B.textContent=ready?b:'…';B.disabled=!ready;B.dataset.a=a;B.className=cls||(a==='rec'&&mode==='me'&&!vs?'go':'');$('#note').className=doneGap&&mode==='gap'?'why':'';const C=$('#credit');C.hidden=!(seen&&mode==='me'&&!vs);if(!C.hidden)C.innerHTML=`<p><span>${u('do')}</span><b>🎤 ${u('me')}</b></p><p><span>${u('det')}</span><span>EPIC21</span></p>`;$('#lv').hidden=me!=='rec';
+ $('#guide').textContent=g;$('#guide').hidden=mode==='sing'&&begun&&!doneSing;$('#gnow').hidden=!$('#guide').hidden;$('#guide').className=/^🎤 \d$/.test(g)?'n':'';const B=$('#big');B.hidden=!b;B.textContent=ready?b:'…';B.disabled=!ready;B.dataset.a=a;B.className=cls||(a==='rec'&&mode==='me'&&!vs?'go':'');$('#note').className=doneGap&&mode==='gap'?'why':'';const C=$('#credit');C.hidden=!(seen&&mode==='me'&&!vs);if(!C.hidden)C.innerHTML=`<p><span>${u('do')}</span><b>🎤 ${u('me')}</b></p><p><span>${u('det')}</span><span>EPIC21</span></p>`;$('#lv').hidden=me!=='rec';
  $('#small').innerHTML=s.map(([a,t,x])=>`<button data-a="${a}" ${x===undefined?'':`aria-pressed="${x}"`}>${t}</button>`).join('');$('#note').textContent=n}
 const ACT={start(){line(0);begun=true;seek(0)},pp(){playing()?p.pauseVideo():p.playVideo()},re(){play(cur)},slow(){T();slow=!slow;rate(slow?.75:1)},startq(){line(0);play(0)},gap(){go('gap')},me(){go('me')},again1(){go('sing')},again2(){go('gap')},rec,watch,pre(){quit();micErr=false;begun=true;rate(1);line(D.cho[0]);pressT=performance.now();vs='pre';seek(V0-1)},quit(){p.pauseVideo();quit()},late(){shift(.1)},early(){shift(-.1)}};
 $('#act').onclick=e=>{const b=e.target.closest('button');if(!b||!ready||!b.dataset.a)return;if(open())close();ACT[b.dataset.a]();ui()};
@@ -261,9 +278,9 @@ function draw(){document.body.dataset.m=mode;
  $('#lang').innerHTML=LS.map((l,i)=>`<option value="${i-1}" ${i-1===lang?'selected':''}>${NAMES[l]}</option>`).join('');
  $('#steps').innerHTML=['sing','gap','me'].map((m,i)=>`<button data-m="${m}" ${m===mode?'aria-current="step"':''}><b>${i+1}</b>${u('s'+(i+1))}</button>`).join('');
  const seen={},ks=Object.keys(D.W).filter(k=>{const b=D.W[k].b;return seen[b]?0:seen[b]=1});
- $('summary').textContent='📖 '+u('more');$('#grid').innerHTML=ks.map(k=>`<button data-k="${k}">${em(k)}<b>${D.W[k].b}</b>${wd(M(D.W[k].m))}</button>`).join('');
+ $('#gram summary').textContent='📘 '+u('gt')+' '+Object.keys(D.GL).length;$('#gl .w').innerHTML=Object.keys(D.GL).map(k=>les(k)).join('');$('#more summary').textContent='📖 '+u('more');$('#grid').innerHTML=ks.map(k=>`<button data-k="${k}">${em(k)}<b>${D.W[k].b}</b>${wd(M(D.W[k].m))}</button>`).join('');
  $('#lyr ol').innerHTML=D.L.map((l,i)=>`<li><button data-i="${i}"><b>${l.w.map(w=>w.w).join(' ')}</b><span>${M(l.m)}</span></button></li>`).join('');
- line(Math.max(0,cur));if(!$('#ans').hidden)ask(true);ui(true)}
+ line(Math.max(0,cur));if(!$('#ans').hidden)ask(true);{const g=gk||D.L.flatMap(l=>l.w).find(w=>D.W[w.k].k).k;gk='';gnow(g)}ui(true)}
 $('#lang').onchange=e=>{lang=+e.target.value;try{localStorage.kara_lang=LS[lang+1]}catch(x){}draw()};
 draw();
 p=film;const rdy=()=>{ready=true;lastV=-1};A.readyState>0?rdy():A.onloadedmetadata=rdy;A.load();
